@@ -1,0 +1,826 @@
+{
+  "theme": {
+    "id": "metrics-cause",
+    "title": "数据变化、因果与评估",
+    "subtitle": "占比归因、涨跌趋势、衡量核实",
+    "order": 5
+  },
+  "words": [
+    {
+      "id": "account-for",
+      "word": "account for",
+      "phonetic": "/əˈkaʊnt fɔːr/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "占（比例）；解释说明（原因）",
+      "coreImage": "对账本时把每一笔数字的出处交代清楚：它占了多少份额，或解释了什么现象。",
+      "chunk": "account for 40% / account for the drop",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "移动端用户占了我们总流量的七成以上",
+        "sentence": "Mobile users now ___ over 70% of our daily active traffic.",
+        "answer": "account for"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Rent and groceries account for almost half of my monthly spending.",
+          "zh": "房租和买菜差不多占了我每月开销的一半。",
+          "highlight": "account for"
+        },
+        "work": {
+          "en": "Mobile users now account for over 70% of our daily active traffic.",
+          "zh": "移动端用户现在占了我们日活流量的 70% 以上。",
+          "highlight": "account for"
+        },
+        "cet6": {
+          "en": "Changing weather patterns alone cannot fully account for the decline in bee populations.",
+          "zh": "单靠气候模式变化无法完全解释蜜蜂数量的下降。",
+          "highlight": "account for"
+        }
+      },
+      "cet6Tip": "六级图表作文和阅读必背双义短语：“占比例”= make up / constitute；“解释”= explain。"
+    },
+    {
+      "id": "lead-to",
+      "word": "lead to",
+      "phonetic": "/liːd tuː/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "导致；通向（某种结果）",
+      "coreImage": "一条小路把脚步自然引向终点，前因一步步推导出后果。",
+      "chunk": "lead to confusion / directly lead to",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "缺少文档往往会导致跨组沟通反复返工",
+        "sentence": "Unclear handoffs often ___ unnecessary rework right before launch.",
+        "answer": "lead to"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Skipping warm-ups before running can easily lead to knee strain.",
+          "zh": "跑步前不做热身很容易导致膝盖拉伤。",
+          "highlight": "lead to"
+        },
+        "work": {
+          "en": "Unclear handoffs often lead to unnecessary rework right before launch.",
+          "zh": "交接不清楚往往会在上线前引发不必要的返工。",
+          "highlight": "lead to"
+        },
+        "cet6": {
+          "en": "Prolonged exposure to urban noise can lead to elevated stress hormones.",
+          "zh": "长期暴露在城市噪音中可能导致压力激素水平升高。",
+          "highlight": "lead to"
+        }
+      },
+      "cet6Tip": "注意过去式是 led to（别拼成 lead）；六级常与 result in / give rise to 互换。"
+    },
+    {
+      "id": "stand-out",
+      "word": "stand out",
+      "phonetic": "/stænd aʊt/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "脱颖而出；格外显眼",
+      "coreImage": "人群里所有人站成一排，唯独有一个人向前跨出半步，一眼就能认出来。",
+      "chunk": "stand out from / really stands out",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "在竞争激烈的市场里，独特画风让产品脱颖而出",
+        "sentence": "Its hand-drawn art style helped the game ___ in a crowded store.",
+        "answer": "stand out"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Of all the cafés we tried in Kyoto, that quiet courtyard spot really stood out.",
+          "zh": "在京都喝过那么多咖啡馆里，那家安静的小院最让人印象深刻。",
+          "highlight": "really stood out"
+        },
+        "work": {
+          "en": "Its hand-drawn art style helped the game stand out in a crowded store.",
+          "zh": "手绘画风帮这款游戏在拥挤的应用商店里脱颖而出。",
+          "highlight": "stand out"
+        },
+        "cet6": {
+          "en": "One surprising finding stood out from the ten-year survey of remote workers.",
+          "zh": "在为期十年的远程办公者调查中，有一项令人意外的发现格外突出。",
+          "highlight": "stood out"
+        }
+      },
+      "cet6Tip": "既可用于夸人/产品出众，也可用于数据复盘指出“最扎眼的异常项”。"
+    },
+    {
+      "id": "level-off",
+      "word": "level off",
+      "phonetic": "/ˈlevl ɒf/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "趋于平稳；停止爬升走平",
+      "coreImage": "飞机爬升到巡航高度后机头放平，曲线不再陡升，进入平稳横盘。",
+      "chunk": "begin to level off / leveled off after",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "首发拉升三天后，新增下载开始趋于平稳",
+        "sentence": "After a huge launch spike, daily downloads started to ___ this week.",
+        "answer": "level off"
+      },
+      "scenes": {
+        "daily": {
+          "en": "My weight dropped quickly in month one, then started to level off.",
+          "zh": "第一个月体重掉得很快，后面就开始进入平台期走平了。",
+          "highlight": "level off"
+        },
+        "work": {
+          "en": "After a huge launch spike, daily downloads started to level off this week.",
+          "zh": "首发冲了一波高峰之后，这周日下载量开始趋于平稳了。",
+          "highlight": "level off"
+        },
+        "cet6": {
+          "en": "Demographers expect global population growth to level off later this century.",
+          "zh": "人口学家预计，全球人口增长将在本世纪晚些时候趋于平稳。",
+          "highlight": "level off"
+        }
+      },
+      "cet6Tip": "讲数据周报和六级图表趋势描写必备短语，比 stay the same 更有曲线动态感。"
+    },
+    {
+      "id": "pick-up",
+      "word": "pick up",
+      "phonetic": "/pɪk ʌp/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "回暖好转；顺手学会；去接人",
+      "coreImage": "从低处拎起来：销量抬头回暖、顺手捡起一项技能、或开车把人接上。",
+      "chunk": "pick up pace / pick up a skill",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "周末活动一上线，日活立刻开始回暖",
+        "sentence": "Traffic was slow on Monday, but activity started to ___ once the weekend event went live.",
+        "answer": "pick up"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I picked up a lot of casual English phrases just by listening to podcasts daily.",
+          "zh": "光靠每天听播客，我就顺手学了不少地道口语表达。",
+          "highlight": "picked up"
+        },
+        "work": {
+          "en": "Traffic was slow on Monday, but activity started to pick up once the weekend event went live.",
+          "zh": "周一流量偏淡，但周末活动一上线活跃度就开始回暖了。",
+          "highlight": "pick up"
+        },
+        "cet6": {
+          "en": "Consumer spending usually picks up in the final quarter as holiday sales begin.",
+          "zh": "随着假日促销开启，消费支出通常在第四季度回暖。",
+          "highlight": "picks up"
+        }
+      },
+      "cet6Tip": "超高频多义短语，在听力和口语里记住“好转加速”和“自然习得”这两个高频职场义。"
+    },
+    {
+      "id": "drop-off",
+      "word": "drop off",
+      "phonetic": "/drɒp ɒf/",
+      "pos": "phr. v. / n.",
+      "level": "L1",
+      "shortMeaning": "明显下滑/流失；顺路送人/放下东西",
+      "coreImage": "像台阶突然断下去一截：数据陡降流失，或开车顺路把人放到门口。",
+      "chunk": "a sharp drop-off / drop off after day three",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们发现用户在注册第三步出现了明显流失",
+        "sentence": "We noticed a sharp ___ right at the payment verification step.",
+        "answer": "drop-off"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Can you drop me off by the east gate so I don't have to cross the intersection?",
+          "zh": "你能顺路在东门把我放下吗，省得我过那个大路口了。",
+          "highlight": "drop me off"
+        },
+        "work": {
+          "en": "We noticed a sharp drop-off right at the payment verification step.",
+          "zh": "我们注意到就在支付验证那一步出现了陡峭流失。",
+          "highlight": "a sharp drop-off"
+        },
+        "cet6": {
+          "en": "Attendance at free online courses tends to drop off sharply after the second week.",
+          "zh": "免费网课的出勤率通常在第二周之后大幅下滑。",
+          "highlight": "drop off sharply"
+        }
+      },
+      "cet6Tip": "做产品漏斗分析、汇报留存时几乎天天用到 drop-off rate（流失率）。"
+    },
+    {
+      "id": "turn-out",
+      "word": "turn out",
+      "phonetic": "/tɜːrn aʊt/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "结果证明是；原来竟然是",
+      "coreImage": "把布袋翻过来抖出里面的东西，真相大白，结果往往出乎最初预料。",
+      "chunk": "it turned out that / turn out better than expected",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "结果查出来根本不是代码 bug，而是配置填错了",
+        "sentence": "It ___ that the crash wasn't a code bug—just a typo in the config file.",
+        "answer": "turned out"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I almost skipped the workshop, but it turned out to be the best part of my week.",
+          "zh": "我差点没去那个分享会，结果居然成了我这周最值的一场。",
+          "highlight": "turned out to be"
+        },
+        "work": {
+          "en": "It turned out that the crash wasn't a code bug—just a typo in the config file.",
+          "zh": "结果查明崩溃根本不是代码 bug，只是配置文件打错了一个字。",
+          "highlight": "It turned out that"
+        },
+        "cet6": {
+          "en": "Early fears that digital books would wipe out print bookstores turned out to be overstated.",
+          "zh": "早期认为电子书会消灭实体书店的担忧，结果证明被夸大了。",
+          "highlight": "turned out to be"
+        }
+      },
+      "cet6Tip": "讲复盘反转和日常讲故事的神句型 It turns out that...；名词 turnout 指“出席人数/投票率”。"
+    },
+    {
+      "id": "indicate",
+      "word": "indicate",
+      "phonetic": "/ˈɪndɪkeɪt/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "表明；显示出迹象",
+      "coreImage": "像汽车转向灯闪烁或仪表盘指针摆动，客观指向某种趋势或结论。",
+      "chunk": "data indicates that / early signs indicate",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "早期测试数据显示，简化后的菜单更受欢迎",
+        "sentence": "Early test numbers ___ that players prefer the cleaner home menu.",
+        "answer": "indicate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The flashing red light indicates that the filter needs to be replaced soon.",
+          "zh": "红灯一闪一闪的，说明滤芯快该换了。",
+          "highlight": "indicates that"
+        },
+        "work": {
+          "en": "Early test numbers indicate that players prefer the cleaner home menu.",
+          "zh": "早期测试数据显示，玩家更喜欢简洁版的主菜单。",
+          "highlight": "numbers indicate that"
+        },
+        "cet6": {
+          "en": "Fossil records indicate that ancient climates shifted far more rapidly than once believed.",
+          "zh": "化石记录表明，远古气候的变化速度比过去认为的要快得多。",
+          "highlight": "records indicate that"
+        }
+      },
+      "cet6Tip": "汇报数据比 show 更客观专业；名词 indicator（指标，如 key indicator 关键指标）。"
+    },
+    {
+      "id": "reflect",
+      "word": "reflect",
+      "phonetic": "/rɪˈflekt/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "反映出；静下心反思",
+      "coreImage": "一面镜子：对外把真实情况照出来（反映），对内照见自己（反思）。",
+      "chunk": "reflect the trend / reflect on",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "这个报价还没体现出我们加的新增需求",
+        "sentence": "The current timeline doesn't yet ___ the extra localization work we added.",
+        "answer": "reflect"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Taking a walk alone helps me reflect on what actually went well this week.",
+          "zh": "一个人散步能帮我静下心复盘一下这周到底哪儿做得不错。",
+          "highlight": "reflect on"
+        },
+        "work": {
+          "en": "The current timeline doesn't yet reflect the extra localization work we added.",
+          "zh": "现在的排期表还没把我们新增的本地化工作量体现进去。",
+          "highlight": "reflect the extra"
+        },
+        "cet6": {
+          "en": "Rising demand for compact apartments reflects changing family structures in major cities.",
+          "zh": "小户型公寓需求上升，反映出大城市家庭结构的变化。",
+          "highlight": "reflects changing"
+        }
+      },
+      "cet6Tip": "“反映”直接接宾语 reflect sth.；“反思”要加介词 reflect on sth.。"
+    },
+    {
+      "id": "estimate",
+      "word": "estimate",
+      "phonetic": "/ˈestɪmeɪt/",
+      "pos": "v. / n.",
+      "level": "L1",
+      "shortMeaning": "估算；预估（数量/工期/花费）",
+      "coreImage": "拿不到精确小数点前，基于已有信息先报出一个靠谱的大致数。",
+      "chunk": "a rough estimate / estimate the timeline",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "先给个粗略估算，大概需要多少开发人天",
+        "sentence": "Could you give me a rough ___ of how many engineering days this will take?",
+        "answer": "estimate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I estimate it'll take about forty minutes to get to the airport in rush-hour traffic.",
+          "zh": "高峰期堵车，我估摸着去机场大概得四十分钟。",
+          "highlight": "I estimate"
+        },
+        "work": {
+          "en": "Could you give me a rough estimate of how many engineering days this will take?",
+          "zh": "你能先给个粗略估算吗，这个活大概需要多少研发人天？",
+          "highlight": "a rough estimate"
+        },
+        "cet6": {
+          "en": "Analysts estimate that urban food waste costs consumers billions of dollars each year.",
+          "zh": "分析人士估算，城市食物浪费每年让消费者损失数十亿美元。",
+          "highlight": "Analysts estimate that"
+        }
+      },
+      "cet6Tip": "动词读 /-meɪt/，名词读 /-mət/；衍生词 underestimate（低估）/ overestimate（高估）极高频。"
+    },
+    {
+      "id": "factor-in",
+      "word": "factor in",
+      "phonetic": "/ˈfæktər ɪn/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "把…算进去考虑在内",
+      "coreImage": "算总账或排期时，别忘了把某个隐藏变量放进公式里一起算。",
+      "chunk": "factor in the delay / forgot to factor in",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "排发布日期时要把商店审核周期也算进去",
+        "sentence": "Make sure we ___ the three-day app store review time when setting the launch date.",
+        "answer": "factor in"
+      },
+      "scenes": {
+        "daily": {
+          "en": "When comparing rent, remember to factor in commuting time and heating bills.",
+          "zh": "对比房租时，记得把通勤时间和取暖费也算进去。",
+          "highlight": "factor in"
+        },
+        "work": {
+          "en": "Make sure we factor in the three-day app store review time when setting the launch date.",
+          "zh": "定上线日期时，记得把三天应用商店审核时间也算进去。",
+          "highlight": "factor in"
+        },
+        "cet6": {
+          "en": "Traditional GDP figures rarely factor in the hidden cost of environmental damage.",
+          "zh": "传统的 GDP 数据很少将环境破坏的隐性成本计入其中。",
+          "highlight": "factor in"
+        }
+      },
+      "cet6Tip": "比 take into consideration 简洁干练得多，职场沟通极其加分。"
+    },
+    {
+      "id": "benchmark",
+      "word": "benchmark",
+      "phonetic": "/ˈbentʃmɑːrk/",
+      "pos": "n. / v.",
+      "level": "L1",
+      "shortMeaning": "基准线；行业标杆；对标测试",
+      "coreImage": "刻在石台上的标准刻度线，用来衡量自己这次跑得算好还是算差。",
+      "chunk": "industry benchmark / set a new benchmark",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们拿去年同期数据当基准线来做对比",
+        "sentence": "We used last year's holiday campaign as a ___ to evaluate this season's results.",
+        "answer": "benchmark"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Running a five-kilometer baseline gave me a clear benchmark to track my fitness.",
+          "zh": "先测跑一次五公里，让我对体能进步有了个清楚的基准线。",
+          "highlight": "a clear benchmark"
+        },
+        "work": {
+          "en": "We used last year's holiday campaign as a benchmark to evaluate this season's results.",
+          "zh": "我们用去年的假日活动作为基准，来评估本赛季的成绩。",
+          "highlight": "as a benchmark"
+        },
+        "cet6": {
+          "en": "Standardized reading tests are often used as a benchmark to compare school systems.",
+          "zh": "标准化阅读测试常被用作比较不同学校体系的基准。",
+          "highlight": "as a benchmark"
+        }
+      },
+      "cet6Tip": "运营复盘、AI 模型评测（model benchmark）和六级商业文章三处通吃。"
+    },
+    {
+      "id": "attribute",
+      "word": "attribute",
+      "phonetic": "/əˈtrɪbjuːt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "归因于；把…归功于",
+      "coreImage": "拿一根线把结果和背后的原因绑在一起，说清楚“这事怪谁或归功于谁”。",
+      "chunk": "attribute A to B / largely attributed to",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们把这次留存提升主要归功于更顺滑的新手引导",
+        "sentence": "We ___ most of the retention lift to the shorter onboarding tutorial.",
+        "answer": "attribute"
+      },
+      "scenes": {
+        "daily": {
+          "en": "My grandfather attributes his good health to walking five miles every morning.",
+          "zh": "我爷爷把好身体归功于每天早上走五英里路。",
+          "highlight": "attributes his good health to"
+        },
+        "work": {
+          "en": "We attribute most of the retention lift to the shorter onboarding tutorial.",
+          "zh": "我们把这次留存提升的大头归功于缩短后的新手引导。",
+          "highlight": "attribute most of"
+        },
+        "cet6": {
+          "en": "Historians attribute the city's rapid rise to its strategic location along trade routes.",
+          "zh": "历史学家将该城市的迅速崛起归因于其位于贸易要道的战略位置。",
+          "highlight": "attribute the city's"
+        }
+      },
+      "cet6Tip": "注意重音：动词读 /əˈtrɪbjuːt/（归因于），名词读 /ˈætrɪbjuːt/（属性/特质）。"
+    },
+    {
+      "id": "correlate",
+      "word": "correlate",
+      "phonetic": "/ˈkɒrəleɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "相互关联；呈相关性",
+      "coreImage": "两条曲线总是同升同降，说明两者之间存在统计上的联动关系（未必是因果）。",
+      "chunk": "correlate closely with / correlation vs causation",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "高屏幕使用时间往往和睡眠质量变差高度相关",
+        "sentence": "Heavy late-night screen use tends to ___ strongly with poorer sleep quality.",
+        "answer": "correlate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "For me, skipping morning sunlight seems to correlate directly with afternoon drowsiness.",
+          "zh": "对我来说，早上不晒太阳似乎和下午犯困直接相关。",
+          "highlight": "correlate directly with"
+        },
+        "work": {
+          "en": "Joining a guild on day one correlates strongly with thirty-day player retention.",
+          "zh": "首日加入公会的行为与三十日玩家留存呈强相关。",
+          "highlight": "correlates strongly with"
+        },
+        "cet6": {
+          "en": "Heavy late-night screen use tends to correlate strongly with poorer sleep quality.",
+          "zh": "深夜重度刷屏往往与较差的睡眠质量高度相关。",
+          "highlight": "correlate strongly with"
+        }
+      },
+      "cet6Tip": "数据分析与六级科普阅读必背：correlation does not imply causation（相关不等于因果）。"
+    },
+    {
+      "id": "fluctuate",
+      "word": "fluctuate",
+      "phonetic": "/ˈflʌktʃueɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "上下波动；起伏不定",
+      "coreImage": "像海浪一样忽高忽低地晃动，没有死死停在一个固定值上。",
+      "chunk": "fluctuate widely / seasonal fluctuations",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "旅游旺季机票价格每天都在剧烈波动",
+        "sentence": "Flight prices tend to ___ wildly during the weeks leading up to a holiday.",
+        "answer": "fluctuate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Flight prices tend to fluctuate wildly during the weeks leading up to a holiday.",
+          "zh": "节前那几周，机票价格往往会剧烈波动。",
+          "highlight": "fluctuate wildly"
+        },
+        "work": {
+          "en": "Daily active users naturally fluctuate between weekdays and weekends.",
+          "zh": "日活用户在工作日和周末之间本来就会自然波动。",
+          "highlight": "naturally fluctuate"
+        },
+        "cet6": {
+          "en": "Wind and solar output fluctuate with weather, making grid storage essential.",
+          "zh": "风电和光伏发电量随天气波动，因此电网储能至关重要。",
+          "highlight": "fluctuate with weather"
+        }
+      },
+      "cet6Tip": "图表汇报与六级阅读高频动词，名词 fluctuation（波动）。"
+    },
+    {
+      "id": "surge",
+      "word": "surge",
+      "phonetic": "/sɜːrdʒ/",
+      "pos": "v. / n.",
+      "level": "L2",
+      "shortMeaning": "激增；猛涨；浪潮",
+      "coreImage": "大浪突然拍岸涌上来，指标在极短时间内陡峭蹿升。",
+      "chunk": "a sudden surge in / surged by 40%",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "博主视频爆了之后，当天下载量猛增",
+        "sentence": "We saw a sudden ___ in sign-ups right after that creator's review went viral.",
+        "answer": "surge"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Ride-hailing prices always surge the minute it starts pouring outside.",
+          "zh": "外面一降大雨，网约车价格立马暴涨。",
+          "highlight": "always surge"
+        },
+        "work": {
+          "en": "We saw a sudden surge in sign-ups right after that creator's review went viral.",
+          "zh": "那位博主的评测视频爆火后，我们注册量瞬间猛增。",
+          "highlight": "a sudden surge in"
+        },
+        "cet6": {
+          "en": "Global demand for lithium surged as electric vehicle production expanded rapidly.",
+          "zh": "随着电动汽车产能迅速扩张，全球对锂的需求激增。",
+          "highlight": "demand for lithium surged"
+        }
+      },
+      "cet6Tip": "增速程度词：climb（缓升）< jump / rise sharply < surge / spike / soar（飙升）。"
+    },
+    {
+      "id": "diminish",
+      "word": "diminish",
+      "phonetic": "/dɪˈmɪnɪʃ/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "减弱；逐渐缩减；贬低",
+      "coreImage": "音量旋钮慢慢往下拧，规模、影响或热情一点点变小（mini = 小）。",
+      "chunk": "diminishing returns / diminish the impact",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "长时间加班到后面往往会出现边际收益递减",
+        "sentence": "Working past ten hours a day quickly hits ___ returns in creative jobs.",
+        "answer": "diminishing"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The novelty of a brand-new gadget usually diminishes after the first two weeks.",
+          "zh": "新买的电子设备新鲜感通常过两周就慢慢淡了。",
+          "highlight": "usually diminishes"
+        },
+        "work": {
+          "en": "Working past ten hours a day quickly hits diminishing returns in creative jobs.",
+          "zh": "在创意类工作里，每天干超过十小时很快就会碰上收益递减。",
+          "highlight": "diminishing returns"
+        },
+        "cet6": {
+          "en": "Online shortcuts should never diminish the value of deep, unhurried reading.",
+          "zh": "线上捷径绝不应削弱深度、从容阅读的价值。",
+          "highlight": "diminish the value"
+        }
+      },
+      "cet6Tip": "经济与管理神搭配 diminishing returns（边际收益递减）；六级常替换 decrease / weaken。"
+    },
+    {
+      "id": "assess",
+      "word": "assess",
+      "phonetic": "/əˈses/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "评估（风险、价值、局面）",
+      "coreImage": "在动手之前先冷静打量一圈，算清楚损失、风险或实际表现有多大。",
+      "chunk": "assess the impact / assess the risk",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "上线新改动前，我们先评估一下对老玩家的影响",
+        "sentence": "We need to ___ the potential impact on veteran players before changing the economy.",
+        "answer": "assess"
+      },
+      "scenes": {
+        "daily": {
+          "en": "After a month of training, I ran a timed mile to assess my progress.",
+          "zh": "练了一个月后，我计时跑了一英里来评估自己的进步。",
+          "highlight": "assess my progress"
+        },
+        "work": {
+          "en": "We need to assess the potential impact on veteran players before changing the economy.",
+          "zh": "改数值经济前，我们要先评估一下对老玩家的潜在影响。",
+          "highlight": "assess the potential impact"
+        },
+        "cet6": {
+          "en": "Inspectors were sent to assess structural damage following the coastal storm.",
+          "zh": "沿海风暴过后，检查人员被派去评估建筑结构受损情况。",
+          "highlight": "assess structural damage"
+        }
+      },
+      "cet6Tip": "完型微差：estimate 偏估算数字，assess 偏评估风险/影响/价值，evaluate 偏正式评定优劣。"
+    },
+    {
+      "id": "gauge",
+      "word": "gauge",
+      "phonetic": "/ɡeɪdʒ/",
+      "pos": "v. / n.",
+      "level": "L2",
+      "shortMeaning": "试探估量（情绪、反应、水温）",
+      "coreImage": "像拿温度计插进水里测测水温，提前摸清用户或对方的真实反应。",
+      "chunk": "gauge user interest / gauge the mood",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "先放个预告片试试水温，看看玩家兴趣如何",
+        "sentence": "We posted a short teaser on Discord to ___ player interest in the new mode.",
+        "answer": "gauge"
+      },
+      "scenes": {
+        "daily": {
+          "en": "It's hard to gauge how spicy a dish is just by looking at the menu photo.",
+          "zh": "光看菜单照片很难估准这道菜到底有多辣。",
+          "highlight": "hard to gauge"
+        },
+        "work": {
+          "en": "We posted a short teaser on Discord to gauge player interest in the new mode.",
+          "zh": "我们在 Discord 发了段短预告，试探一下玩家对新模式的兴趣。",
+          "highlight": "gauge player interest"
+        },
+        "cet6": {
+          "en": "Economists track small-business hiring to gauge the underlying health of the job market.",
+          "zh": "经济学家跟踪小企业招聘情况，以此衡量就业市场的深层健康度。",
+          "highlight": "gauge the underlying"
+        }
+      },
+      "cet6Tip": "注意拼写 g-a-u-g-e，发音同 cage 的韵母 /ɡeɪdʒ/；摸底调研时用它极地道。"
+    },
+    {
+      "id": "scrutinize",
+      "word": "scrutinize",
+      "phonetic": "/ˈskruːtənaɪz/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "仔细审视；逐字严查",
+      "coreImage": "拿起放大镜一寸一寸地挑毛病，确保没有隐藏漏洞或猫腻。",
+      "chunk": "scrutinize the contract / under close scrutiny",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "监管机构正严密审查大型科技公司的隐私条款",
+        "sentence": "Regulators are starting to ___ how major platforms train models on public posts.",
+        "answer": "scrutinize"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Always scrutinize the cancellation fine print before booking a cheap hotel.",
+          "zh": "订特价酒店前一定要拿放大镜看清楚退改条款的小字。",
+          "highlight": "scrutinize the cancellation"
+        },
+        "work": {
+          "en": "Legal will scrutinize every claim on the landing page before we run ads.",
+          "zh": "投放广告前，法务会逐条严查落地页上的每一句宣传口径。",
+          "highlight": "scrutinize every claim"
+        },
+        "cet6": {
+          "en": "Regulators are starting to scrutinize how major platforms train models on public posts.",
+          "zh": "监管机构正开始严密审查大平台如何用公开帖子训练模型。",
+          "highlight": "scrutinize how"
+        }
+      },
+      "cet6Tip": "名词 scrutiny（严密审查，under scrutiny 备受审视）在六级阅读出现率极高。"
+    },
+    {
+      "id": "discrepancy",
+      "word": "discrepancy",
+      "phonetic": "/dɪˈskrepənsi/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "不一致；数据对不上（出入）",
+      "coreImage": "两张本该完全一样的账单，摆在一起却差出了一截数字。",
+      "chunk": "a discrepancy between / spot a discrepancy",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们发现投放后台和内部埋点的数据对不上",
+        "sentence": "We spotted a 12% ___ between the ad network report and our internal dashboard.",
+        "answer": "discrepancy"
+      },
+      "scenes": {
+        "daily": {
+          "en": "There was a small discrepancy on the dinner receipt, so the manager fixed it immediately.",
+          "zh": "晚饭小票上有点出入，经理马上给改过来了。",
+          "highlight": "a small discrepancy"
+        },
+        "work": {
+          "en": "We spotted a 12% discrepancy between the ad network report and our internal dashboard.",
+          "zh": "我们发现广告平台报表和内部看板之间有 12% 的数据出入。",
+          "highlight": "a 12% discrepancy"
+        },
+        "cet6": {
+          "en": "Researchers investigated the wide discrepancy between self-reported screen time and actual logs.",
+          "zh": "研究者调查了人们自报屏幕时长与实际记录之间的巨大出入。",
+          "highlight": "the wide discrepancy"
+        }
+      },
+      "cet6Tip": "数据对账神词，专指“本该一致但对不上的差额”，比 difference 精准得多。"
+    },
+    {
+      "id": "significant",
+      "word": "significant",
+      "phonetic": "/sɪɡˈnɪfɪkənt/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "显著的；有统计意义的；重大的",
+      "coreImage": "变化大到绝不是巧合或噪音，足以真正改变结论。",
+      "chunk": "statistically significant / a significant drop",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "样本量太小，这次差异还不具备统计显著性",
+        "sentence": "The sample size is still too small to tell if the lift is statistically ___.",
+        "answer": "significant"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Switching to a standing desk made a significant difference to my lower back.",
+          "zh": "换成升降桌对我的腰背改善特别明显。",
+          "highlight": "a significant difference"
+        },
+        "work": {
+          "en": "The sample size is still too small to tell if the lift is statistically significant.",
+          "zh": "样本量还太小，看不出这次提升是否具备统计显著性。",
+          "highlight": "statistically significant"
+        },
+        "cet6": {
+          "en": "Even a significant cut in commute time can noticeably boost overall life satisfaction.",
+          "zh": "哪怕只是显著缩短通勤时间，也能明显提升整体生活满意度。",
+          "highlight": "a significant cut"
+        }
+      },
+      "cet6Tip": "A/B 测试和六级社科论文高频词，反义词 insignificant / negligible（微不足道的）。"
+    },
+    {
+      "id": "consistent",
+      "word": "consistent",
+      "phonetic": "/kənˈsɪstənt/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "稳定持续的；前后一致的",
+      "coreImage": "不忽冷忽热，今天、明天、下周都保持同一水准和同一口径。",
+      "chunk": "stay consistent / consistent with",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "学语言最怕三天打鱼两天晒网，贵在稳定持续",
+        "sentence": "Short, ___ daily practice beats cramming for four hours every Sunday.",
+        "answer": "consistent"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Short, consistent daily practice beats cramming for four hours every Sunday.",
+          "zh": "每天短而稳定的练习，远胜过每逢周日突击学四个小时。",
+          "highlight": "consistent daily practice"
+        },
+        "work": {
+          "en": "These results are consistent with what we saw in last month's usability tests.",
+          "zh": "这批结果和我们上个月可用性测试里看到的现象完全吻合。",
+          "highlight": "consistent with"
+        },
+        "cet6": {
+          "en": "The study found consistent evidence linking green spaces to lower urban stress levels.",
+          "zh": "该研究发现了前后一致的证据，表明绿地与更低的城市压力水平相关。",
+          "highlight": "consistent evidence"
+        }
+      },
+      "cet6Tip": "双义都要熟：be consistent with（与…吻合）；consistent effort（持之以恒的努力）。"
+    },
+    {
+      "id": "verify",
+      "word": "verify",
+      "phonetic": "/ˈverɪfaɪ/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "核实；验证真伪",
+      "coreImage": "不轻信传闻或单方说法，亲自查原始记录把真假坐实（ver = 真）。",
+      "chunk": "verify the numbers / verify before shipping",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "发给高层前，先核实一下这组归因数据",
+        "sentence": "Let's ___ the raw event logs before we include this chart in the deck.",
+        "answer": "verify"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I always verify a restaurant's hours online before driving across town.",
+          "zh": "开车跨半个城去吃饭前，我总会先在网上核实一下营业时间。",
+          "highlight": "verify a restaurant's"
+        },
+        "work": {
+          "en": "Let's verify the raw event logs before we include this chart in the deck.",
+          "zh": "把这张图放进汇报 PPT 前，我们先核实一下原始事件日志。",
+          "highlight": "verify the raw"
+        },
+        "cet6": {
+          "en": "Fact-checkers rely on primary sources to verify viral claims online.",
+          "zh": "事实核查人员依靠一手资料来验证网上疯传的说法。",
+          "highlight": "verify viral claims"
+        }
+      },
+      "cet6Tip": "比 check 更强调“用证据证实真伪”；同义词 confirm / validate。"
+    }
+  ]
+}

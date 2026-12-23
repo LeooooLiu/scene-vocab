@@ -1,0 +1,826 @@
+{
+  "theme": {
+    "id": "problem-solving",
+    "title": "问题排查、卡点与应对",
+    "subtitle": "找根因、绕障碍、止损与修复",
+    "order": 2
+  },
+  "words": [
+    {
+      "id": "figure-out",
+      "word": "figure out",
+      "phonetic": "/ˈfɪɡjər aʊt/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "搞清楚；想出办法",
+      "coreImage": "把一团乱麻理出线头，终于算明白怎么回事或该怎么办。",
+      "chunk": "figure out why / figure it out",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们还在排查为什么昨天留存掉了一截",
+        "sentence": "We're still trying to ___ why day-one retention dipped yesterday.",
+        "answer": "figure out"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Don't stress—we'll figure out a way to get back before the last subway.",
+          "zh": "别慌，我们总能想出办法在末班地铁前赶回去。",
+          "highlight": "figure out a way"
+        },
+        "work": {
+          "en": "We're still trying to figure out why day-one retention dipped yesterday.",
+          "zh": "我们还在排查昨天次日留存为什么掉了一截。",
+          "highlight": "figure out why"
+        },
+        "cet6": {
+          "en": "Researchers spent years trying to figure out how migrating birds sense magnetic fields.",
+          "zh": "研究人员花了数年时间，试图弄清候鸟如何感知磁场。",
+          "highlight": "figure out how"
+        }
+      },
+      "cet6Tip": "日常和职场最高频短语之一，替代生硬的 understand / find a solution。"
+    },
+    {
+      "id": "bottleneck",
+      "word": "bottleneck",
+      "phonetic": "/ˈbɒtlnek/",
+      "pos": "n.",
+      "level": "L1",
+      "shortMeaning": "瓶颈；卡脖子环节",
+      "coreImage": "瓶肚再大，水也只能从窄窄的瓶颈慢慢往外倒——拖慢整条流程的那个窄口。",
+      "chunk": "the biggest bottleneck / remove a bottleneck",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "目前整个流程最大的卡点在人工审核",
+        "sentence": "Right now, manual review is the biggest ___ in our content pipeline.",
+        "answer": "bottleneck"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The security check at Gate B became a huge bottleneck during the holiday rush.",
+          "zh": "假期高峰期，B 口安检成了个大堵点。",
+          "highlight": "a huge bottleneck"
+        },
+        "work": {
+          "en": "Right now, manual review is the biggest bottleneck in our content pipeline.",
+          "zh": "目前人工审核是我们内容流水线里最大的瓶颈。",
+          "highlight": "the biggest bottleneck"
+        },
+        "cet6": {
+          "en": "Aging power grids have become a major bottleneck in the shift toward clean energy.",
+          "zh": "老化的电网已成为向清洁能源转型的主要瓶颈。",
+          "highlight": "a major bottleneck"
+        }
+      },
+      "cet6Tip": "讲项目复盘、MBA 案例分析、六级科技经济阅读都极好用，画面感强。"
+    },
+    {
+      "id": "tackle",
+      "word": "tackle",
+      "phonetic": "/ˈtækl/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "着手攻克；硬刚难题",
+      "coreImage": "源自橄榄球迎面扑倒对手，带着劲头主动去啃一块难啃的硬骨头。",
+      "chunk": "tackle a challenge / tackle the hardest part first",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "趁上午精力好，先把最难的那个 bug 啃下来",
+        "sentence": "Let's ___ the trickiest integration bug first while everyone is fresh.",
+        "answer": "tackle"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I finally decided to tackle the messy closet this Sunday afternoon.",
+          "zh": "我终于决定这个周日下午把那堆乱糟糟的衣柜彻底收拾了。",
+          "highlight": "tackle the messy closet"
+        },
+        "work": {
+          "en": "Let's tackle the trickiest integration bug first while everyone is fresh.",
+          "zh": "趁大家刚上班精力好，我们先把最棘手的联调 bug 攻克掉。",
+          "highlight": "tackle the trickiest"
+        },
+        "cet6": {
+          "en": "International cooperation is essential to tackle cross-border plastic pollution.",
+          "zh": "要解决跨境塑料污染问题，国际合作至关重要。",
+          "highlight": "tackle cross-border"
+        }
+      },
+      "cet6Tip": "六级作文必备动词，用 tackle / address 替换千篇一律的 solve。"
+    },
+    {
+      "id": "work-around",
+      "word": "work around",
+      "phonetic": "/wɜːrk əˈraʊnd/",
+      "pos": "phr. v. / n.",
+      "level": "L1",
+      "shortMeaning": "绕过限制；临时变通方案",
+      "coreImage": "正路被石头堵死了，不硬撞，先找一条旁边能走通的小路把事办成。",
+      "chunk": "find a workaround / work around the limit",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "接口暂时修不了，我们先搭个临时变通方案",
+        "sentence": "Until the vendor fixes the API, we built a quick ___ to keep orders flowing.",
+        "answer": "workaround"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The restaurant doesn't take reservations, so we worked around it by going at 5:30.",
+          "zh": "那家馆子不接受预约，我们就变通了一下，五点半提前过去吃。",
+          "highlight": "worked around it"
+        },
+        "work": {
+          "en": "Until the vendor fixes the API, we built a quick workaround to keep orders flowing.",
+          "zh": "在供应商修好接口前，我们先搭了个临时变通方案保证订单不停。",
+          "highlight": "a quick workaround"
+        },
+        "cet6": {
+          "en": "Small startups often invent clever ways to work around tight hardware budgets.",
+          "zh": "小型初创公司经常能想出巧妙办法来绕过紧张的硬件预算限制。",
+          "highlight": "work around"
+        }
+      },
+      "cet6Tip": "动词分开写 work around，名词合写 workaround（临时兜底方案），产品与研发高频词。"
+    },
+    {
+      "id": "pinpoint",
+      "word": "pinpoint",
+      "phonetic": "/ˈpɪnpɔɪnt/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "精准定位（原因/位置）",
+      "coreImage": "拿一根大头针，分毫不差地扎在地图上唯一正确的那个小点上。",
+      "chunk": "pinpoint the cause / pinpoint the exact moment",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "日志帮我们精准定位到了出问题的那一步",
+        "sentence": "The error logs helped us ___ the exact step where users dropped off.",
+        "answer": "pinpoint"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I know something tastes different in this soup, but I can't pinpoint what it is.",
+          "zh": "我喝出这碗汤味道有点不一样，但说不准具体差在哪儿。",
+          "highlight": "pinpoint what it is"
+        },
+        "work": {
+          "en": "The error logs helped us pinpoint the exact step where users dropped off.",
+          "zh": "报错日志帮我们精准定位到了用户流失的那一步。",
+          "highlight": "pinpoint the exact step"
+        },
+        "cet6": {
+          "en": "New brain scans allow doctors to pinpoint damaged tissue with remarkable accuracy.",
+          "zh": "新型脑部扫描让医生能以极高精度定位受损组织。",
+          "highlight": "pinpoint damaged tissue"
+        }
+      },
+      "cet6Tip": "比 find out precisely 更有力；六级阅读常与 identify accurately 构成同义替换。"
+    },
+    {
+      "id": "fall-short",
+      "word": "fall short",
+      "phonetic": "/fɔːl ʃɔːrt/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "未达预期；差了一截",
+      "coreImage": "箭射出去没够着靶子，在目标线前面提前掉了下来。",
+      "chunk": "fall short of expectations",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "这次促销活动营收没达到预期目标",
+        "sentence": "Overall traffic looked strong, but paid conversion still ___ of our target.",
+        "answer": "fell short"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The movie had a huge budget, yet the story fell short of the hype.",
+          "zh": "这部电影预算超大，但剧情完全没达到宣传的预期。",
+          "highlight": "fell short of the hype"
+        },
+        "work": {
+          "en": "Overall traffic looked strong, but paid conversion still fell short of our target.",
+          "zh": "整体流量看着不错，但付费转化还是没够着我们的目标。",
+          "highlight": "fell short of"
+        },
+        "cet6": {
+          "en": "Several voluntary climate pledges have fallen short of what scientists say is needed.",
+          "zh": "多项自愿气候承诺并未达到科学家所要求的力度。",
+          "highlight": "fallen short of"
+        }
+      },
+      "cet6Tip": "汇报数据不达标时比 failed 更专业客观；六级阅读常对应 fail to meet / be insufficient。"
+    },
+    {
+      "id": "backfire",
+      "word": "backfire",
+      "phonetic": "/ˌbækˈfaɪər/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "适得其反；弄巧成拙",
+      "coreImage": "本来想往前开火，结果枪口反冲炸到了自己脸上。",
+      "chunk": "backfire badly / the plan backfired",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "太频繁推弹窗反而适得其反，把老用户逼走了",
+        "sentence": "Sending daily push alerts ___ and caused a wave of uninstalls.",
+        "answer": "backfired"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Skipping lunch to save time usually backfires—I end up snacking all afternoon.",
+          "zh": "为了省时间不吃午饭通常会适得其反，结果一下午都在吃零食。",
+          "highlight": "usually backfires"
+        },
+        "work": {
+          "en": "Sending daily push alerts backfired and caused a wave of uninstalls.",
+          "zh": "天天发推送弹窗适得其反，引发了一波卸载。",
+          "highlight": "backfired"
+        },
+        "cet6": {
+          "en": "Overly strict workplace monitoring can backfire by eroding employee trust and creativity.",
+          "zh": "过度严苛的职场监控可能适得其反，侵蚀员工的信任与创造力。",
+          "highlight": "can backfire by"
+        }
+      },
+      "cet6Tip": "表达“好心办坏事/起反效果”的神词；六级阅读常与 have the opposite effect 对应。"
+    },
+    {
+      "id": "break-down",
+      "word": "break down",
+      "phonetic": "/breɪk daʊn/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "拆解（任务/数据）；出故障",
+      "coreImage": "把一块大石头敲碎成好拿的小块（拆解），或者机器突然散架罢工（故障）。",
+      "chunk": "break it down into / break down by region",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "把大目标拆解成每周能验收的小步骤",
+        "sentence": "Let's ___ this project ___ into weekly milestones so it feels manageable.",
+        "answer": "break ... down"
+      },
+      "scenes": {
+        "daily": {
+          "en": "My car broke down halfway up the mountain, right where there was no signal.",
+          "zh": "我的车在半山腰抛锚了，偏偏那儿还没信号。",
+          "highlight": "broke down"
+        },
+        "work": {
+          "en": "Let's break this project down into weekly milestones so it feels manageable.",
+          "zh": "我们把这个项目拆解成每周里程碑，推进起来更有掌控感。",
+          "highlight": "break this project down"
+        },
+        "cet6": {
+          "en": "The report breaks down household spending into housing, food, and healthcare.",
+          "zh": "报告将家庭支出拆分为住房、食品和医疗三大类。",
+          "highlight": "breaks down household spending"
+        }
+      },
+      "cet6Tip": "名词 breakdown 也很高频，如 a cost breakdown（费用明细）或 communication breakdown（沟通破裂）。"
+    },
+    {
+      "id": "rule-out",
+      "word": "rule out",
+      "phonetic": "/ruːl aʊt/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "排除（某种可能）",
+      "coreImage": "拿红笔在备选清单上划掉一条线，确定它不在考虑范围内。",
+      "chunk": "rule out the possibility / can't rule it out",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "先做个排查，排除服务端超时的可能",
+        "sentence": "We ran a quick load test to ___ server timeout as the cause.",
+        "answer": "rule out"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I wouldn't rule out moving abroad someday, though I have no concrete plans yet.",
+          "zh": "我不会排除将来去国外生活的可能，虽然现在还没具体计划。",
+          "highlight": "rule out"
+        },
+        "work": {
+          "en": "We ran a quick load test to rule out server timeout as the cause.",
+          "zh": "我们跑了个快速压测，排除了服务端超时这个原因。",
+          "highlight": "rule out"
+        },
+        "cet6": {
+          "en": "Doctors ordered an extra scan to rule out any hidden heart condition.",
+          "zh": "医生加做了一次扫描，以排除任何潜在的心脏隐患。",
+          "highlight": "rule out"
+        }
+      },
+      "cet6Tip": "六级高频同义替换 exclude / eliminate；排查问题与讨论选项时非常实用。"
+    },
+    {
+      "id": "iron-out",
+      "word": "iron out",
+      "phonetic": "/ˈaɪərn aʊt/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "抚平小毛病；理顺收尾细节",
+      "coreImage": "像拿电熨斗把衬衫上最后几道小褶皱烫平，主体没问题，只是把小卡顿理顺。",
+      "chunk": "iron out the details / iron out minor bugs",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "核心框架已通，这周再把最后几个小细节磨顺",
+        "sentence": "The core flow works—we just need two days to ___ a few minor edge cases.",
+        "answer": "iron out"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Moving in together takes patience while you iron out small daily habits.",
+          "zh": "刚住到一起得有点耐心，慢慢把生活里的小习惯磨合顺。",
+          "highlight": "iron out"
+        },
+        "work": {
+          "en": "The core flow works—we just need two days to iron out a few minor edge cases.",
+          "zh": "主流程已经跑通了，我们再花两天把几个边角小问题理顺就行。",
+          "highlight": "iron out"
+        },
+        "cet6": {
+          "en": "Negotiators stayed up late to iron out the remaining wording differences in the treaty.",
+          "zh": "谈判代表熬夜把条约中仅剩的措辞分歧一一敲平。",
+          "highlight": "iron out"
+        }
+      },
+      "cet6Tip": "外企极爱用，专指解决“小问题/最后细节”，不用于解决毁灭性大灾难。"
+    },
+    {
+      "id": "root-cause",
+      "word": "root cause",
+      "phonetic": "/ruːt kɔːz/",
+      "pos": "n.",
+      "level": "L1",
+      "shortMeaning": "根本原因",
+      "coreImage": "杂草剪掉还会长，必须顺着茎挖到泥土最深处的那条主根。",
+      "chunk": "dig into the root cause / get to the root cause",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "还在深挖这次转化异常的根本原因",
+        "sentence": "I'm still digging into the ___ of the sudden drop in sign-ups.",
+        "answer": "root cause"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Painkillers help for a while, but you should find the root cause of those headaches.",
+          "zh": "止痛药能顶一阵，但你得查清楚老头疼的根本原因。",
+          "highlight": "the root cause"
+        },
+        "work": {
+          "en": "I'm still digging into the root cause of the sudden drop in sign-ups.",
+          "zh": "我还在深挖注册量突然下滑的根本原因。",
+          "highlight": "the root cause"
+        },
+        "cet6": {
+          "en": "Long-term solutions must target the root causes of youth unemployment rather than short-term fixes.",
+          "zh": "长期方案必须直击青年失业的根本原因，而非权宜之计。",
+          "highlight": "the root causes"
+        }
+      },
+      "cet6Tip": "复盘报告、面试讲案例、六级议论文通用硬通货，常与 symptom（表象）对比使用。"
+    },
+    {
+      "id": "sort-out",
+      "word": "sort out",
+      "phonetic": "/sɔːrt aʊt/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "理顺；妥善摆平",
+      "coreImage": "把混在一起的零件分门别类摆整齐，顺手把乱局处理妥当。",
+      "chunk": "sort things out / get it sorted out",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "放心，账单出错的事我明天打电话处理好",
+        "sentence": "Don't worry about the billing error—I'll call the bank and ___ it ___ tomorrow.",
+        "answer": "sort ... out"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Don't worry about the billing error—I'll call the bank and sort it out tomorrow.",
+          "zh": "账单报错别操心，我明天给银行打电话摆平。",
+          "highlight": "sort it out"
+        },
+        "work": {
+          "en": "Once we sort out the permissions issue, the new dashboard will be ready to share.",
+          "zh": "权限问题理顺之后，这个新数据看板就能发给大家了。",
+          "highlight": "sort out"
+        },
+        "cet6": {
+          "en": "Consumers often need reliable labels to sort out genuinely eco-friendly products from hype.",
+          "zh": "消费者往往需要可靠标签，以便从噱头中甄别出真正环保的产品。",
+          "highlight": "sort out"
+        }
+      },
+      "cet6Tip": "英美日常和职场超高频，既表“分类甄别”，也表“把麻烦事搞定”。"
+    },
+    {
+      "id": "mitigate",
+      "word": "mitigate",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "减轻；缓解（风险或损害）",
+      "coreImage": "风暴没法彻底消失，但你提前加装了防波堤，把冲击力降到可控范围。",
+      "chunk": "mitigate the risk / mitigate the impact",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "采用灰度发布来降低版本上线的风险",
+        "sentence": "We're rolling out to 10% of users first to ___ the risk of a major outage.",
+        "answer": "mitigate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Drinking plenty of water on a long flight helps mitigate jet lag.",
+          "zh": "长途飞行时多喝水有助于减轻倒时差的不适。",
+          "highlight": "mitigate jet lag"
+        },
+        "work": {
+          "en": "We're rolling out to 10% of users first to mitigate the risk of a major outage.",
+          "zh": "我们先向 10% 的用户灰度发布，以降低大面积故障的风险。",
+          "highlight": "mitigate the risk"
+        },
+        "cet6": {
+          "en": "Urban parks play a vital role in mitigating extreme summer heat in megacities.",
+          "zh": "城市公园在缓解超大城市夏季极端高温方面起着关键作用。",
+          "highlight": "mitigating extreme summer heat"
+        }
+      },
+      "cet6Tip": "外企风控与六级环保/经济话题高频词，常与 alleviate / ease / reduce 构成同义替换。"
+    },
+    {
+      "id": "remedy",
+      "word": "remedy",
+      "phonetic": "/ˈremədi/",
+      "pos": "n. / v.",
+      "level": "L2",
+      "shortMeaning": "补救措施；疗法；纠正",
+      "coreImage": "对症下药的那副药方，既指治病的法子，也指纠偏的补救方案。",
+      "chunk": "a quick remedy / remedy the situation",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "仅靠罚款并不是根治污染的有效补救办法",
+        "sentence": "Modest fines alone are rarely an effective ___ for corporate pollution.",
+        "answer": "remedy"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Warm honey lemon water is my grandmother's favorite home remedy for a sore throat.",
+          "zh": "温蜂蜜柠檬水是我奶奶治嗓子疼最爱用的土方子。",
+          "highlight": "home remedy"
+        },
+        "work": {
+          "en": "We offered free in-game compensation to remedy the unexpected server downtime.",
+          "zh": "我们发放了免费游戏内补偿，以补救这次意外停服。",
+          "highlight": "remedy the unexpected"
+        },
+        "cet6": {
+          "en": "Modest fines alone are rarely an effective remedy for corporate pollution.",
+          "zh": "单靠数额不高的罚款，很少能成为治理企业污染的有效补救措施。",
+          "highlight": "an effective remedy"
+        }
+      },
+      "cet6Tip": "写作替换 solution / fix 的高分词；作动词表“补救、纠正（缺陷）”。"
+    },
+    {
+      "id": "diagnose",
+      "word": "diagnose",
+      "phonetic": "/ˌdaɪəɡˈnoʊs/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "诊断；查明病灶/症结",
+      "coreImage": "像医生拿着听诊器逐项检查，从一堆症状里锁定真正的病根。",
+      "chunk": "diagnose the issue / diagnose early",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "花了一小时才诊断出卡顿的真正原因",
+        "sentence": "It took our engineers an hour to ___ why the checkout page kept freezing.",
+        "answer": "diagnose"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The mechanic diagnosed the strange rattling sound in less than five minutes.",
+          "zh": "修车师傅不到五分钟就查出了那阵奇怪异响的毛病。",
+          "highlight": "diagnosed the strange"
+        },
+        "work": {
+          "en": "It took our engineers an hour to diagnose why the checkout page kept freezing.",
+          "zh": "工程师花了一个小时才诊断出结账页面老卡死的原因。",
+          "highlight": "diagnose why"
+        },
+        "cet6": {
+          "en": "AI imaging models are helping rural clinics diagnose lung conditions much earlier.",
+          "zh": "AI 影像模型正帮助乡村诊所更早地诊断肺部疾病。",
+          "highlight": "diagnose lung conditions"
+        }
+      },
+      "cet6Tip": "名词 diagnosis（诊断）；科技医疗与系统排障场景都极高频。"
+    },
+    {
+      "id": "deteriorate",
+      "word": "deteriorate",
+      "phonetic": "/dɪˈtɪriəreɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "恶化；每况愈下",
+      "coreImage": "状态像下坡路一样肉眼可见地变差、腐朽或走下坡。",
+      "chunk": "deteriorate rapidly / deteriorating quality",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "如果不及时维护，基础设施会迅速恶化",
+        "sentence": "Without regular funding, public transit systems can ___ surprisingly fast.",
+        "answer": "deteriorate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The weather started to deteriorate quickly, so we headed back down the trail.",
+          "zh": "天气突然迅速转坏，我们就赶紧往山下撤了。",
+          "highlight": "deteriorate quickly"
+        },
+        "work": {
+          "en": "If we ignore response latency now, user experience will deteriorate during peak hours.",
+          "zh": "如果现在不管响应延迟，高峰期的用户体验会明显恶化。",
+          "highlight": "will deteriorate"
+        },
+        "cet6": {
+          "en": "Without regular funding, public transit systems can deteriorate surprisingly fast.",
+          "zh": "如果缺乏持续资金维护，公共交通系统会以惊人速度老化恶化。",
+          "highlight": "deteriorate surprisingly fast"
+        }
+      },
+      "cet6Tip": "六级高频词，比 get worse 更精准；同义词 worsen / decline，反义词 improve。"
+    },
+    {
+      "id": "trigger",
+      "word": "trigger",
+      "phonetic": "/ˈtrɪɡər/",
+      "pos": "v. / n.",
+      "level": "L2",
+      "shortMeaning": "触发；引发（连锁反应）",
+      "coreImage": "手指轻轻扣动扳机，瞬间引爆后面一连串反应。",
+      "chunk": "trigger a reaction / trigger an alert",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "价格微调在玩家社区里引发了热烈讨论",
+        "sentence": "Even a small pricing tweak can ___ a heated debate in the player community.",
+        "answer": "trigger"
+      },
+      "scenes": {
+        "daily": {
+          "en": "For me, lack of sleep is the biggest trigger for afternoon sugar cravings.",
+          "zh": "对我来说，睡眠不足是下午特别馋甜食的最大诱因。",
+          "highlight": "the biggest trigger"
+        },
+        "work": {
+          "en": "Even a small pricing tweak can trigger a heated debate in the player community.",
+          "zh": "哪怕是很小的定价调整，也可能在玩家社区引发激烈讨论。",
+          "highlight": "trigger a heated debate"
+        },
+        "cet6": {
+          "en": "A sudden rise in energy prices often triggers broader inflation across consumer goods.",
+          "zh": "能源价格骤升往往会引发消费品领域的全面通胀。",
+          "highlight": "triggers broader inflation"
+        }
+      },
+      "cet6Tip": "替代 cause 的强画面动词，常与 spark / set off / provoke 构成同义替换。"
+    },
+    {
+      "id": "complicate",
+      "word": "complicate",
+      "phonetic": "/ˈkɒmplɪkeɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "使复杂化；添乱",
+      "coreImage": "本来清清楚楚的两条线，硬多绕进去几个死结，让事情更难解开。",
+      "chunk": "complicate matters / overcomplicate",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "别把第一版功能做得太复杂，先跑通核心流",
+        "sentence": "Adding custom permissions in version one would only ___ the rollout.",
+        "answer": "complicate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Changing flights at the last minute complicated our whole airport pickup plan.",
+          "zh": "临时改航班把我们整个接机安排全搞复杂了。",
+          "highlight": "complicated our whole"
+        },
+        "work": {
+          "en": "Adding custom permissions in version one would only complicate the rollout.",
+          "zh": "在第一版就加自定义权限只会让上线变得更复杂。",
+          "highlight": "complicate the rollout"
+        },
+        "cet6": {
+          "en": "Conflicting national standards continue to complicate global efforts to regulate AI safety.",
+          "zh": "各国标准不一，持续让全球监管 AI 安全的努力变得更加复杂。",
+          "highlight": "complicate global efforts"
+        }
+      },
+      "cet6Tip": "衍生词 overcomplicate（把简单事搞复杂）在职场开会时超级常用。"
+    },
+    {
+      "id": "vulnerable",
+      "word": "vulnerable",
+      "phonetic": "/ˈvʌlnərəbl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "脆弱的；易受冲击的",
+      "coreImage": "像没穿盔甲的软肋，稍微受到一点风吹草动或攻击就容易受伤。",
+      "chunk": "vulnerable to / vulnerable groups",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "依赖单一渠道让业务极易受到算法变动冲击",
+        "sentence": "Relying on a single traffic channel leaves a business ___ to algorithm changes.",
+        "answer": "vulnerable"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Being honest about your mistakes feels vulnerable, yet it usually builds real trust.",
+          "zh": "坦诚自己的失误会让人觉得有点暴露软肋，但往往最能建立真正的信任。",
+          "highlight": "feels vulnerable"
+        },
+        "work": {
+          "en": "Relying on a single traffic channel leaves a business vulnerable to algorithm changes.",
+          "zh": "只依赖单一流量渠道会让业务在算法变动面前非常脆弱。",
+          "highlight": "vulnerable to"
+        },
+        "cet6": {
+          "en": "Coastal cities remain especially vulnerable to rising sea levels and stronger storms.",
+          "zh": "沿海城市在海平面上升和更强风暴面前依然格外脆弱。",
+          "highlight": "especially vulnerable to"
+        }
+      },
+      "cet6Tip": "固定搭配 be vulnerable to...；六级常与 exposed to / susceptible to 互换。"
+    },
+    {
+      "id": "obstacle",
+      "word": "obstacle",
+      "phonetic": "/ˈɒbstəkl/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "障碍；拦路虎",
+      "coreImage": "横在跑道正中间的一块大路障，不跨过去或移开就没法往前跑。",
+      "chunk": "overcome an obstacle / major obstacle to",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "跨部门审批慢是我们目前最大的障碍",
+        "sentence": "Slow cross-team sign-off has been the biggest ___ to shipping faster.",
+        "answer": "obstacle"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Lack of time isn't always the real obstacle—sometimes it's just low energy after work.",
+          "zh": "没时间未必是真正的障碍，有时只是下班后精力耗光了。",
+          "highlight": "the real obstacle"
+        },
+        "work": {
+          "en": "Slow cross-team sign-off has been the biggest obstacle to shipping faster.",
+          "zh": "跨团队审批慢一直是加快交付节奏的最大障碍。",
+          "highlight": "the biggest obstacle to"
+        },
+        "cet6": {
+          "en": "High upfront costs remain a significant obstacle to widespread adoption of heat pumps.",
+          "zh": "高昂的前期成本仍是热泵普及的一大障碍。",
+          "highlight": "a significant obstacle to"
+        }
+      },
+      "cet6Tip": "后面固定接介词 to；六级写作常与 barrier / hurdle 交替使用避免重复。"
+    },
+    {
+      "id": "disrupt",
+      "word": "disrupt",
+      "phonetic": "/dɪsˈrʌpt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "打乱；颠覆（原有秩序）",
+      "coreImage": "原本平顺运行的齿轮突然被撬断节奏，既可指“捣乱中断”，也指行业“颠覆式创新”。",
+      "chunk": "disrupt the workflow / disrupt the industry",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "希望这次迁移尽量不要打乱正常的线上服务",
+        "sentence": "We scheduled the database migration at 3 a.m. so it won't ___ live gameplay.",
+        "answer": "disrupt"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Constant phone notifications seriously disrupt deep focus when you're trying to read.",
+          "zh": "看书时不停弹出来的手机通知会严重打断深度专注。",
+          "highlight": "seriously disrupt"
+        },
+        "work": {
+          "en": "We scheduled the database migration at 3 a.m. so it won't disrupt live gameplay.",
+          "zh": "我们把数据库迁移排在凌晨三点，免得打断线上玩家游玩。",
+          "highlight": "disrupt live gameplay"
+        },
+        "cet6": {
+          "en": "Generative AI tools are beginning to disrupt traditional creative and legal workflows.",
+          "zh": "生成式 AI 工具正开始颠覆传统的创意和法律工作流。",
+          "highlight": "disrupt traditional"
+        }
+      },
+      "cet6Tip": "注意程度分级：disturb（轻微打扰）< disrupt（打乱中断/颠覆）< devastate（彻底毁坏）。"
+    },
+    {
+      "id": "chronic",
+      "word": "chronic",
+      "phonetic": "/ˈkrɒnɪk/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "长期慢性的；积重难返的（多指坏事）",
+      "coreImage": "不是突发一阵就过去，而是像慢性老毛病一样常年拖着甩不掉。",
+      "chunk": "chronic shortage / chronic stress",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "长期睡眠不足会悄悄拉低判断力和免疫力",
+        "sentence": "___ sleep deprivation gradually weakens both memory and immune function.",
+        "answer": "Chronic"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Sitting ten hours a day gave me chronic neck stiffness.",
+          "zh": "每天坐十个小时让我落下了长期脖子僵硬的毛病。",
+          "highlight": "chronic neck stiffness"
+        },
+        "work": {
+          "en": "Frequent late-night hotfixes point to a chronic testing gap, not just bad luck.",
+          "zh": "频繁半夜打补丁说明测试环节存在长期顽疾，而不只是运气差。",
+          "highlight": "a chronic testing gap"
+        },
+        "cet6": {
+          "en": "Chronic sleep deprivation gradually weakens both memory and immune function.",
+          "zh": "长期慢性睡眠不足会逐渐削弱记忆力和免疫功能。",
+          "highlight": "Chronic sleep deprivation"
+        }
+      },
+      "cet6Tip": "辨析：long-term 中性，sustained 偏正面持续，chronic 专门形容负面顽疾/长期短缺。"
+    },
+    {
+      "id": "alleviate",
+      "word": "alleviate",
+      "phonetic": "/əˈliːvieɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "缓和；减轻（痛苦、压力、负担）",
+      "coreImage": "把压在肩上的沉重担子拿掉一半，让人松一口气（词根 lev = 轻）。",
+      "chunk": "alleviate pressure / alleviate traffic",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "加个自动回复模板，缓解客服高峰期压力",
+        "sentence": "Adding quick-reply macros helped ___ the workload during launch week.",
+        "answer": "alleviate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "A short evening walk really helps alleviate the mental fatigue from staring at screens.",
+          "zh": "晚饭后散一小会儿步，真的能缓解盯了一天屏幕的精神疲惫。",
+          "highlight": "alleviate the mental fatigue"
+        },
+        "work": {
+          "en": "Adding quick-reply macros helped alleviate the workload during launch week.",
+          "zh": "加上快捷回复模板后，首发周的客服工作量明显缓解了。",
+          "highlight": "alleviate the workload"
+        },
+        "cet6": {
+          "en": "Targeted subsidies were introduced to alleviate the financial burden on young families.",
+          "zh": "相关部门推出定向补贴，以减轻年轻家庭的经济负担。",
+          "highlight": "alleviate the financial burden"
+        }
+      },
+      "cet6Tip": "六级高频黄金词，常与 ease / relieve / mitigate 互换，作文里提对策超顺手。"
+    },
+    {
+      "id": "preventive",
+      "word": "preventive",
+      "phonetic": "/prɪˈventɪv/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "预防性的；防患于未然的",
+      "coreImage": "在火还没烧起来之前，先把干草搬走、装好烟感报警器。",
+      "chunk": "preventive measures / preventive maintenance",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "投入预防性医疗比生大病后再治划算得多",
+        "sentence": "Investing in ___ healthcare saves far more money than treating late-stage illness.",
+        "answer": "preventive"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Getting an annual dental checkup is cheap preventive care compared to a root canal.",
+          "zh": "比起做根管治疗，每年洗一次牙查一次口简直是最划算的预防性护理。",
+          "highlight": "preventive care"
+        },
+        "work": {
+          "en": "We added automated sanity checks as a preventive measure against bad config pushes.",
+          "zh": "我们加了自动校验作为预防措施，防止把错误配置推上线。",
+          "highlight": "a preventive measure"
+        },
+        "cet6": {
+          "en": "Investing in preventive healthcare saves far more money than treating late-stage illness.",
+          "zh": "在预防性医疗上的投入比治疗晚期疾病省钱得多。",
+          "highlight": "preventive healthcare"
+        }
+      },
+      "cet6Tip": "也常拼作 preventative，意思完全一样；固定高分搭配 take preventive measures。"
+    }
+  ]
+}

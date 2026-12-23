@@ -1,0 +1,826 @@
+{
+  "theme": {
+    "id": "alignment",
+    "title": "沟通对齐与表达澄清",
+    "subtitle": "开会同步、听不清确认、把话说透",
+    "order": 1
+  },
+  "words": [
+    {
+      "id": "align",
+      "word": "align",
+      "phonetic": "/əˈlaɪn/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "对齐；达成一致",
+      "coreImage": "把几块积木排成一条直线，让双方对目标、口径或节奏完全看齐。",
+      "chunk": "align on / stay aligned",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "活动启动前，先把核心目标对齐",
+        "sentence": "Before we kick off the campaign, let's ___ on the core retention goal.",
+        "answer": "align"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Let's align our schedules before booking the weekend train tickets.",
+          "zh": "订周末火车票之前，咱先把各自的时间对齐一下。",
+          "highlight": "align our schedules"
+        },
+        "work": {
+          "en": "Before we kick off the campaign, let's align on the core retention goal.",
+          "zh": "活动启动前，我们先就核心留存目标对齐一下。",
+          "highlight": "align on"
+        },
+        "cet6": {
+          "en": "Public policies should align closely with the long-term needs of local residents.",
+          "zh": "公共政策应当与当地居民的长期需求紧密契合。",
+          "highlight": "align closely with"
+        }
+      },
+      "cet6Tip": "替换中式 ensure two things；六级阅读常与 match / correspond to 构成同义替换。"
+    },
+    {
+      "id": "clarify",
+      "word": "clarify",
+      "phonetic": "/ˈklærəfaɪ/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "澄清；说清楚",
+      "coreImage": "把浑水沉淀变清澈，消除听者心里的模糊和误解。",
+      "chunk": "clarify a point / just to clarify",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "想礼貌确认一下对方刚才的口径",
+        "sentence": "Just to ___, are we shipping this update to all regions on Friday?",
+        "answer": "clarify"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Could you clarify which exit of the subway station we're meeting at?",
+          "zh": "你能说清楚一下咱们在地铁站哪个出口碰面吗？",
+          "highlight": "clarify which exit"
+        },
+        "work": {
+          "en": "Just to clarify, are we shipping this update to all regions on Friday?",
+          "zh": "确认一下，咱们周五是面向所有地区推送这次更新吗？",
+          "highlight": "Just to clarify"
+        },
+        "cet6": {
+          "en": "The researcher added two charts to clarify the complex relationship between sleep and memory.",
+          "zh": "研究者增加了两张图表，以阐明睡眠与记忆之间的复杂关系。",
+          "highlight": "clarify the complex relationship"
+        }
+      },
+      "cet6Tip": "口语高频救场句 Just to clarify...；六级常替换 make clear / explain clearly。"
+    },
+    {
+      "id": "address",
+      "word": "address",
+      "phonetic": "/əˈdres/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "正面处理；解决",
+      "coreImage": "像把信封对准收件人一样，不再回避，直接面向某个问题或担忧动手处理。",
+      "chunk": "address the issue / address concerns",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "先正面解决玩家反馈最多的崩溃问题",
+        "sentence": "We need to ___ the login crashes before launching the new season.",
+        "answer": "address"
+      },
+      "scenes": {
+        "daily": {
+          "en": "If something bothers you, it's better to address it calmly right away.",
+          "zh": "如果有什么事让你不舒服，最好当场心平气和地直接说开处理。",
+          "highlight": "address it calmly"
+        },
+        "work": {
+          "en": "We need to address the login crashes before launching the new season.",
+          "zh": "在新赛季上线前，我们得先把登录崩溃的问题解决掉。",
+          "highlight": "address the login crashes"
+        },
+        "cet6": {
+          "en": "Effective urban planning must address both housing affordability and traffic congestion.",
+          "zh": "有效的城市规划必须同时解决住房可负担性和交通拥堵问题。",
+          "highlight": "address both housing affordability"
+        }
+      },
+      "cet6Tip": "高频熟词僻义，别只想到“地址”；六级写作与阅读高频替换 solve / tackle / deal with。"
+    },
+    {
+      "id": "follow-up",
+      "word": "follow up",
+      "phonetic": "/ˈfɒloʊ ʌp/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "跟进；后续追问",
+      "coreImage": "事情发出去没完，顺着线索继续往下追一步，直到有明确下落。",
+      "chunk": "follow up with / follow up on",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "会后跟设计团队跟进一下最终稿",
+        "sentence": "I'll ___ with the design team tomorrow morning to confirm the final assets.",
+        "answer": "follow up"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The clinic didn't call back, so I'll follow up on my test results today.",
+          "zh": "诊所没回电话，我今天主动去跟进一下体检结果。",
+          "highlight": "follow up on"
+        },
+        "work": {
+          "en": "I'll follow up with the design team tomorrow morning to confirm the final assets.",
+          "zh": "我明天上午找设计团队跟进一下最终素材。",
+          "highlight": "follow up with"
+        },
+        "cet6": {
+          "en": "Scientists plan to follow up on the initial survey with a five-year tracking study.",
+          "zh": "科学家计划在初步调查之后，开展一项为期五年的跟踪研究。",
+          "highlight": "follow up on"
+        }
+      },
+      "cet6Tip": "接人用 with，接事用 on；也可作名词 a follow-up question（追问）。"
+    },
+    {
+      "id": "bring-up",
+      "word": "bring up",
+      "phonetic": "/brɪŋ ʌp/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "提出话题；提及",
+      "coreImage": "把原本沉在水下的某个话题托上桌面，让大家公开讨论。",
+      "chunk": "bring up a point / glad you brought that up",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "吃饭时别再提那件尴尬事了",
+        "sentence": "Please don't ___ that awkward trip during dinner tonight.",
+        "answer": "bring up"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Please don't bring up that awkward trip during dinner tonight.",
+          "zh": "今晚吃饭时求你别再提那次尴尬的旅行了。",
+          "highlight": "bring up"
+        },
+        "work": {
+          "en": "I'm glad you brought up the localization timeline—we almost missed that dependency.",
+          "zh": "很高兴你提到了本地化排期，我们差点漏掉这个依赖项。",
+          "highlight": "brought up"
+        },
+        "cet6": {
+          "en": "During the interview, the guest brought up several overlooked risks of automated hiring.",
+          "zh": "访谈中，嘉宾提到了自动化招聘中几个被忽视的风险。",
+          "highlight": "brought up"
+        }
+      },
+      "cet6Tip": "比 raise a topic 更口语自然；六级长对话里常考另一义“抚养长大”。"
+    },
+    {
+      "id": "get-across",
+      "word": "get across",
+      "phonetic": "/ɡet əˈkrɒs/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "把意思传达到位",
+      "coreImage": "像把货物稳稳运过河，让你的核心观点真正跨进对方脑子里。",
+      "chunk": "get my point across",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "用一张对比图把核心观点讲明白",
+        "sentence": "One simple chart helped me ___ my main point ___ to the stakeholders.",
+        "answer": "get ... across"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I was tired and struggled to get across why I felt upset.",
+          "zh": "我当时太累了，半天没把为什么难过说明白。",
+          "highlight": "get across"
+        },
+        "work": {
+          "en": "One simple chart helped me get my main point across to the stakeholders.",
+          "zh": "一张简单的图表帮我把核心观点清楚地传达给了相关方。",
+          "highlight": "get my main point across"
+        },
+        "cet6": {
+          "en": "Good science writers know how to get complex ideas across without heavy jargon.",
+          "zh": "优秀的科普作者懂得不用晦涩术语就把复杂概念讲透。",
+          "highlight": "get complex ideas across"
+        }
+      },
+      "cet6Tip": "口语极高频，比 explain clearly 更地道；六级听力中常对应 convey / communicate effectively。"
+    },
+    {
+      "id": "elaborate",
+      "word": "elaborate",
+      "phonetic": "/ɪˈlæbəreɪt/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "详细展开说明",
+      "coreImage": "把一句概括性的话像折扇一样展开，补上细节和例子。",
+      "chunk": "elaborate on that",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "请对方就刚才提到的方案细节展开说说",
+        "sentence": "That sounds promising—could you ___ on how the workflow handles edge cases?",
+        "answer": "elaborate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "She said she's moving cities next month, but didn't elaborate on the reason.",
+          "zh": "她说下个月要换城市，但没细说原因。",
+          "highlight": "elaborate on"
+        },
+        "work": {
+          "en": "That sounds promising—could you elaborate on how the workflow handles edge cases?",
+          "zh": "听起来挺有前景，能展开说说这个工作流怎么处理异常情况吗？",
+          "highlight": "elaborate on"
+        },
+        "cet6": {
+          "en": "The speaker paused to elaborate on the economic impact of remote work.",
+          "zh": "演讲者停下来，详细阐述了远程办公带来的经济影响。",
+          "highlight": "elaborate on"
+        }
+      },
+      "cet6Tip": "作动词读 /-eɪt/，作形容词读 /-ət/ 表“精心制作的、复杂的”，六级阅读两种词性都考。"
+    },
+    {
+      "id": "rephrase",
+      "word": "rephrase",
+      "phonetic": "/ˌriːˈfreɪz/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "换个说法表达",
+      "coreImage": "意思不变，但把句子重新换一套更清楚或更柔和的措辞包装。",
+      "chunk": "let me rephrase that / could you rephrase",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "外企开会没听懂时，礼貌请对方换种说法",
+        "sentence": "Sorry, I didn't quite catch that—could you ___ it briefly?",
+        "answer": "rephrase"
+      },
+      "scenes": {
+        "daily": {
+          "en": "That came out a bit harsh; let me rephrase what I meant.",
+          "zh": "我刚才说得有点冲，我换个说法表达我的意思。",
+          "highlight": "let me rephrase"
+        },
+        "work": {
+          "en": "Sorry, I didn't quite catch that—could you rephrase it briefly?",
+          "zh": "抱歉我刚才没太听清，你能简单换个说法吗？",
+          "highlight": "rephrase it"
+        },
+        "cet6": {
+          "en": "To avoid leading responses, researchers had to rephrase several survey questions.",
+          "zh": "为避免诱导性回答，研究人员不得不改写几道问卷问题。",
+          "highlight": "rephrase several survey questions"
+        }
+      },
+      "cet6Tip": "跨国会议救命词；六级阅读题干的核心出题手法就是 paraphrase / rephrase 原文。"
+    },
+    {
+      "id": "touch-base",
+      "word": "touch base",
+      "phonetic": "/tʌtʃ beɪs/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "简短碰个头；打个招呼同步近况",
+      "coreImage": "源自棒球跑垒轻触垒包，指花几分钟快速同步一下进度，不用开正式大会。",
+      "chunk": "touch base with / quick touch-base",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "周四下午快速碰个头同步下进展",
+        "sentence": "Let's ___ on Thursday afternoon to see how the QA testing is going.",
+        "answer": "touch base"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'm heading back to Beijing next week—let's touch base and grab coffee.",
+          "zh": "我下周回北京，到时候联系一下喝杯咖啡。",
+          "highlight": "touch base"
+        },
+        "work": {
+          "en": "Let's touch base on Thursday afternoon to see how the QA testing is going.",
+          "zh": "咱们周四下午快速碰个头，看看测试进展怎么样。",
+          "highlight": "touch base"
+        },
+        "cet6": {
+          "en": "Remote managers often schedule brief weekly calls just to touch base with each team member.",
+          "zh": "远程管理者通常会安排简短的每周通话，只是为了与每位成员同步近况。",
+          "highlight": "touch base with"
+        }
+      },
+      "cet6Tip": "高频职场口语，不要直译成“碰基地”；听力长对话中常等同于 check in briefly。"
+    },
+    {
+      "id": "wrap-up",
+      "word": "wrap up",
+      "phonetic": "/ræp ʌp/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "收尾；结束会议或任务",
+      "coreImage": "像把礼物包好系上丝带，把一场会或一项活干脆利落地收口。",
+      "chunk": "wrap up the meeting / wrap things up",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "时间快到了，我们用两分钟收个尾",
+        "sentence": "We only have two minutes left, so let's ___ and confirm the next steps.",
+        "answer": "wrap up"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I just need ten minutes to wrap up packing before we call a cab.",
+          "zh": "我还需要十分钟把行李收个尾，然后咱们就叫车。",
+          "highlight": "wrap up packing"
+        },
+        "work": {
+          "en": "We only have two minutes left, so let's wrap up and confirm the next steps.",
+          "zh": "我们只剩两分钟了，收个尾确认一下后续动作吧。",
+          "highlight": "wrap up"
+        },
+        "cet6": {
+          "en": "The professor wrapped up the lecture by summarizing three takeaways for the exam.",
+          "zh": "教授通过总结三个考试要点结束了这堂讲座。",
+          "highlight": "wrapped up the lecture"
+        }
+      },
+      "cet6Tip": "比 finish the meeting 自然得多；六级听力讲座结尾高频信号词，听到它说明马上出总结题。"
+    },
+    {
+      "id": "point-out",
+      "word": "point out",
+      "phonetic": "/pɔɪnt aʊt/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "指出；提醒注意",
+      "coreImage": "伸手指着别人没留意到的关键细节，让对方一眼看见。",
+      "chunk": "point out that / thanks for pointing that out",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "感谢同事及时指出数据里的疏漏",
+        "sentence": "Thanks for ___ that out—we used last month's conversion rate by mistake.",
+        "answer": "pointing"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The waiter politely pointed out that the spicy dish contains peanuts.",
+          "zh": "服务员礼貌地提醒说那道辣菜里含有花生。",
+          "highlight": "pointed out"
+        },
+        "work": {
+          "en": "Thanks for pointing that out—we used last month's conversion rate by mistake.",
+          "zh": "多谢你指出来，我们不小心用成上个月的转化率了。",
+          "highlight": "pointing that out"
+        },
+        "cet6": {
+          "en": "Critics point out that rapid automation could widen the income gap in the short term.",
+          "zh": "批评者指出，快速自动化在短期内可能拉大收入差距。",
+          "highlight": "point out that"
+        }
+      },
+      "cet6Tip": "六级阅读与听力高频观点引出词，紧跟其后的往往是作者或专家的核心论点。"
+    },
+    {
+      "id": "straightforward",
+      "word": "straightforward",
+      "phonetic": "/ˌstreɪtˈfɔːrwərd/",
+      "pos": "adj.",
+      "level": "L1",
+      "shortMeaning": "直截了当的；简单明了的",
+      "coreImage": "一条笔直向前、没有拐弯抹角和隐藏坑的路。",
+      "chunk": "pretty straightforward / a straightforward process",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "这台咖啡机的操作比想象中简单直观",
+        "sentence": "Setting up the new coffee machine was much more ___ than I expected.",
+        "answer": "straightforward"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Setting up the new coffee machine was much more straightforward than I expected.",
+          "zh": "装这台新咖啡机比我预想的简单明了多了。",
+          "highlight": "more straightforward"
+        },
+        "work": {
+          "en": "The onboarding flow is pretty straightforward, so new hires rarely get lost.",
+          "zh": "入职引导流程很直白清晰，新人很少会迷路。",
+          "highlight": "pretty straightforward"
+        },
+        "cet6": {
+          "en": "Although the theory looks straightforward on paper, applying it to real markets is tricky.",
+          "zh": "尽管该理论在纸面上看起来很简单直接，但应用到真实市场中却很棘手。",
+          "highlight": "looks straightforward"
+        }
+      },
+      "cet6Tip": "夸方案清晰、人坦诚、步骤简单都能用它替代 simple；六级常与 direct / clear 互换。"
+    },
+    {
+      "id": "ambiguous",
+      "word": "ambiguous",
+      "phonetic": "/æmˈbɪɡjuəs/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "模棱两可的；含糊不清的",
+      "coreImage": "一句话同时指向两条路，听完不知道到底算哪一种意思。",
+      "chunk": "a bit ambiguous / ambiguous requirements",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "需求文档里的边界写得有点含糊",
+        "sentence": "The scope in the brief is still a bit ___, so let's add concrete examples.",
+        "answer": "ambiguous"
+      },
+      "scenes": {
+        "daily": {
+          "en": "His text was so ambiguous that I couldn't tell whether he was coming or not.",
+          "zh": "他那条消息回得太模棱两可了，我都分不清他到底来不来。",
+          "highlight": "so ambiguous"
+        },
+        "work": {
+          "en": "The scope in the brief is still a bit ambiguous, so let's add concrete examples.",
+          "zh": "需求简报里的范围还是有点含糊，我们补几个具体例子吧。",
+          "highlight": "a bit ambiguous"
+        },
+        "cet6": {
+          "en": "Vague and ambiguous regulations often leave small businesses unsure how to comply.",
+          "zh": "笼统且模棱两可的法规常常让小企业不知道该如何合规。",
+          "highlight": "ambiguous regulations"
+        }
+      },
+      "cet6Tip": "六级高频词，反义词 explicit / clear；近义词 vague（偏笼统）/ unclear。"
+    },
+    {
+      "id": "consensus",
+      "word": "consensus",
+      "phonetic": "/kənˈsensəs/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "共识；一致意见",
+      "coreImage": "大家把分歧聊透后，共同站到的那块中间地带。",
+      "chunk": "reach a consensus / growing consensus",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "讨论半小时后，大家终于就定价达成共识",
+        "sentence": "After a lively debate, the team finally reached a ___ on the pricing tier.",
+        "answer": "consensus"
+      },
+      "scenes": {
+        "daily": {
+          "en": "We couldn't reach a consensus on dinner, so we just ordered takeout separately.",
+          "zh": "晚饭吃啥大家没达成一致，最后干脆各自点了外卖。",
+          "highlight": "reach a consensus"
+        },
+        "work": {
+          "en": "After a lively debate, the team finally reached a consensus on the pricing tier.",
+          "zh": "热烈讨论之后，团队终于就定价档位达成了共识。",
+          "highlight": "reached a consensus"
+        },
+        "cet6": {
+          "en": "There is a growing consensus among educators that early reading habits shape lifelong learning.",
+          "zh": "教育界日益形成共识：早期阅读习惯会塑造终身学习能力。",
+          "highlight": "a growing consensus"
+        }
+      },
+      "cet6Tip": "注意拼写是 s-e-n-s-u-s（和 sense 同源）；六级作文开头神句 There is a growing consensus that..."
+    },
+    {
+      "id": "articulate",
+      "word": "articulate",
+      "phonetic": "/ɑːrˈtɪkjuleɪt/",
+      "pos": "v. / adj.",
+      "level": "L2",
+      "shortMeaning": "清晰表达；口齿清晰善于表达的",
+      "coreImage": "像关节一样把零散想法接顺，清清楚楚、有条理地讲出来。",
+      "chunk": "articulate the value / clearly articulate",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "面试时把你做过的项目价值清晰讲出来",
+        "sentence": "She was able to ___ the trade-offs behind her product decision in two minutes.",
+        "answer": "articulate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I knew how I felt, but I struggled to articulate it without sounding defensive.",
+          "zh": "我知道自己什么感受，但很难把它清楚说出来又不显得在辩解。",
+          "highlight": "struggled to articulate"
+        },
+        "work": {
+          "en": "She was able to articulate the trade-offs behind her product decision in two minutes.",
+          "zh": "她只用两分钟就把产品决策背后的权衡讲得清清楚楚。",
+          "highlight": "articulate the trade-offs"
+        },
+        "cet6": {
+          "en": "Universities should train students to articulate complex arguments both orally and in writing.",
+          "zh": "大学应培养学生以口头和书面形式清晰阐述复杂论点的能力。",
+          "highlight": "articulate complex arguments"
+        }
+      },
+      "cet6Tip": "比 express clearly 更高级精准；常与 clarify / convey 搭配出现在职场评价和六级阅读中。"
+    },
+    {
+      "id": "explicit",
+      "word": "explicit",
+      "phonetic": "/ɪkˈsplɪsɪt/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "明确的；明文写清的",
+      "coreImage": "把话说透摆在明面上，不留任何靠对方自己猜的暗箱。",
+      "chunk": "be explicit about / explicit instructions",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "写提示词时把输出格式明确说死",
+        "sentence": "Be ___ about the output format when you write the prompt for this AI workflow.",
+        "answer": "explicit"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The landlord gave explicit rules about pets before we signed the lease.",
+          "zh": "签租房合同前，房东把养宠物的规定写得明明白白。",
+          "highlight": "explicit rules"
+        },
+        "work": {
+          "en": "Be explicit about the output format when you write the prompt for this AI workflow.",
+          "zh": "给这个 AI 工作流写提示词时，把输出格式明确说清楚。",
+          "highlight": "Be explicit about"
+        },
+        "cet6": {
+          "en": "Apps must obtain explicit user consent before collecting personal location data.",
+          "zh": "应用程序在收集个人位置数据前，必须获得用户的明确同意。",
+          "highlight": "explicit user consent"
+        }
+      },
+      "cet6Tip": "反义词 implicit（隐含的）；六级阅读和职场沟通里极常用的精准词。"
+    },
+    {
+      "id": "imply",
+      "word": "imply",
+      "phonetic": "/ɪmˈplaɪ/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "暗示；言下之意是",
+      "coreImage": "话没直接挑明，但字里行间已经藏着那层意思。",
+      "chunk": "imply that / what does this imply",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "六级阅读推断题最常见动词：作者暗示了什么",
+        "sentence": "The survey results ___ that younger consumers value experience over ownership.",
+        "answer": "imply"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I didn't mean to imply that you weren't trying hard enough.",
+          "zh": "我不是想暗示你不够努力。",
+          "highlight": "mean to imply"
+        },
+        "work": {
+          "en": "Does this delay imply we have to push back the overseas launch as well?",
+          "zh": "这次延期是不是意味着我们海外上线也得顺延？",
+          "highlight": "imply we have to"
+        },
+        "cet6": {
+          "en": "The survey results imply that younger consumers value experience over ownership.",
+          "zh": "调查结果暗示，年轻消费者看重体验胜过拥有实物。",
+          "highlight": "results imply that"
+        }
+      },
+      "cet6Tip": "区分 imply（说话人/文本暗示）与 infer（听者/读者推断）；六级阅读题干必考词。"
+    },
+    {
+      "id": "convey",
+      "word": "convey",
+      "phonetic": "/kənˈveɪ/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "传达（信息、情绪、意图）",
+      "coreImage": "像传送带一样，把情绪、态度或信息原汁原味地送到对方那里。",
+      "chunk": "convey a message / convey the tone",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "纯文字消息有时很难传达出语气",
+        "sentence": "Short text messages often fail to ___ the right tone, which leads to misunderstandings.",
+        "answer": "convey"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Short text messages often fail to convey the right tone, which leads to misunderstandings.",
+          "zh": "简短的文字消息常常传不出准确的语气，容易造成误解。",
+          "highlight": "convey the right tone"
+        },
+        "work": {
+          "en": "Make sure the localized copy conveys the humor of the original character.",
+          "zh": "要确保本地化文案能把原角色的幽默感传达出来。",
+          "highlight": "conveys the humor"
+        },
+        "cet6": {
+          "en": "Visual storytelling can convey complex historical themes more powerfully than plain statistics.",
+          "zh": "视觉叙事往往比纯统计数字更能有力地传达复杂的历史主题。",
+          "highlight": "convey complex historical themes"
+        }
+      },
+      "cet6Tip": "写作升级词，比 express / show 更地道；六级常搭配 convey emotion / meaning / urgency。"
+    },
+    {
+      "id": "misconception",
+      "word": "misconception",
+      "phonetic": "/ˌmɪskənˈsepʃn/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "误解；错误观念",
+      "coreImage": "大脑里提前装错了一个概念模板，导致一直按错的理解看问题。",
+      "chunk": "a common misconception / clear up a misconception",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "一个常见误区是认为多任务处理更高效",
+        "sentence": "A common ___ is that multitasking helps people get more work done in less time.",
+        "answer": "misconception"
+      },
+      "scenes": {
+        "daily": {
+          "en": "It's a common misconception that drinking coffee late only affects light sleepers.",
+          "zh": "以为晚喝咖啡只影响睡眠浅的人，其实是个常见误区。",
+          "highlight": "a common misconception"
+        },
+        "work": {
+          "en": "Let's clear up one misconception: the AI tool assists reviewers rather than replacing them.",
+          "zh": "先澄清一个误解：这个 AI 工具是辅助审核人员，而不是替代他们。",
+          "highlight": "clear up one misconception"
+        },
+        "cet6": {
+          "en": "A common misconception is that multitasking helps people get more work done in less time.",
+          "zh": "一个常见误区是认为多任务处理能帮人在更短时间内干更多活。",
+          "highlight": "A common misconception"
+        }
+      },
+      "cet6Tip": "六级听力和阅读超爱用“破除常见误区”结构出题，听到它后面往往有转折真相。"
+    },
+    {
+      "id": "coherent",
+      "word": "coherent",
+      "phonetic": "/koʊˈhɪrənt/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "条理连贯的；自洽的",
+      "coreImage": "前后句子像磁铁一样彼此吸住，逻辑顺畅不散架。",
+      "chunk": "a coherent strategy / stay coherent",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "把零散想法整合成一份逻辑连贯的方案",
+        "sentence": "We need to turn these scattered notes into a ___ product roadmap.",
+        "answer": "coherent"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Before my morning coffee, I can barely form a coherent sentence.",
+          "zh": "早上没喝咖啡之前，我连一句条理清楚的话都说不连贯。",
+          "highlight": "a coherent sentence"
+        },
+        "work": {
+          "en": "We need to turn these scattered notes into a coherent product roadmap.",
+          "zh": "我们得把这些零散笔记整理成一份逻辑连贯的产品路线图。",
+          "highlight": "a coherent product roadmap"
+        },
+        "cet6": {
+          "en": "A strong essay requires a coherent structure where every paragraph supports the thesis.",
+          "zh": "一篇好文章需要连贯的结构，让每一段都支撑中心论点。",
+          "highlight": "a coherent structure"
+        }
+      },
+      "cet6Tip": "六级作文评分标准里的核心词（coherence 连贯性）；常与 logical / consistent 互换。"
+    },
+    {
+      "id": "concise",
+      "word": "concise",
+      "phonetic": "/kənˈsaɪs/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "简明扼要的",
+      "coreImage": "像剪枝一样去掉多余废话，只保留最有力、最核心的信息。",
+      "chunk": "keep it concise / a concise summary",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "给老板发周报时尽量简明扼要",
+        "sentence": "Try to keep your weekly update ___—three bullet points are usually enough.",
+        "answer": "concise"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I love travel guides that give concise tips instead of ten pages of history.",
+          "zh": "我喜欢给简明实用建议的旅行攻略，而不是写十页历史。",
+          "highlight": "concise tips"
+        },
+        "work": {
+          "en": "Try to keep your weekly update concise—three bullet points are usually enough.",
+          "zh": "周报尽量写得简明扼要，三条要点通常就够了。",
+          "highlight": "keep your weekly update concise"
+        },
+        "cet6": {
+          "en": "In academic writing, concise phrasing is generally preferred over long, repetitive sentences.",
+          "zh": "在学术写作中，简明精炼的措辞通常比冗长重复的句子更受青睐。",
+          "highlight": "concise phrasing"
+        }
+      },
+      "cet6Tip": "职场高频正面词；反义词 wordy / verbose，近义词 brief / succinct。"
+    },
+    {
+      "id": "underlying",
+      "word": "underlying",
+      "phonetic": "/ˌʌndərˈlaɪɪŋ/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "深层的；隐藏在表面之下的",
+      "coreImage": "铺在表象地毯下面的真正地基，肉眼第一眼看不到却决定了一切。",
+      "chunk": "the underlying cause / underlying assumption",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "别只看表面投诉，要看背后的深层原因",
+        "sentence": "The complaints are just symptoms; we need to fix the ___ onboarding friction.",
+        "answer": "underlying"
+      },
+      "scenes": {
+        "daily": {
+          "en": "They argued about chores, but the underlying issue was feeling unappreciated.",
+          "zh": "他们表面在吵家务，深层原因其实是觉得付出没被看见。",
+          "highlight": "the underlying issue"
+        },
+        "work": {
+          "en": "The complaints are just symptoms; we need to fix the underlying onboarding friction.",
+          "zh": "这些投诉只是表象，我们要解决藏在底下的新手引导阻力。",
+          "highlight": "underlying onboarding friction"
+        },
+        "cet6": {
+          "en": "Economists warned that low unemployment hides several underlying structural problems.",
+          "zh": "经济学家警告称，低失业率掩盖了若干深层结构性问题。",
+          "highlight": "underlying structural problems"
+        }
+      },
+      "cet6Tip": "六级阅读与写作黄金词，常修饰 cause / reason / trend / logic，表“根本的、潜在的”。"
+    },
+    {
+      "id": "persuasive",
+      "word": "persuasive",
+      "phonetic": "/pərˈsweɪsɪv/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "有说服力的",
+      "coreImage": "逻辑和证据严丝合缝，让人听完心服口服地站在你这边。",
+      "chunk": "a persuasive argument / persuasive evidence",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "有了真实用户数据，你的提案会更有说服力",
+        "sentence": "Your proposal became much more ___ once you added real player retention data.",
+        "answer": "persuasive"
+      },
+      "scenes": {
+        "daily": {
+          "en": "My friend was so persuasive that I ended up signing up for a half-marathon.",
+          "zh": "我朋友太会劝了，最后我居然真报了个半程马拉松。",
+          "highlight": "so persuasive"
+        },
+        "work": {
+          "en": "Your proposal became much more persuasive once you added real player retention data.",
+          "zh": "加上真实玩家留存数据后，你的提案一下子有说服力多了。",
+          "highlight": "more persuasive"
+        },
+        "cet6": {
+          "en": "Personal stories are often more persuasive than abstract numbers when shaping public opinion.",
+          "zh": "在影响公众舆论时，个人故事往往比抽象数字更有说服力。",
+          "highlight": "more persuasive"
+        }
+      },
+      "cet6Tip": "同义词 convincing / compelling；动词 persuade sb. to do sth.（说服某人做某事）。"
+    },
+    {
+      "id": "nuance",
+      "word": "nuance",
+      "phonetic": "/ˈnuːɑːns/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "细微差别；微妙之处",
+      "coreImage": "同样是蓝色，深蓝与灰蓝之间那种差一点感觉就完全不同的微妙层次。",
+      "chunk": "cultural nuances / miss the nuance",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "出海本地化最怕丢掉文化里的微妙差别",
+        "sentence": "Machine translation is fast, but it still misses local cultural ___.",
+        "answer": "nuances"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Learning a foreign language gets really fun once you start picking up the nuances.",
+          "zh": "学外语一旦开始体会到措辞里的微妙差别，就特别有意思。",
+          "highlight": "picking up the nuances"
+        },
+        "work": {
+          "en": "Machine translation is fast, but it still misses local cultural nuances.",
+          "zh": "机器翻译虽然快，但还是容易漏掉当地文化的细微差别。",
+          "highlight": "cultural nuances"
+        },
+        "cet6": {
+          "en": "Brief social media posts rarely leave enough room for the nuances of a serious policy debate.",
+          "zh": "简短的社交媒体帖子很少有足够空间容纳严肃政策辩论中的细微差别。",
+          "highlight": "the nuances of"
+        }
+      },
+      "cet6Tip": "外企沟通和六级外刊高频进阶词；形容词 nuanced（有层次、考虑周全的）。"
+    }
+  ]
+}

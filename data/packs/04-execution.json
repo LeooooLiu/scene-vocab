@@ -1,0 +1,826 @@
+{
+  "theme": {
+    "id": "execution",
+    "title": "推进执行、排期与协作",
+    "subtitle": "上线交付、接手交接、追进度提效率",
+    "order": 4
+  },
+  "words": [
+    {
+      "id": "deliver",
+      "word": "deliver",
+      "phonetic": "/dɪˈlɪvər/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "交付成果；兑现承诺",
+      "coreImage": "不只是送快递，更是把答应别人的结果按时按质交到对方手里。",
+      "chunk": "deliver on time / deliver results",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们可以在周五前交付第一版可测内容",
+        "sentence": "We can ___ the first playable build by Friday afternoon.",
+        "answer": "deliver"
+      },
+      "scenes": {
+        "daily": {
+          "en": "That new noodle shop really delivered—the broth was as good as everyone claimed.",
+          "zh": "那家新面馆真没让人失望，汤头跟大家夸的一样绝。",
+          "highlight": "really delivered"
+        },
+        "work": {
+          "en": "We can deliver the first playable build by Friday afternoon.",
+          "zh": "我们能在周五下午前交付第一版可玩包体。",
+          "highlight": "deliver the first"
+        },
+        "cet6": {
+          "en": "Online courses promise flexibility, yet not all platforms deliver consistent teaching quality.",
+          "zh": "网课承诺灵活便利，但并非所有平台都能兑现稳定的教学质量。",
+          "highlight": "deliver consistent"
+        }
+      },
+      "cet6Tip": "熟词职场高频义：deliver a speech（发表演讲）、deliver on a promise（兑现承诺）。"
+    },
+    {
+      "id": "roll-out",
+      "word": "roll out",
+      "phonetic": "/roʊl aʊt/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "分批上线；全面铺开推出",
+      "coreImage": "像把一卷红地毯一点点平铺展开，把新功能或新政策推向市场。",
+      "chunk": "roll out gradually / a phased rollout",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "下周一先把新功能灰度推给东南亚服",
+        "sentence": "We plan to ___ the new matchmaking system to Southeast Asia first next Monday.",
+        "answer": "roll out"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The subway line just rolled out tap-to-pay with foreign credit cards.",
+          "zh": "这条地铁线刚上线了外卡直接刷卡进站功能。",
+          "highlight": "rolled out"
+        },
+        "work": {
+          "en": "We plan to roll out the new matchmaking system to Southeast Asia first next Monday.",
+          "zh": "我们计划下周一先把新匹配系统推给东南亚区。",
+          "highlight": "roll out"
+        },
+        "cet6": {
+          "en": "Several European cities have rolled out low-emission zones to curb downtown traffic.",
+          "zh": "多个欧洲城市已推行低排放区，以遏制市中心车流。",
+          "highlight": "rolled out"
+        }
+      },
+      "cet6Tip": "比 launch 更强调“逐步铺开、落地推行”；名词 rollout（上线/推行过程）也极常用。"
+    },
+    {
+      "id": "catch-up",
+      "word": "catch up",
+      "phonetic": "/kætʃ ʌp/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "追赶上进度；叙旧聊近况",
+      "coreImage": "前面的人已经跑出一段了，你加快脚步追平差距；或者老友碰面把错过的近况补齐。",
+      "chunk": "catch up on / catch up with",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "这周末找老朋友吃顿饭叙叙旧",
+        "sentence": "It's been ages—let's grab lunch this weekend and ___.",
+        "answer": "catch up"
+      },
+      "scenes": {
+        "daily": {
+          "en": "It's been ages—let's grab lunch this weekend and catch up.",
+          "zh": "好久不见了，这周末一起吃顿午饭叙叙旧吧。",
+          "highlight": "catch up"
+        },
+        "work": {
+          "en": "I was out yesterday, so give me ten minutes to catch up on the Slack thread.",
+          "zh": "我昨天请假了，给我十分钟把群里的讨论进度补齐一下。",
+          "highlight": "catch up on"
+        },
+        "cet6": {
+          "en": "Rural schools are working hard to catch up with urban peers in digital infrastructure.",
+          "zh": "乡村学校正努力在数字化基础设施上追赶城市学校。",
+          "highlight": "catch up with"
+        }
+      },
+      "cet6Tip": "补进度用 catch up on（补邮件/补觉），追上人或对手用 catch up with。"
+    },
+    {
+      "id": "pull-off",
+      "word": "pull off",
+      "phonetic": "/pʊl ɒf/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "成功办成（原本很难的事）",
+      "coreImage": "条件苛刻、看着差点悬了，结果居然漂亮地把这票活干成了。",
+      "chunk": "pull it off / hard to pull off",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "这么紧的排期，团队居然硬是按时漂亮交付了",
+        "sentence": "With only three weeks, I'm amazed the team managed to ___ the global event.",
+        "answer": "pull off"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Cooking a six-course meal in a tiny kitchen isn't easy, but she pulled it off.",
+          "zh": "在那么小的厨房做一桌六道菜可不容易，她居然真搞定了。",
+          "highlight": "pulled it off"
+        },
+        "work": {
+          "en": "With only three weeks, I'm amazed the team managed to pull off the global event.",
+          "zh": "只有三周时间，团队居然把全球活动漂漂亮亮办成了，真厉害。",
+          "highlight": "pull off"
+        },
+        "cet6": {
+          "en": "Few historians expected the small island nation to pull off such a rapid economic recovery.",
+          "zh": "很少有历史学家料到这个小岛国能实现如此迅速的经济复苏。",
+          "highlight": "pull off"
+        }
+      },
+      "cet6Tip": "夸团队或个人搞定高难度任务时超级地道，比 succeed in doing 有画面感得多。"
+    },
+    {
+      "id": "take-over",
+      "word": "take over",
+      "phonetic": "/teɪk ˈoʊvər/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "接手；接管；取代主导",
+      "coreImage": "把方向盘从前一个人手里接过来，接下来由你掌舵负责。",
+      "chunk": "take over the project / take over from",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "休假期间由同事代为接手线上监控",
+        "sentence": "Alex will ___ the live-ops monitoring while I'm away next week.",
+        "answer": "take over"
+      },
+      "scenes": {
+        "daily": {
+          "en": "You've been driving for four hours—let me take over for the last stretch.",
+          "zh": "你连着开了四个小时车了，最后这段换我来开吧。",
+          "highlight": "take over"
+        },
+        "work": {
+          "en": "Alex will take over the live-ops monitoring while I'm away next week.",
+          "zh": "我下周不在的时候，Alex 会接手线上运营监控。",
+          "highlight": "take over"
+        },
+        "cet6": {
+          "en": "Automated tools are increasingly taking over repetitive data entry across finance firms.",
+          "zh": "自动化工具正越来越多地接管金融公司里重复性的数据录入工作。",
+          "highlight": "taking over"
+        }
+      },
+      "cet6Tip": "职场交接高频短语，对应反方向动作 hand over（移交）；名词 takeover（收购/接管）。"
+    },
+    {
+      "id": "hand-over",
+      "word": "hand over",
+      "phonetic": "/hænd ˈoʊvər/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "移交；把工作交接出去",
+      "coreImage": "把接力棒连同说明书一起稳稳递到下一棒同事手里。",
+      "chunk": "hand over the files / a smooth handover",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "周五前写好交接文档，把账号权限移交出去",
+        "sentence": "I'll write a clean guide and ___ the campaign dashboard before Friday.",
+        "answer": "hand over"
+      },
+      "scenes": {
+        "daily": {
+          "en": "We handed over the apartment keys to the landlord right after the inspection.",
+          "zh": "验完房我们当场就把公寓钥匙交还给房东了。",
+          "highlight": "handed over"
+        },
+        "work": {
+          "en": "I'll write a clean guide and hand over the campaign dashboard before Friday.",
+          "zh": "周五前我会写份清楚的说明，把活动看板交接过去。",
+          "highlight": "hand over"
+        },
+        "cet6": {
+          "en": "Users are often unaware of how much personal data they hand over when clicking agree.",
+          "zh": "用户点击“同意”时，往往没意识到自己交出了多少个人数据。",
+          "highlight": "hand over"
+        }
+      },
+      "cet6Tip": "合写名词 handover（工作交接，如 handover doc 交接文档）是外企天天说的词。"
+    },
+    {
+      "id": "keep-track-of",
+      "word": "keep track of",
+      "phonetic": "/kiːp træk ɒv/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "持续追踪；掌握动态不弄丢",
+      "coreImage": "顺着足迹一直盯着目标，随时清楚它现在走到哪儿、变成什么样了。",
+      "chunk": "keep track of progress / hard to keep track of",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "同时跑三个版本时，没看板根本跟不过来进度",
+        "sentence": "Without a shared board, it's impossible to ___ all the localization tasks.",
+        "answer": "keep track of"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I use a simple app to keep track of my monthly expenses.",
+          "zh": "我用一个小软件记录追踪每月的开销。",
+          "highlight": "keep track of"
+        },
+        "work": {
+          "en": "Without a shared board, it's impossible to keep track of all the localization tasks.",
+          "zh": "没有共享看板的话，根本追踪不过来所有本地化任务。",
+          "highlight": "keep track of"
+        },
+        "cet6": {
+          "en": "Wearable devices make it easier for patients to keep track of daily heart-rate patterns.",
+          "zh": "可穿戴设备让患者更容易持续追踪每日心率变化规律。",
+          "highlight": "keep track of"
+        }
+      },
+      "cet6Tip": "反义短语 lose track of（跟丢、忘了时间，如 lose track of time 看得忘了时间）。"
+    },
+    {
+      "id": "fall-behind",
+      "word": "fall behind",
+      "phonetic": "/fɔːl bɪˈhaɪnd/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "落后于进度；掉队",
+      "coreImage": "大部队按节奏往前走，你因为卡顿慢了下来，被甩在了排期线后头。",
+      "chunk": "fall behind schedule / fall behind on",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "素材返工了两次，导致整个排期落后了两天",
+        "sentence": "Two rounds of art revisions caused us to ___ schedule by two days.",
+        "answer": "fall behind"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I fell behind on my reading goal after a crazy busy week at work.",
+          "zh": "忙疯了一周之后，我的阅读进度拉下了一截。",
+          "highlight": "fell behind on"
+        },
+        "work": {
+          "en": "Two rounds of art revisions caused us to fall behind schedule by two days.",
+          "zh": "美术返工了两轮，害得我们比原排期晚了两天。",
+          "highlight": "fall behind schedule"
+        },
+        "cet6": {
+          "en": "Companies that ignore staff retraining risk falling behind in fast-moving tech sectors.",
+          "zh": "忽视员工再培训的公司，在快速变化的科技行业有掉队的风险。",
+          "highlight": "falling behind"
+        }
+      },
+      "cet6Tip": "固定搭配 fall behind schedule（落后于排期），反义是 stay on track / ahead of schedule。"
+    },
+    {
+      "id": "step-in",
+      "word": "step in",
+      "phonetic": "/step ɪn/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "介入帮忙；出面顶上",
+      "coreImage": "看到场上快失控或少个人，果断迈步上场顶住局面。",
+      "chunk": "step in to help / step in when needed",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "同事生病时，我临时顶上主持了周会",
+        "sentence": "When our lead was out sick, I ___ to run the client review call.",
+        "answer": "stepped in"
+      },
+      "scenes": {
+        "daily": {
+          "en": "My neighbor stepped in to feed my cat when my flight got delayed overnight.",
+          "zh": "我航班延误过夜，多亏邻居出面帮我喂了猫。",
+          "highlight": "stepped in to"
+        },
+        "work": {
+          "en": "When our lead was out sick, I stepped in to run the client review call.",
+          "zh": "我们负责人病假那天，我临时顶上主持了客户评审会。",
+          "highlight": "stepped in"
+        },
+        "cet6": {
+          "en": "Regulators had to step in after several airlines failed to refund canceled flights.",
+          "zh": "多家航空公司未能退还取消航班的票款后，监管机构不得不介入。",
+          "highlight": "step in"
+        }
+      },
+      "cet6Tip": "六级新闻和阅读中常与 intervene（正式干预）构成同义替换。"
+    },
+    {
+      "id": "scale-up",
+      "word": "scale up",
+      "phonetic": "/skeɪl ʌp/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "扩大规模；放量推广",
+      "coreImage": "小样验证跑通后，把产量、流量或团队按比例成倍放大。",
+      "chunk": "scale up quickly / ready to scale up",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "小规模试点效果不错，下个月准备放量",
+        "sentence": "Once the pilot hits our ROI target, we'll ___ the workflow across all titles.",
+        "answer": "scale up"
+      },
+      "scenes": {
+        "daily": {
+          "en": "This soup recipe serves two, so just scale it up if six friends come over.",
+          "zh": "这个汤谱是两人份的，要是来六个朋友就按比例放大份量。",
+          "highlight": "scale it up"
+        },
+        "work": {
+          "en": "Once the pilot hits our ROI target, we'll scale up the workflow across all titles.",
+          "zh": "试点一达到回报目标，我们就把这套工作流放量推广到所有项目。",
+          "highlight": "scale up"
+        },
+        "cet6": {
+          "en": "Clean-tech startups often struggle not with invention, but with scaling up production affordably.",
+          "zh": "清洁技术初创企业难的往往不是发明，而是低成本扩大生产规模。",
+          "highlight": "scaling up production"
+        }
+      },
+      "cet6Tip": "反义词 scale down / scale back（缩减规模）；互联网与商业高频短语。"
+    },
+    {
+      "id": "streamline",
+      "word": "streamline",
+      "phonetic": "/ˈstriːmlaɪn/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "精简提效；优化流程",
+      "coreImage": "把方头笨重的车身改造成流线型，砍掉多余阻力让流程丝滑跑快。",
+      "chunk": "streamline the process / streamline approvals",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "用自动化脚本把发版前繁琐的手工流程精简掉",
+        "sentence": "Building that small script helped us ___ our weekly reporting process.",
+        "answer": "streamline"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Packing the night before really streamlines my weekday mornings.",
+          "zh": "头天晚上把包收拾好，能让工作日早上顺畅省心很多。",
+          "highlight": "streamlines my weekday"
+        },
+        "work": {
+          "en": "Building that small script helped us streamline our weekly reporting process.",
+          "zh": "写了那个小脚本之后，我们把周报汇总流程大大精简提效了。",
+          "highlight": "streamline our weekly"
+        },
+        "cet6": {
+          "en": "Digital portals were launched to streamline business registration and cut paperwork.",
+          "zh": "有关部门上线了数字化平台，以精简企业注册流程、减少纸质手续。",
+          "highlight": "streamline business registration"
+        }
+      },
+      "cet6Tip": "面试讲自己“提效、省人工、建 AI 工作流”时的王牌动词，比 improve efficiency 精准十倍。"
+    },
+    {
+      "id": "kick-off",
+      "word": "kick off",
+      "phonetic": "/kɪk ɒf/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "启动；开场；拉开序幕",
+      "coreImage": "足球裁判吹响哨声、中圈开球那一脚，标志正式开工。",
+      "chunk": "kick off the meeting / a kickoff call",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "人都到齐了，那咱们正式开始今天的项目启动会",
+        "sentence": "Since everyone's here, let's ___ with a quick recap of last week's metrics.",
+        "answer": "kick off"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The music festival kicks off on Friday night with three local bands.",
+          "zh": "音乐节周五晚上由三支本地乐队拉开帷幕。",
+          "highlight": "kicks off"
+        },
+        "work": {
+          "en": "Since everyone's here, let's kick off with a quick recap of last week's metrics.",
+          "zh": "大家都齐了，那我们先快速回顾下上周数据作为开场。",
+          "highlight": "kick off with"
+        },
+        "cet6": {
+          "en": "The university kicked off its centennial year with an international robotics showcase.",
+          "zh": "这所大学以一场国际机器人展拉开了百年校庆的序幕。",
+          "highlight": "kicked off"
+        }
+      },
+      "cet6Tip": "外企开会开场白高频词，对应收尾 wrap up；合写 kickoff 作名词/定语表“启动会”。"
+    },
+    {
+      "id": "implement",
+      "word": "implement",
+      "phonetic": "/ˈɪmplɪment/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "落地执行；实施（方案/政策）",
+      "coreImage": "把白板上的蓝图真正变成上线运行的代码、制度或动作。",
+      "chunk": "implement a plan / implement changes",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "方案听着不错，但真落到执行上细节很多",
+        "sentence": "The policy is easy to announce, but tricky to ___ consistently across regions.",
+        "answer": "implement"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Reading productivity tips is easy; actually implementing one habit is the hard part.",
+          "zh": "看效率干货很简单，真正把哪怕一个习惯落地执行才难。",
+          "highlight": "actually implementing"
+        },
+        "work": {
+          "en": "The policy is easy to announce, but tricky to implement consistently across regions.",
+          "zh": "这项策略宣布起来容易，要在各个大区一致地落地执行却很棘手。",
+          "highlight": "implement consistently"
+        },
+        "cet6": {
+          "en": "Schools need adequate teacher training before they implement new digital curricula.",
+          "zh": "学校在实施新的数字化课程前，需要充分的教师培训。",
+          "highlight": "implement new"
+        }
+      },
+      "cet6Tip": "六级高频替换 carry out / put into practice；名词 implementation（落地实施）。"
+    },
+    {
+      "id": "coordinate",
+      "word": "coordinate",
+      "phonetic": "/koʊˈɔːrdɪneɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "统筹协调（多方动作）",
+      "coreImage": "像乐队指挥一样，让不同声部在同一拍子上配合好，不各吹各的调。",
+      "chunk": "coordinate with / coordinate across teams",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "这次发版需要跟产品、测试和海外市场三方协调",
+        "sentence": "I'll ___ with QA and regional marketing so our launch announcements go out together.",
+        "answer": "coordinate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "It's always a challenge to coordinate a group trip with six friends in different cities.",
+          "zh": "约六个在不同城市的朋友一起出游，协调起来总是个大工程。",
+          "highlight": "coordinate a group trip"
+        },
+        "work": {
+          "en": "I'll coordinate with QA and regional marketing so our launch announcements go out together.",
+          "zh": "我来和 QA 及各区市场团队协调，确保上线公告同步发出。",
+          "highlight": "coordinate with"
+        },
+        "cet6": {
+          "en": "Emergency agencies must coordinate closely to deliver aid within hours of a disaster.",
+          "zh": "应急部门必须紧密协调，在灾后数小时内将援助送达。",
+          "highlight": "coordinate closely"
+        }
+      },
+      "cet6Tip": "跨部门岗位高频词；名词 coordination（协调配合）。"
+    },
+    {
+      "id": "delegate",
+      "word": "delegate",
+      "phonetic": "/ˈdelɪɡeɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "授权委派（任务给他人）",
+      "coreImage": "不事必躬亲全攥在自己手里，把合适的活放权交给靠谱的人去做。",
+      "chunk": "delegate tasks / learn to delegate",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "学会把常规事务委派出去，才能腾手做核心决策",
+        "sentence": "New managers often burn out because they hesitate to ___ routine tasks.",
+        "answer": "delegate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Hosting a big family dinner is way less stressful when you delegate dishes to everyone.",
+          "zh": "在家请一大桌亲戚吃饭，把菜分派给大家一起做就轻松多了。",
+          "highlight": "delegate dishes"
+        },
+        "work": {
+          "en": "New managers often burn out because they hesitate to delegate routine tasks.",
+          "zh": "新手管理者容易精疲力竭，往往是因为不敢把日常事务委派出去。",
+          "highlight": "delegate routine tasks"
+        },
+        "cet6": {
+          "en": "As organizations expand, leaders must delegate operational authority to stay agile.",
+          "zh": "随着组织扩张，领导者必须下放运营权限以保持敏捷。",
+          "highlight": "delegate operational authority"
+        }
+      },
+      "cet6Tip": "作动词读 /-eɪt/，作名词读 /-ət/ 表“会议代表”（六级听力国际会议常考）。"
+    },
+    {
+      "id": "accelerate",
+      "word": "accelerate",
+      "phonetic": "/əkˈseləreɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "加速；加快进程",
+      "coreImage": "右脚踩下油门，让原本匀速前进的进度明显提速。",
+      "chunk": "accelerate the timeline / accelerate growth",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "引入 AI 辅助脚本后，素材制作进度明显加快了",
+        "sentence": "Using AI draft scripts helped ___ our video production cycle by nearly half.",
+        "answer": "accelerate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Practicing out loud every night really accelerated my confidence in speaking.",
+          "zh": "每晚大声开口练，真的大大加快了我说英语的信心建立。",
+          "highlight": "really accelerated"
+        },
+        "work": {
+          "en": "Using AI draft scripts helped accelerate our video production cycle by nearly half.",
+          "zh": "用 AI 辅助写初稿脚本，帮我们把视频制作周期加快了近一半。",
+          "highlight": "accelerate our video"
+        },
+        "cet6": {
+          "en": "Remote work tools accelerated the shift toward flexible hiring across global tech firms.",
+          "zh": "远程办公工具加速了全球科技企业向灵活用工的转型。",
+          "highlight": "accelerated the shift"
+        }
+      },
+      "cet6Tip": "六级高频升级词，替代 speed up；反义词 slow down / decelerate。"
+    },
+    {
+      "id": "deploy",
+      "word": "deploy",
+      "phonetic": "/dɪˈplɔɪ/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "部署上线；调配投入使用",
+      "coreImage": "把准备好的系统、人手或设备正式摆到一线阵地上开始干活。",
+      "chunk": "deploy to production / deploy resources",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "测试一通过，我们就把修复补丁部署到线上",
+        "sentence": "Once QA signs off, we'll ___ the patch to the production server tonight.",
+        "answer": "deploy"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The city deployed extra shuttle buses to handle the concert crowd.",
+          "zh": "为了疏散演唱会散场人群，市里临时调派了额外的接驳巴士。",
+          "highlight": "deployed extra"
+        },
+        "work": {
+          "en": "Once QA signs off, we'll deploy the patch to the production server tonight.",
+          "zh": "测试一签字放行，我们今晚就把补丁部署到生产服务器。",
+          "highlight": "deploy the patch"
+        },
+        "cet6": {
+          "en": "Hospitals are beginning to deploy automated screening tools to cut patient waiting times.",
+          "zh": "医院正开始部署自动化分诊工具，以缩短患者候诊时间。",
+          "highlight": "deploy automated"
+        }
+      },
+      "cet6Tip": "科技与商业语境高频词；不只是写代码部署，也常指调配资金/人力/技术手段。"
+    },
+    {
+      "id": "initiate",
+      "word": "initiate",
+      "phonetic": "/ɪˈnɪʃieɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "发起；正式启动（项目/对话）",
+      "coreImage": "按下第一枚启动键，主动点燃一件事或一段沟通的开头。",
+      "chunk": "initiate a project / initiate a conversation",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "与其被动等通知，不如我们主动发起跨组复盘",
+        "sentence": "Instead of waiting for complaints, we decided to ___ a joint post-mortem.",
+        "answer": "initiate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'm a bit shy at networking events, so it takes effort to initiate small talk.",
+          "zh": "我在社交场合有点慢热，主动找人搭话聊天还得鼓鼓劲。",
+          "highlight": "initiate small talk"
+        },
+        "work": {
+          "en": "Instead of waiting for complaints, we decided to initiate a joint post-mortem.",
+          "zh": "与其等投诉找上门，我们决定主动发起一次联合复盘。",
+          "highlight": "initiate a joint"
+        },
+        "cet6": {
+          "en": "The library initiated a weekend coding workshop to help teenagers build practical skills.",
+          "zh": "图书馆发起了周末编程工作坊，帮助青少年掌握实用技能。",
+          "highlight": "initiated a weekend"
+        }
+      },
+      "cet6Tip": "比 start 更正式主动；名词 initiative（倡议/主动性，如 take the initiative 主动出击）同样必背！"
+    },
+    {
+      "id": "sustain",
+      "word": "sustain",
+      "phonetic": "/səˈsteɪn/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "维持；持续支撑下去",
+      "coreImage": "在下面稳稳托住，让热度、增长或习惯不是昙花一现，而是长久撑得住。",
+      "chunk": "sustain momentum / sustain growth",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "拉新容易，难的是把活跃度长期维持住",
+        "sentence": "Big giveaways bring quick traffic, but good gameplay is what ___ daily engagement.",
+        "answer": "sustains"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Short bursts of motivation fade fast; simple routines are what sustain progress.",
+          "zh": "三分钟热度散得很快，简单的日常节奏才能把进步维持住。",
+          "highlight": "sustain progress"
+        },
+        "work": {
+          "en": "Big giveaways bring quick traffic, but good gameplay is what sustains daily engagement.",
+          "zh": "发大福利能迅速拉来流量，但靠好玩法才能维持日常活跃度。",
+          "highlight": "sustains daily engagement"
+        },
+        "cet6": {
+          "en": "Economists questioned whether the region could sustain rapid growth without fresh reforms.",
+          "zh": "经济学家质疑，若不推进新改革，该地区能否维持高速增长。",
+          "highlight": "sustain rapid growth"
+        }
+      },
+      "cet6Tip": "六级高频词，记住另一熟词僻义：sustain an injury / loss（遭受伤害或损失）。"
+    },
+    {
+      "id": "reinforce",
+      "word": "reinforce",
+      "phonetic": "/ˌriːɪnˈfɔːrs/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "强化；加固；印证",
+      "coreImage": "往墙体里再加一层钢筋，让原有的印象、习惯或结构更牢固。",
+      "chunk": "reinforce a habit / reinforce the message",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "在真实语境里反复开口，能强化大脑的记忆回路",
+        "sentence": "Using new words in real conversation helps ___ long-term memory.",
+        "answer": "reinforce"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Using new words in real conversation helps reinforce long-term memory.",
+          "zh": "在真实对话里用出新词，能有效强化长期记忆。",
+          "highlight": "reinforce long-term memory"
+        },
+        "work": {
+          "en": "This quarter's feedback reinforced our decision to simplify the checkout screen.",
+          "zh": "本季度的用户反馈进一步印证了我们简化结账页面的决定。",
+          "highlight": "reinforced our decision"
+        },
+        "cet6": {
+          "en": "Social media algorithms can unintentionally reinforce existing biases by showing similar views.",
+          "zh": "社交媒体算法通过反复推送相似观点，可能会无意中强化固有偏见。",
+          "highlight": "reinforce existing biases"
+        }
+      },
+      "cet6Tip": "六级阅读常客，同义替换 strengthen / consolidate；也指“加深（偏见/印象）”。"
+    },
+    {
+      "id": "facilitate",
+      "word": "facilitate",
+      "phonetic": "/fəˈsɪlɪteɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "促进；使…更顺畅省力",
+      "coreImage": "铺平路面、备好桥梁，让原本费劲的沟通或流程顺顺当当地发生。",
+      "chunk": "facilitate communication / facilitate a workshop",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我来主持协调这场跨组对齐讨论",
+        "sentence": "Having a clear agenda helped ___ a productive discussion between product and ops.",
+        "answer": "facilitate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Shared calendars really facilitate planning when everyone has packed schedules.",
+          "zh": "大家日程都排满的时候，共享日历真的让约时间顺畅多了。",
+          "highlight": "really facilitate"
+        },
+        "work": {
+          "en": "Having a clear agenda helped facilitate a productive discussion between product and ops.",
+          "zh": "一份清晰的议程让产品和运营之间的讨论顺畅且高效。",
+          "highlight": "facilitate a productive"
+        },
+        "cet6": {
+          "en": "High-speed rail networks have facilitated closer economic ties between neighboring provinces.",
+          "zh": "高铁网络促进了相邻省份之间更紧密的经济联系。",
+          "highlight": "facilitated closer"
+        }
+      },
+      "cet6Tip": "六级作文万能升级词，替代 make easier / help；词根 facil = 容易。"
+    },
+    {
+      "id": "comply",
+      "word": "comply",
+      "phonetic": "/kəmˈplaɪ/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "遵守；合规执行",
+      "coreImage": "照着法规、平台政策或安全标准一条条落实，不越红线。",
+      "chunk": "comply with regulations / full compliance",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "出海版本必须严格遵守当地应用商店的隐私规范",
+        "sentence": "All overseas builds must ___ with local app store privacy guidelines.",
+        "answer": "comply"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Passengers are asked to comply with cabin crew instructions during turbulence.",
+          "zh": "遇到气流颠簸时，请乘客配合遵守乘务员的指示。",
+          "highlight": "comply with"
+        },
+        "work": {
+          "en": "All overseas builds must comply with local app store privacy guidelines.",
+          "zh": "所有海外版本都必须遵守当地应用商店的隐私规范。",
+          "highlight": "comply with"
+        },
+        "cet6": {
+          "en": "Factories that fail to comply with emissions limits face steep penalties.",
+          "zh": "未能遵守排放限额的工厂将面临高额罚款。",
+          "highlight": "comply with"
+        }
+      },
+      "cet6Tip": "固定搭配 comply with...（千万别漏掉 with）；名词 compliance（合规，外企高频词）。"
+    },
+    {
+      "id": "incorporate",
+      "word": "incorporate",
+      "phonetic": "/ɪnˈkɔːrpəreɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "融入；把…吸收合并进来",
+      "coreImage": "把外来的好建议或新功能揉进原有的整体里，融为一体（corp = 身体）。",
+      "chunk": "incorporate feedback / incorporate into",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "把这轮测试收集到的玩家建议融入到下个版本里",
+        "sentence": "We plan to ___ player feedback from the beta test into the next milestone.",
+        "answer": "incorporate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Try to incorporate ten minutes of stretching into your evening routine.",
+          "zh": "试着把十分钟拉伸融入你的晚间日常里。",
+          "highlight": "incorporate ten minutes"
+        },
+        "work": {
+          "en": "We plan to incorporate player feedback from the beta test into the next milestone.",
+          "zh": "我们计划把内测收集的玩家反馈融入下一个里程碑版本。",
+          "highlight": "incorporate player feedback"
+        },
+        "cet6": {
+          "en": "Modern architects increasingly incorporate natural ventilation into tall office towers.",
+          "zh": "现代建筑师越来越多地将自然通风设计融入高层办公楼。",
+          "highlight": "incorporate natural ventilation"
+        }
+      },
+      "cet6Tip": "固定搭配 incorporate A into B；写作和汇报里比 add / include 高级得多。"
+    },
+    {
+      "id": "milestone",
+      "word": "milestone",
+      "phonetic": "/ˈmaɪlstoʊn/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "里程碑；关键阶段节点",
+      "coreImage": "立在长途公路旁的记程碑，走到这块碑就标志着一个重要阶段完成了。",
+      "chunk": "hit a milestone / key milestone",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们按计划完成了首个重要阶段节点",
+        "sentence": "Hitting one million downloads was a major ___ for our small publishing team.",
+        "answer": "milestone"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Paying off my student loan felt like a huge personal milestone.",
+          "zh": "还清助学贷款那天，感觉像迈过了人生一个重要里程碑。",
+          "highlight": "a huge personal milestone"
+        },
+        "work": {
+          "en": "Hitting one million downloads was a major milestone for our small publishing team.",
+          "zh": "突破一百万下载量对我们这个小发行团队来说是个重要里程碑。",
+          "highlight": "a major milestone"
+        },
+        "cet6": {
+          "en": "The successful launch of the space telescope marked a milestone in modern astronomy.",
+          "zh": "太空望远镜的成功发射标志着现代天文学的一个里程碑。",
+          "highlight": "marked a milestone"
+        }
+      },
+      "cet6Tip": "动词常搭配 hit / reach / mark a milestone，项目汇报与六级科技报道双高频。"
+    }
+  ]
+}

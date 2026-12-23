@@ -1,0 +1,826 @@
+{
+  "theme": {
+    "id": "polysemy",
+    "title": "熟词僻义与高频多义陷阱",
+    "subtitle": "看字眼熟、意思翻车，六级与外企最爱考",
+    "order": 7
+  },
+  "words": [
+    {
+      "id": "contain",
+      "word": "contain",
+      "phonetic": "/kənˈteɪn/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "遏制；控制住不蔓延（不仅是“包含”）",
+      "coreImage": "拿一个结实的容器把风险、火势或情绪死死关在里面，不让它溢出来失控。",
+      "chunk": "contain the damage / contain costs",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "立刻下架问题活动，把线上损失控制住",
+        "sentence": "We paused the promo immediately to ___ the revenue impact.",
+        "answer": "contain"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I could barely contain my excitement when the admission email finally arrived.",
+          "zh": "录取邮件终于发来的时候，我简直压不住心里的激动。",
+          "highlight": "contain my excitement"
+        },
+        "work": {
+          "en": "We paused the promo immediately to contain the revenue impact.",
+          "zh": "我们第一时间暂停了促销，以遏制对营收的波及。",
+          "highlight": "contain the revenue"
+        },
+        "cet6": {
+          "en": "Fast local response is crucial to contain a wildfire before high winds arrive.",
+          "zh": "在大风来临前，迅速的本地响应对遏制山火蔓延至关重要。",
+          "highlight": "contain a wildfire"
+        }
+      },
+      "cet6Tip": "考研六级翻车榜前排！熟词僻义 = control / curb / stop from spreading。"
+    },
+    {
+      "id": "check",
+      "word": "check",
+      "phonetic": "/tʃek/",
+      "pos": "v. / n.",
+      "level": "L1",
+      "shortMeaning": "抑制；制衡控制（不仅是“检查”）",
+      "coreImage": "源自国际象棋“将军”，一步棋卡住对手冲势，把失控趋势按在合理范围内。",
+      "chunk": "keep ... in check / check the spread",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "设置每日投放上限，把买量成本控制在预算内",
+        "sentence": "Setting daily spending caps helps keep our acquisition costs in ___.",
+        "answer": "check"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Writing down every impulse purchase helped me keep my monthly spending in check.",
+          "zh": "把每笔冲动消费都记下来，帮我把每月花销控制住了。",
+          "highlight": "keep my monthly spending in check"
+        },
+        "work": {
+          "en": "Setting daily spending caps helps keep our acquisition costs in check.",
+          "zh": "设置每日花费上限能帮我们把获客成本控在合理区间。",
+          "highlight": "in check"
+        },
+        "cet6": {
+          "en": "Independent boards exist to check excessive risk-taking by corporate executives.",
+          "zh": "设立独立董事会的目的是遏制企业高管过度冒险。",
+          "highlight": "check excessive"
+        }
+      },
+      "cet6Tip": "固定高分短语 keep sth. in check（把某事控制住不越界）；check and balance（制衡）。"
+    },
+    {
+      "id": "field",
+      "word": "field",
+      "phonetic": "/fiːld/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "从容应对、接招（提问/投诉/电话）",
+      "coreImage": "像棒球外野手稳稳接住飞过来的高速来球，在 Q&A 环节逐一接招回答。",
+      "chunk": "field questions / field customer calls",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "发布会结束后，制作人上台应对了二十分钟玩家提问",
+        "sentence": "After the keynote, the producer spent twenty minutes ___ tough questions from fans.",
+        "answer": "fielding"
+      },
+      "scenes": {
+        "daily": {
+          "en": "My mom spent all evening fielding phone calls from relatives asking about the wedding.",
+          "zh": "我妈一整个晚上都在接亲戚们打来问婚礼细节的电话。",
+          "highlight": "fielding phone calls"
+        },
+        "work": {
+          "en": "After the keynote, the producer spent twenty minutes fielding tough questions from fans.",
+          "zh": "主题演讲结束后，制作人花了二十分钟应对粉丝们犀利的提问。",
+          "highlight": "fielding tough questions"
+        },
+        "cet6": {
+          "en": "City spokespeople had to field dozens of inquiries following the transit strike.",
+          "zh": "交通罢工发生后，市政府发言人不得不应对数十个媒体质询。",
+          "highlight": "field dozens of inquiries"
+        }
+      },
+      "cet6Tip": "超高频熟词僻义！千万别翻译成“田地”，在会议和阅读里 field questions = handle questions。"
+    },
+    {
+      "id": "honor",
+      "word": "honor",
+      "phonetic": "/ˈɒnər/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "信守；履行（承诺/协议/优惠券）",
+      "coreImage": "把签下的协议或说出去的话当荣誉一样看重，说到做到绝不赖账。",
+      "chunk": "honor a commitment / honor the warranty",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "哪怕促销结束了，店家还是信守承诺按原优惠价结算",
+        "sentence": "Even though the promo ended, the hotel still ___ our discounted rate.",
+        "answer": "honored"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Even though the promo ended, the hotel still honored our discounted rate.",
+          "zh": "尽管促销已经结束了，酒店还是信守承诺给我们按折扣价算。",
+          "highlight": "honored our discounted"
+        },
+        "work": {
+          "en": "We must honor our original delivery window so the overseas partner can plan ads.",
+          "zh": "我们必须信守原定交付窗口，方便海外合作方排广告档期。",
+          "highlight": "honor our original"
+        },
+        "cet6": {
+          "en": "Long-term trade trust depends on both sides honoring signed agreements.",
+          "zh": "长期贸易信任取决于双方信守已签署的协议。",
+          "highlight": "honoring signed agreements"
+        }
+      },
+      "cet6Tip": "六级与商业高频动词义：honor a contract / promise / coupon（履行合同/兑现承诺/接受抵用券）。"
+    },
+    {
+      "id": "ground",
+      "word": "ground",
+      "phonetic": "/ɡraʊnd/",
+      "pos": "n.",
+      "level": "L1",
+      "shortMeaning": "理由；充分依据；共识基础（多用复数 grounds）",
+      "coreImage": "你脚下踩着的坚实土地——没有地基就站不住脚，没有依据论点就悬在空中。",
+      "chunk": "common ground / on the grounds that",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "虽然两边立场不同，我们还是找到了能合作的共同点",
+        "sentence": "Despite different KPIs, product and marketing quickly found common ___.",
+        "answer": "ground"
+      },
+      "scenes": {
+        "daily": {
+          "en": "We disagree on movies, but we always find common ground over street food.",
+          "zh": "看电影我俩口味不合，但在路边摊小吃上永远能找到共同话题。",
+          "highlight": "common ground"
+        },
+        "work": {
+          "en": "Despite different KPIs, product and marketing quickly found common ground.",
+          "zh": "尽管 KPI 不同，产品和市场团队还是很快找到了共识基础。",
+          "highlight": "common ground"
+        },
+        "cet6": {
+          "en": "The proposal was rejected on the grounds that it lacked reliable funding.",
+          "zh": "该提案因缺乏可靠资金来源的理由被驳回。",
+          "highlight": "on the grounds that"
+        }
+      },
+      "cet6Tip": "衍生词 groundless（毫无根据的）；短语 on the grounds that（基于……理由）六级阅读必考。"
+    },
+    {
+      "id": "sound",
+      "word": "sound",
+      "phonetic": "/saʊnd/",
+      "pos": "adj.",
+      "level": "L1",
+      "shortMeaning": "合理的；有依据的；稳健完好的",
+      "coreImage": "敲上去发出扎实清脆的回响——结构没裂缝，逻辑站得住脚，方案靠谱。",
+      "chunk": "financially sound / sound advice / sound logic",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "这套技术方案逻辑很扎实，可以直接进排期",
+        "sentence": "The architecture looks technically ___—let's move it into sprint planning.",
+        "answer": "sound"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Buying a used bike first before splurging on a carbon frame was really sound advice.",
+          "zh": "先买辆二手自行车练手再考虑碳纤维车架，这建议真靠谱。",
+          "highlight": "sound advice"
+        },
+        "work": {
+          "en": "The architecture looks technically sound—let's move it into sprint planning.",
+          "zh": "这套架构在技术上看起来很扎实合理，放进迭代规划吧。",
+          "highlight": "technically sound"
+        },
+        "cet6": {
+          "en": "Public health decisions should be grounded in sound scientific evidence.",
+          "zh": "公共卫生决策应当建立在可靠的科学证据之上。",
+          "highlight": "sound scientific evidence"
+        }
+      },
+      "cet6Tip": "考研六级顶级熟词僻义！看到 sound advice / sound judgment 千万别译成“声音建议”。"
+    },
+    {
+      "id": "press",
+      "word": "press",
+      "phonetic": "/pres/",
+      "pos": "v. / n.",
+      "level": "L1",
+      "shortMeaning": "催促追问；紧迫的；新闻界（不仅是“按压”）",
+      "coreImage": "持续用力往前顶：时间逼着你干（pressed for time）、追问细节，或指印刷出来的媒体界。",
+      "chunk": "pressed for time / a pressing issue / bad press",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "我赶时间，咱挑最要紧的两件事说",
+        "sentence": "I'm a bit ___ for time today, so let's jump straight to the key decision.",
+        "answer": "pressed"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'm a bit pressed for time today, so let's jump straight to the key decision.",
+          "zh": "我今天时间有点紧，咱直接切入最关键的决定吧。",
+          "highlight": "pressed for time"
+        },
+        "work": {
+          "en": "Fixing the payment bug is our most pressing task before the weekend event.",
+          "zh": "修好支付 bug 是周末活动前最紧迫的任务。",
+          "highlight": "most pressing task"
+        },
+        "cet6": {
+          "en": "The company faced months of bad press after the customer data leak.",
+          "zh": "客户数据泄露后，该公司面临了数月的负面媒体报道。",
+          "highlight": "bad press"
+        }
+      },
+      "cet6Tip": "一次记住三个高频用法：pressed for time（赶时间）、pressing（紧迫的）、bad press（负面舆论）。"
+    },
+    {
+      "id": "critical",
+      "word": "critical",
+      "phonetic": "/ˈkrɪtɪkl/",
+      "pos": "adj.",
+      "level": "L1",
+      "shortMeaning": "决定性关键的；挑剔批评的",
+      "coreImage": "天平的临界支点：要么是成败攸关的核心环节，要么是审视挑刺的态度。",
+      "chunk": "critical to success / critical thinking",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "首周留存对这款免费游戏的商业成败至关重要",
+        "sentence": "First-week retention is ___ to the long-term survival of any live-service game.",
+        "answer": "critical"
+      },
+      "scenes": {
+        "daily": {
+          "en": "He's overly critical of his own cooking even when everyone loves it.",
+          "zh": "大家明明都夸好吃，他对自己做的菜还是太挑剔了。",
+          "highlight": "overly critical of"
+        },
+        "work": {
+          "en": "First-week retention is critical to the long-term survival of any live-service game.",
+          "zh": "首周留存对任何长线运营游戏的生存都是决定性关键。",
+          "highlight": "critical to"
+        },
+        "cet6": {
+          "en": "Teaching critical thinking helps students separate solid evidence from online rumor.",
+          "zh": "培养批判性思维有助于学生区分可靠证据与网络谣言。",
+          "highlight": "critical thinking"
+        }
+      },
+      "cet6Tip": "看介词秒辨意思：be critical to（对…至关重要）；be critical of（对…持批评态度）。"
+    },
+    {
+      "id": "assume",
+      "word": "assume",
+      "phonetic": "/əˈsuːm/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "想当然假定；承担（角色/责任）",
+      "coreImage": "没查证就直接先按某个前提往下走；或者主动把一副担子揽上肩。",
+      "chunk": "safe to assume / assume responsibility",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "别默认所有海外玩家都看得懂中文习惯的图标",
+        "sentence": "Don't ___ that overseas players will immediately understand our local UI icons.",
+        "answer": "assume"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I assumed the café took card payments and realized too late it was cash-only.",
+          "zh": "我理所当然以为那家咖啡馆能刷卡，结账才发现只收现金。",
+          "highlight": "I assumed"
+        },
+        "work": {
+          "en": "Don't assume that overseas players will immediately understand our local UI icons.",
+          "zh": "别想当然地以为海外玩家一眼就能看懂我们本地习惯的图标。",
+          "highlight": "Don't assume that"
+        },
+        "cet6": {
+          "en": "New team leads must assume responsibility for both technical quality and mentoring.",
+          "zh": "新任团队负责人必须同时承担起技术质量和带教新人的责任。",
+          "highlight": "assume responsibility"
+        }
+      },
+      "cet6Tip": "注意熟词僻义 assume a role / responsibility（承担角色/职责），六级阅读常考。"
+    },
+    {
+      "id": "narrow",
+      "word": "narrow",
+      "phonetic": "/ˈnæroʊ/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "缩小（范围/差距）",
+      "coreImage": "把张开的大漏斗收窄，剔除无关选项，或者把两者之间的鸿沟拉近。",
+      "chunk": "narrow down / narrow the gap",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们把十个候选方案缩窄到了最后两个",
+        "sentence": "We managed to ___ our vendor list ___ from ten options to two finalists.",
+        "answer": "narrow ... down"
+      },
+      "scenes": {
+        "daily": {
+          "en": "It took an hour to narrow down our vacation choices to either Chengdu or Xiamen.",
+          "zh": "聊了一个小时，总算把度假目的地缩小到了成都和厦门二选一。",
+          "highlight": "narrow down"
+        },
+        "work": {
+          "en": "We managed to narrow our vendor list down from ten options to two finalists.",
+          "zh": "我们把供应商名单从十个候选缩窄到了最后两家。",
+          "highlight": "narrow our vendor list down"
+        },
+        "cet6": {
+          "en": "Expanded broadband access has helped narrow the educational gap between cities and villages.",
+          "zh": "宽带普及帮助缩小了城乡之间的教育差距。",
+          "highlight": "narrow the educational gap"
+        }
+      },
+      "cet6Tip": "动词用法超高频！narrow down（逐步缩小候选范围）；narrow the gap（缩小差距）。"
+    },
+    {
+      "id": "cover",
+      "word": "cover",
+      "phonetic": "/ˈkʌvər/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "涵盖议题；够付成本；替班顶岗",
+      "coreImage": "一块毯子把整张床严严实实盖住——预算够兜底、会议都讲到、同事休假有人顶。",
+      "chunk": "cover the cost / cover for someone / cover a topic",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "今天的会议主要涵盖三个议题",
+        "sentence": "We have three main topics to ___ in today's half-hour sync.",
+        "answer": "cover"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The rental insurance covers minor scratches, so you don't need to panic.",
+          "zh": "租车保险涵盖小刮蹭，所以你不用慌。",
+          "highlight": "covers minor scratches"
+        },
+        "work": {
+          "en": "We have three main topics to cover in today's half-hour sync.",
+          "zh": "今天半小时的同步会，我们主要有三个议题要过一下。",
+          "highlight": "topics to cover"
+        },
+        "cet6": {
+          "en": "Ticket sales alone rarely cover the operating expenses of public museums.",
+          "zh": "单靠门票收入很少足以支付公立博物馆的运营成本。",
+          "highlight": "cover the operating expenses"
+        }
+      },
+      "cet6Tip": "外企救命表达：Can you cover for me on Thursday?（周四能帮我顶个班吗？）。"
+    },
+    {
+      "id": "stretch",
+      "word": "stretch",
+      "phonetic": "/stretʃ/",
+      "pos": "v. / n.",
+      "level": "L1",
+      "shortMeaning": "把资源拉到极限；勉强够用；连续一段（时间/路）",
+      "coreImage": "把一根橡皮筋往两边使劲抻长，快绷到紧绷边缘了。",
+      "chunk": "stretched thin / stretch the budget / a stretch",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "同时接三个项目，设计团队人手已经绷到极限了",
+        "sentence": "Our design team is already ___ pretty thin across three simultaneous launches.",
+        "answer": "stretched"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Calling this instant meal gourmet food is a bit of a stretch.",
+          "zh": "把这盒速食叫成顶级美食，多少有点太牵强了。",
+          "highlight": "a bit of a stretch"
+        },
+        "work": {
+          "en": "Our design team is already stretched pretty thin across three simultaneous launches.",
+          "zh": "三个项目同时上线，我们设计团队的人手已经绷得特别紧了。",
+          "highlight": "stretched pretty thin"
+        },
+        "cet6": {
+          "en": "Rising rent has forced many young workers to stretch their monthly budgets to the limit.",
+          "zh": "房租上涨迫使许多年轻打工人把每月预算绷到了极限。",
+          "highlight": "stretch their monthly budgets"
+        }
+      },
+      "cet6Tip": "外企神表达 be stretched thin（精力/人手摊太薄、忙不过来）；a bit of a stretch（有点勉强/夸大）。"
+    },
+    {
+      "id": "subject",
+      "word": "subject",
+      "phonetic": "/ˈsʌbdʒɪkt/",
+      "pos": "adj. / v.",
+      "level": "L2",
+      "shortMeaning": "易受…影响/取决于；使遭受（不仅是“科目”）",
+      "coreImage": "处在某种规则或外力的管辖之下，随时可能受它左右或变动。",
+      "chunk": "subject to change / subject to approval",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "这份排期还是初稿，可能会随测试结果调整",
+        "sentence": "This rollout schedule is still a draft and ___ to change after QA.",
+        "answer": "subject"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Outdoor concert times are always subject to weather conditions.",
+          "zh": "露天演唱会的时间随时都要看天气情况调整。",
+          "highlight": "subject to weather"
+        },
+        "work": {
+          "en": "This rollout schedule is still a draft and subject to change after QA.",
+          "zh": "这份发布排期还是初稿，测试后可能会有变动。",
+          "highlight": "subject to change"
+        },
+        "cet6": {
+          "en": "New medical devices are subjected to rigorous safety testing before entering hospitals.",
+          "zh": "新型医疗器械在进入医院前必须经受严格的安全测试。",
+          "highlight": "subjected to rigorous"
+        }
+      },
+      "cet6Tip": "必背固定搭配：be subject to（受…支配/取决于/易遭受）；动词读 /səbˈdʒekt/。"
+    },
+    {
+      "id": "practice",
+      "word": "practice",
+      "phonetic": "/ˈpræktɪs/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "行业惯例；常规做法（不仅是“练习”）",
+      "coreImage": "一个行业或群体长期反复这么干，已经沉淀成默认规矩的做法。",
+      "chunk": "best practice / standard practice / in practice",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "理论上这套流程很完美，但实际落地时总有摩擦",
+        "sentence": "The workflow sounds clean on paper, but in ___ it creates extra handoffs.",
+        "answer": "practice"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Leaving a 15% tip is standard practice at sit-down restaurants in the US.",
+          "zh": "在美国堂食餐厅留 15% 的小费是常规惯例。",
+          "highlight": "standard practice"
+        },
+        "work": {
+          "en": "The workflow sounds clean on paper, but in practice it creates extra handoffs.",
+          "zh": "这套工作流纸面上很清爽，但实际操作中会多出额外沟通交接。",
+          "highlight": "in practice"
+        },
+        "cet6": {
+          "en": "Regulators targeted unfair billing practices across major subscription platforms.",
+          "zh": "监管机构将矛头指向各大订阅平台不公平的计费做法。",
+          "highlight": "billing practices"
+        }
+      },
+      "cet6Tip": "六级阅读看到 practices（复数）99% 译作“做法、惯例”，绝不是“很多练习”！"
+    },
+    {
+      "id": "signal",
+      "word": "signal",
+      "phonetic": "/ˈsɪɡnəl/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "预示；释放信号表明",
+      "coreImage": "像灯塔亮灯或指挥挥旗，提前向外界传递某种转变即将到来。",
+      "chunk": "signal a shift / signal readiness",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "这轮降息释放了政策转向支持消费的信号",
+        "sentence": "The central bank's rate cut ___ a clear shift toward supporting domestic spending.",
+        "answer": "signaled"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Cooler evening breezes usually signal that autumn is finally around the corner.",
+          "zh": "傍晚吹起凉风，通常预示着秋天终于要来了。",
+          "highlight": "usually signal"
+        },
+        "work": {
+          "en": "Rising uninstall rates right after login signal a serious first-impression problem.",
+          "zh": "刚登录就卸载的比例上升，释放出严重的第一印象问题信号。",
+          "highlight": "signal a serious"
+        },
+        "cet6": {
+          "en": "The central bank's rate cut signaled a clear shift toward supporting domestic spending.",
+          "zh": "央行的降息释放出转向支持国内消费的明确信号。",
+          "highlight": "signaled a clear shift"
+        }
+      },
+      "cet6Tip": "比 show 更具“前兆、风向标”味道，外刊商业与六级阅读超常用作动词。"
+    },
+    {
+      "id": "introduce",
+      "word": "introduce",
+      "phonetic": "/ˌɪntrəˈduːs/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "推行；引入（新功能/新制度/变量）",
+      "coreImage": "不只是“自我介绍”，而是把一个新角色、新规则或新变量正式带进系统里。",
+      "chunk": "introduce a feature / introduce regulations",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "下个赛季我们会引入一套新的段位保护机制",
+        "sentence": "Next season we'll ___ a rank-protection rule to reduce frustration for casual players.",
+        "answer": "introduce"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Our neighborhood supermarket just introduced self-checkout lanes to cut queues.",
+          "zh": "我们小区超市刚引入了自助结账通道来减少排队。",
+          "highlight": "just introduced"
+        },
+        "work": {
+          "en": "Next season we'll introduce a rank-protection rule to reduce frustration for casual players.",
+          "zh": "下个赛季我们将引入段位保护规则，减少休闲玩家的挫败感。",
+          "highlight": "introduce a rank-protection"
+        },
+        "cet6": {
+          "en": "Several countries introduced sugar taxes to encourage healthier beverage choices.",
+          "zh": "多个国家推行了糖税，以鼓励更健康的饮品选择。",
+          "highlight": "introduced sugar taxes"
+        }
+      },
+      "cet6Tip": "六级常搭配 policy / measure / law / feature，表示“推出、正式引入”。"
+    },
+    {
+      "id": "rest",
+      "word": "rest",
+      "phonetic": "/rest/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "取决于；落脚在…上（不仅是“休息”）",
+      "coreImage": "整座桥的重量稳稳压在某根核心桥墩上，成败全系于此。",
+      "chunk": "rest on / rest with",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "这份论证的说服力很大程度上取决于那组样本是否可靠",
+        "sentence": "The whole argument ___ on one key assumption about consumer behavior.",
+        "answer": "rests"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Whether the picnic happens really rests on tomorrow morning's weather forecast.",
+          "zh": "野餐去不去得成，全看明天早上的天气预报了。",
+          "highlight": "rests on"
+        },
+        "work": {
+          "en": "The final call on the launch date rests with the regional publishing director.",
+          "zh": "上线日期的最终拍板权在区域发行总监手里。",
+          "highlight": "rests with"
+        },
+        "cet6": {
+          "en": "The whole argument rests on one key assumption about consumer behavior.",
+          "zh": "整套论证建立在关于消费者行为的一个关键假设之上。",
+          "highlight": "rests on"
+        }
+      },
+      "cet6Tip": "熟词僻义双搭配：rest on（取决于/建立在…之上）；rest with sb.（责任/决定权在某人）。"
+    },
+    {
+      "id": "reserve",
+      "word": "reserve",
+      "phonetic": "/rɪˈzɜːrv/",
+      "pos": "v. / n.",
+      "level": "L2",
+      "shortMeaning": "保留（意见/权利）；留出备用；预订",
+      "coreImage": "先单独圈出来锁进抽屉不急着动用，等关键时刻再拿出来。",
+      "chunk": "reserve judgment / have reservations about",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "看到完整测试数据前，我对这个方案先保留看法",
+        "sentence": "I'll ___ judgment on the redesign until we see real retention data.",
+        "answer": "reserve"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I reserved a quiet table by the corner for our Friday catch-up.",
+          "zh": "我订了周五聚会角落里一张安静的桌子。",
+          "highlight": "reserved a quiet table"
+        },
+        "work": {
+          "en": "I'll reserve judgment on the redesign until we see real retention data.",
+          "zh": "在看到真实留存数据前，我对这次改版先保留看法。",
+          "highlight": "reserve judgment"
+        },
+        "cet6": {
+          "en": "Several committee members expressed serious reservations about the tight rollout timeline.",
+          "zh": "几位委员对紧张的推行时间表表达了严重保留意见。",
+          "highlight": "serious reservations"
+        }
+      },
+      "cet6Tip": "超高频派生 traps：reservations（复数）在职场和六级里常指“顾虑、保留意见”，不是“订酒店”！"
+    },
+    {
+      "id": "yield",
+      "word": "yield",
+      "phonetic": "/jiːld/",
+      "pos": "v. / n.",
+      "level": "L2",
+      "shortMeaning": "产出（结果/收益）；让步屈服",
+      "coreImage": "双面意象：田地结出实打实的收成（产出结果），或路口标志牌“减速让行”（让步）。",
+      "chunk": "yield results / yield to pressure",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "两轮用户访谈产出了几条非常有价值的改版线索",
+        "sentence": "Two rounds of user interviews ___ surprisingly clear insights into checkout friction.",
+        "answer": "yielded"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Switching to whole-bean coffee yielded a noticeably richer morning cup.",
+          "zh": "换成现磨咖啡豆后，早上的咖啡香醇了不少。",
+          "highlight": "yielded a noticeably"
+        },
+        "work": {
+          "en": "Two rounds of user interviews yielded surprisingly clear insights into checkout friction.",
+          "zh": "两轮用户访谈产出了非常清晰的结账阻力洞察。",
+          "highlight": "yielded surprisingly clear"
+        },
+        "cet6": {
+          "en": "Long-term sleep experiments have yielded strong evidence linking rest to emotional stability.",
+          "zh": "长期睡眠实验产出了有力证据，证明休息与情绪稳定密切相关。",
+          "highlight": "yielded strong evidence"
+        }
+      },
+      "cet6Tip": "六级阅读双杀词：yield results / insights / crops（产出）；yield to（屈服于/让步于）。"
+    },
+    {
+      "id": "absorb",
+      "word": "absorb",
+      "phonetic": "/əbˈzɔːrb/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "消化吸收（知识/成本/冲击）",
+      "coreImage": "像一块海绵把水分悄悄吸进去，无论是消化新知识，还是自己扛下涨价成本。",
+      "chunk": "absorb the cost / hard to absorb",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "小团队没法自己硬扛下这笔额外的云服务费用",
+        "sentence": "Small studios can't easily ___ a 30% jump in cloud server costs.",
+        "answer": "absorb"
+      },
+      "scenes": {
+        "daily": {
+          "en": "There was so much new information in that workshop that I needed a night to absorb it.",
+          "zh": "那场分享干货太多了，我得睡一觉慢慢消化吸收。",
+          "highlight": "to absorb it"
+        },
+        "work": {
+          "en": "Small studios can't easily absorb a 30% jump in cloud server costs.",
+          "zh": "小工作室很难自己消化吸收掉 30% 的云服务器成本上涨。",
+          "highlight": "absorb a 30%"
+        },
+        "cet6": {
+          "en": "Urban wetlands act like natural sponges that absorb heavy rainfall and prevent flooding.",
+          "zh": "城市湿地像天然海绵一样吸收强降雨，防止内涝。",
+          "highlight": "absorb heavy rainfall"
+        }
+      },
+      "cet6Tip": "商业高频义 absorb the cost/shock（内部消化成本/冲击）；be absorbed in（全神贯注于）。"
+    },
+    {
+      "id": "engage",
+      "word": "engage",
+      "phonetic": "/ɪnˈɡeɪdʒ/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "吸引深度参与；互动沟通（不仅是“订婚”）",
+      "coreImage": "像两个齿轮咬合在一起转起来，让用户、观众或同事真正投入进来。",
+      "chunk": "engage users / deeply engaged",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "短而有互动感的新手引导更能让玩家投入进来",
+        "sentence": "Interactive mini-quests ___ new players far better than long text pop-ups.",
+        "answer": "engage"
+      },
+      "scenes": {
+        "daily": {
+          "en": "A great podcast host knows how to engage listeners within the first thirty seconds.",
+          "zh": "厉害的播客主播懂得在头三十秒就把听众抓进状态。",
+          "highlight": "engage listeners"
+        },
+        "work": {
+          "en": "Interactive mini-quests engage new players far better than long text pop-ups.",
+          "zh": "互动小任务比大段文字弹窗更能让新玩家沉浸参与进来。",
+          "highlight": "engage new players"
+        },
+        "cet6": {
+          "en": "Museums are using hands-on exhibits to engage younger visitors with local history.",
+          "zh": "博物馆正用互动展品吸引年轻观众参与了解地方历史。",
+          "highlight": "engage younger visitors"
+        }
+      },
+      "cet6Tip": "运营核心名词 engagement（参与度/活跃互动）；engage in（参与/从事某活动）。"
+    },
+    {
+      "id": "project",
+      "word": "project",
+      "phonetic": "/prəˈdʒekt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "预测推算；投射展现（动词，非“项目”）",
+      "coreImage": "像投影仪把画面向前投到未来银幕上，基于当前曲线推算后面的数字。",
+      "chunk": "projected to grow / revenue projection",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "按目前增速推算，海外市场营收年底将翻倍",
+        "sentence": "Based on Q2 trends, overseas revenue is ___ to double by December.",
+        "answer": "projected"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Speaking a little slower helps you project calm confidence during an interview.",
+          "zh": "面试时语速稍微放慢一点，能让你展现出沉稳自信的状态。",
+          "highlight": "project calm confidence"
+        },
+        "work": {
+          "en": "Based on Q2 trends, overseas revenue is projected to double by December.",
+          "zh": "按二季度趋势推算，海外营收预计到十二月将翻倍。",
+          "highlight": "is projected to"
+        },
+        "cet6": {
+          "en": "Global solar capacity is projected to surpass coal within the next few years.",
+          "zh": "全球光伏装机容量预计将在未来几年内超过煤炭。",
+          "highlight": "is projected to"
+        }
+      },
+      "cet6Tip": "重音区分：名词 /ˈprɒdʒekt/（项目），动词 /prəˈdʒekt/（预测推算/投射）；名词 projection（预测值）。"
+    },
+    {
+      "id": "drive",
+      "word": "drive",
+      "phonetic": "/draɪv/",
+      "pos": "v. / n.",
+      "level": "L2",
+      "shortMeaning": "拉动增长；主导推进；内在驱动力",
+      "coreImage": "装在引擎里的核心马达，推着指标往上走、推着项目往前跑。",
+      "chunk": "drive growth / drive the initiative / key driver",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "口碑推荐拉动了我们近一半的自然新增",
+        "sentence": "Word-of-mouth referrals ___ nearly half of our organic installs last quarter.",
+        "answer": "drove"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Curiosity is usually a much stronger drive than guilt when learning a new skill.",
+          "zh": "学新技能时，好奇心通常比愧疚感是强得多的内驱力。",
+          "highlight": "a much stronger drive"
+        },
+        "work": {
+          "en": "Word-of-mouth referrals drove nearly half of our organic installs last quarter.",
+          "zh": "上个季度口碑推荐拉动了我们近一半的自然新增下载。",
+          "highlight": "drove nearly half"
+        },
+        "cet6": {
+          "en": "Aging demographics are driving rapid innovation in home healthcare robotics.",
+          "zh": "人口老龄化正推动居家医疗机器人领域的快速创新。",
+          "highlight": "driving rapid innovation"
+        }
+      },
+      "cet6Tip": "简历和面试神动词！用 drive growth / lead and drive 替换平淡的 do / help improve。"
+    },
+    {
+      "id": "register",
+      "word": "register",
+      "phonetic": "/ˈredʒɪstər/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "大脑反应过来/意识到；仪表显示出（不仅是“注册”）",
+      "coreImage": "声音或信息终于“叮”一声敲进大脑记事本里被真正感知到了。",
+      "chunk": "barely registered / fail to register",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "连读太快了，那个本来认识的词我脑子根本没反应过来",
+        "sentence": "He spoke so fast that a word I actually knew didn't even ___ at first.",
+        "answer": "register"
+      },
+      "scenes": {
+        "daily": {
+          "en": "He spoke so fast that a word I actually knew didn't even register at first.",
+          "zh": "他说得太快了，一个我明明认识的词一开始脑子里压根没反应过来。",
+          "highlight": "didn't even register"
+        },
+        "work": {
+          "en": "Because the button blended into the background, users didn't register it as clickable.",
+          "zh": "因为按钮融进背景色里了，用户根本没意识到它能点。",
+          "highlight": "register it as"
+        },
+        "cet6": {
+          "en": "The region registered its highest spring temperatures in over forty years.",
+          "zh": "该地区录得了四十多年来最高的春季气温。",
+          "highlight": "registered its highest"
+        }
+      },
+      "cet6Tip": "听力、体验分析与六级新闻三杀熟词僻义：“意识到”和“录得（气温/销量/增长）”。"
+    }
+  ]
+}

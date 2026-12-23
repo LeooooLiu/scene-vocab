@@ -1,0 +1,826 @@
+{
+  "theme": {
+    "id": "risk-scope",
+    "title": "资源边界、风险与规则",
+    "subtitle": "预算红线、责任范围、隐私合规与长远眼光",
+    "order": 10
+  },
+  "words": [
+    {
+      "id": "at-stake",
+      "word": "at stake",
+      "phonetic": "/æt steɪk/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "攸关成败；处于风险之中（押在赌桌上）",
+      "coreImage": "已经推到牌桌中央当筹码押上去的东西，这局一输就会直接丢掉。",
+      "chunk": "a lot is at stake / reputation is at stake",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "这次大版本关乎核心玩家口碑，绝不能仓促上线",
+        "sentence": "With player trust ___ here, we can't afford to ship a buggy update.",
+        "answer": "at stake"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Take your time choosing—your next four years of study are at stake.",
+          "zh": "慢慢选别急，这关系到你未来四年的学业。",
+          "highlight": "are at stake"
+        },
+        "work": {
+          "en": "With player trust at stake here, we can't afford to ship a buggy update.",
+          "zh": "这回玩家信任押在桌上，我们绝冒不起发一个满是 bug 的版本的险。",
+          "highlight": "at stake"
+        },
+        "cet6": {
+          "en": "When coastal wetlands disappear, both local fisheries and flood safety are at stake.",
+          "zh": "当沿海湿地消失时，当地渔业和防洪安全都岌岌可危。",
+          "highlight": "are at stake"
+        }
+      },
+      "cet6Tip": "六级高频短语，同义替换 in jeopardy / at risk；强调“牵扯的利害很重”。"
+    },
+    {
+      "id": "run-out-of",
+      "word": "run out of",
+      "phonetic": "/rʌn aʊt ɒv/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "耗尽；用光（时间/耐心/预算/电量）",
+      "coreImage": "水箱见底了，最后一滴水刚好流完，必须立刻补货或停下来。",
+      "chunk": "run out of time / running out of budget",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们快没时间了，先把最核心的决定拍板",
+        "sentence": "We're ___ time, so let's lock in the launch date and take the rest offline.",
+        "answer": "running out of"
+      },
+      "scenes": {
+        "daily": {
+          "en": "My phone ran out of battery right as I was pulling up my boarding pass.",
+          "zh": "就在我要调出登机牌那一刻，手机电量刚好耗光关机了。",
+          "highlight": "ran out of"
+        },
+        "work": {
+          "en": "We're running out of time, so let's lock in the launch date and take the rest offline.",
+          "zh": "咱们快到点了，先把上线日期敲定，剩下的会后再聊。",
+          "highlight": "running out of time"
+        },
+        "cet6": {
+          "en": "Many urban landfills are running out of space far sooner than planners anticipated.",
+          "zh": "许多城市垃圾填埋场容量告急的时间比规划师预想的早得多。",
+          "highlight": "running out of"
+        }
+      },
+      "cet6Tip": "主语是人用 sb. run out of sth.；主语是物用 Time is running out（不加 of）。"
+    },
+    {
+      "id": "afford",
+      "word": "afford",
+      "phonetic": "/əˈfɔːrd/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "承担得起（不仅是钱，更是时间或后果）",
+      "coreImage": "掂量自己的家底，看输不输得起这笔钱、这周时间或这个惨痛后果。",
+      "chunk": "can't afford to / afford the delay",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "临近节日档期，我们承受不起再延期一周的后果",
+        "sentence": "With the holiday promo locked in, we simply can't ___ another one-week delay.",
+        "answer": "afford"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'm so behind on sleep that I can't afford to stay up past eleven tonight.",
+          "zh": "我欠觉欠太多了，今晚真熬不起超过十一点的夜。",
+          "highlight": "can't afford to"
+        },
+        "work": {
+          "en": "With the holiday promo locked in, we simply can't afford another one-week delay.",
+          "zh": "假日促销档期已经锁死了，我们根本承受不起再延一周。",
+          "highlight": "can't afford"
+        },
+        "cet6": {
+          "en": "Coastal cities can no longer afford to treat extreme weather as a rare exception.",
+          "zh": "沿海城市再也承担不起把极端天气当成罕见例外的代价了。",
+          "highlight": "afford to treat"
+        }
+      },
+      "cet6Tip": "超高频地道句型 can't afford to do sth.（承担不起做某事的后果），千万别只用来谈买东西！"
+    },
+    {
+      "id": "set-aside",
+      "word": "set aside",
+      "phonetic": "/set əˈsaɪd/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "专门留出（时间/预算）；暂且搁置（分歧）",
+      "coreImage": "像把一块蛋糕单独切出来放进专属盘子，谁也不准随便动用。",
+      "chunk": "set aside 20 minutes / set aside a budget",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "每晚固定腾出二十分钟，专门用来练口语",
+        "sentence": "I try to ___ twenty minutes every evening purely for voice practice.",
+        "answer": "set aside"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I try to set aside twenty minutes every evening purely for voice practice.",
+          "zh": "我尽量每晚专门划出二十分钟，纯粹用来练语音口语。",
+          "highlight": "set aside"
+        },
+        "work": {
+          "en": "Let's set aside 15% of the marketing budget for unexpected localization tweaks.",
+          "zh": "我们专门留出 15% 的市场预算，应对突发的本地化调整。",
+          "highlight": "set aside 15%"
+        },
+        "cet6": {
+          "en": "Both parties agreed to set aside minor disputes to pass the infrastructure bill.",
+          "zh": "双方同意暂且搁置细微争端，先让基建法案通过。",
+          "highlight": "set aside minor disputes"
+        }
+      },
+      "cet6Tip": "一语双关都好用：预留时间/资金，或者搁置成见/分歧（set aside differences）。"
+    },
+    {
+      "id": "watch-out-for",
+      "word": "watch out for",
+      "phonetic": "/wɒtʃ aʊt fɔːr/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "留神提防；警惕潜在坑",
+      "coreImage": "眼睛瞪大盯着前方路面，提前把暗坑和隐患标出来绕着走。",
+      "chunk": "watch out for hidden fees / one thing to watch out for",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "接第三方接口时，要特别留神速率限制的坑",
+        "sentence": "One thing to ___ is the API rate limit during peak weekend hours.",
+        "answer": "watch out for"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Watch out for automatic renewals when you sign up for a free seven-day trial.",
+          "zh": "开通七天免费试用时，一定要留神到期自动续费。",
+          "highlight": "Watch out for"
+        },
+        "work": {
+          "en": "One thing to watch out for is the API rate limit during peak weekend hours.",
+          "zh": "有一点得留神防着，就是周末高峰期的接口限流。",
+          "highlight": "watch out for"
+        },
+        "cet6": {
+          "en": "Travelers should watch out for phishing links disguised as airline refund notices.",
+          "zh": "旅客应警惕伪装成航空公司退票通知的钓鱼链接。",
+          "highlight": "watch out for"
+        }
+      },
+      "cet6Tip": "外企交接和提醒风险时比 be careful of 更地道口语化。"
+    },
+    {
+      "id": "restrict",
+      "word": "restrict",
+      "phonetic": "/rɪˈstrɪkt/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "明文限制；管控（权限/用量）",
+      "coreImage": "拉起一道硬警戒线或权限锁，只准特定的人在规定范围内进出。",
+      "chunk": "restrict access to / strictly restricted",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "测试服数据仅限内部研发和运营账号访问",
+        "sentence": "We should ___ access to the staging dashboard to core team accounts only.",
+        "answer": "restrict"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I restricted social media apps to thirty minutes a day using my phone's timer.",
+          "zh": "我用手机自带计时器把社交软件限制在每天三十分钟。",
+          "highlight": "restricted social media"
+        },
+        "work": {
+          "en": "We should restrict access to the staging dashboard to core team accounts only.",
+          "zh": "我们应该把测试看板的访问权限限制在核心团队账号内。",
+          "highlight": "restrict access to"
+        },
+        "cet6": {
+          "en": "Several historic towns now restrict private cars in downtown streets on weekends.",
+          "zh": "几座历史名城现在周末限制私家车驶入市中心街道。",
+          "highlight": "restrict private cars"
+        }
+      },
+      "cet6Tip": "限制微差：restrict 偏制度/权限管控；constrain 偏客观条件制约；curb 偏遏制不良趋势。"
+    },
+    {
+      "id": "guarantee",
+      "word": "guarantee",
+      "phonetic": "/ˌɡærənˈtiː/",
+      "pos": "v. / n.",
+      "level": "L1",
+      "shortMeaning": "打包票保证；保底承诺",
+      "coreImage": "把保修单盖上红章拍在桌上，给出十拿九稳的确定承诺。",
+      "chunk": "can't guarantee / no guarantee that",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "没法打包票说改完转化率一定涨，但风险很可控",
+        "sentence": "I can't ___ a 20% lift, but this test costs almost nothing to run.",
+        "answer": "guarantee"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Going early is the only way to guarantee a seat at that popular dim sum place.",
+          "zh": "早点去是那家网红茶楼保证有座的唯一办法。",
+          "highlight": "guarantee a seat"
+        },
+        "work": {
+          "en": "I can't guarantee a 20% lift, but this test costs almost nothing to run.",
+          "zh": "我没法打包票能涨 20%，但跑这次测试几乎零成本。",
+          "highlight": "can't guarantee"
+        },
+        "cet6": {
+          "en": "A prestigious degree alone no longer guarantees lifelong job security.",
+          "zh": "单靠名校学位已不再能保证终身的职业稳定。",
+          "highlight": "no longer guarantees"
+        }
+      },
+      "cet6Tip": "注意拼写 g-u-a-r-a-n-t-e-e；否定表达 There's no guarantee that...（没法保证……）极常用。"
+    },
+    {
+      "id": "in-charge-of",
+      "word": "in charge of",
+      "phonetic": "/ɪn tʃɑːrdʒ ɒv/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "负责掌管；牵头主责",
+      "coreImage": "手里拿着总闸钥匙，这块业务出了事找你、推进靠你。",
+      "chunk": "who's in charge of / put in charge of",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "自我介绍或对齐分工时说明自己负责哪块业务",
+        "sentence": "In my last role, I was ___ overseas live operations and seasonal events.",
+        "answer": "in charge of"
+      },
+      "scenes": {
+        "daily": {
+          "en": "For our group camping trip, I'm in charge of coffee gear and breakfast.",
+          "zh": "这次大伙露营，我负责带咖啡装备和管早饭。",
+          "highlight": "in charge of"
+        },
+        "work": {
+          "en": "In my last role, I was in charge of overseas live operations and seasonal events.",
+          "zh": "上一份工作里，我主要负责海外线上运营和赛季活动。",
+          "highlight": "in charge of"
+        },
+        "cet6": {
+          "en": "The committee in charge of urban renewal held open hearings for neighborhood residents.",
+          "zh": "负责城市更新的委员会面向社区居民举行了公开听证会。",
+          "highlight": "in charge of"
+        }
+      },
+      "cet6Tip": "比 responsible for 更偏“带队/掌管”，面试讲履历时交替使用更地道。"
+    },
+    {
+      "id": "transparent",
+      "word": "transparent",
+      "phonetic": "/trænsˈpærənt/",
+      "pos": "adj.",
+      "level": "L1",
+      "shortMeaning": "公开透明的；坦诚不藏着掖着的",
+      "coreImage": "像一块擦得锃亮的玻璃，过程、定价和边界全都清清楚楚摊在阳光下。",
+      "chunk": "be transparent about / pricing transparency",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "先把范围和边界坦诚说清楚，避免后面扯皮",
+        "sentence": "Just to be ___ about the scope, version one won't include cloud sync.",
+        "answer": "transparent"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I love repair shops that are transparent about parts and labor costs upfront.",
+          "zh": "我特别喜欢那种提前把配件费和工时费报得明明白白的修车行。",
+          "highlight": "transparent about"
+        },
+        "work": {
+          "en": "Just to be transparent about the scope, version one won't include cloud sync.",
+          "zh": "关于范围先坦诚说清楚，第一版不会包含云同步。",
+          "highlight": "transparent about"
+        },
+        "cet6": {
+          "en": "Consumers increasingly demand transparent sourcing from major fashion brands.",
+          "zh": "消费者越来越要求大时尚品牌公开透明地披露原料来源。",
+          "highlight": "transparent sourcing"
+        }
+      },
+      "cet6Tip": "外企沟通高情商起手式 Just to be transparent...；名词 transparency（透明度）。"
+    },
+    {
+      "id": "bound-to",
+      "word": "bound to",
+      "phonetic": "/baʊnd tuː/",
+      "pos": "adj. phr.",
+      "level": "L1",
+      "shortMeaning": "注定会；十有八九肯定会",
+      "coreImage": "像被绳子绑在既定轨道上，顺着趋势走下去必然会出现这个结果。",
+      "chunk": "bound to happen / bound to run into",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "每天坚持开口，过两个月口语肯定会有明显进步",
+        "sentence": "If you speak out loud every night, your fluency is ___ improve within two months.",
+        "answer": "bound to"
+      },
+      "scenes": {
+        "daily": {
+          "en": "If you speak out loud every night, your fluency is bound to improve within two months.",
+          "zh": "只要每晚大声开口练，两个月内你的流利度肯定会明显提升。",
+          "highlight": "bound to improve"
+        },
+        "work": {
+          "en": "Shipping without a staging test is bound to cause preventable bugs in production.",
+          "zh": "不跑预发测试就直接上线，线上肯定会出本可避免的 bug。",
+          "highlight": "bound to cause"
+        },
+        "cet6": {
+          "en": "When housing supply lags behind job growth, rents are bound to climb.",
+          "zh": "当住房供给落后于就业增长时，房租势必上涨。",
+          "highlight": "bound to climb"
+        }
+      },
+      "cet6Tip": "比 will definitely 更地道自然，在口语和六级听力中极高频。"
+    },
+    {
+      "id": "in-the-long-run",
+      "word": "in the long run",
+      "phonetic": "/ɪn ðə lɒŋ rʌn/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "从长远来看",
+      "coreImage": "不盯着眼前三五天的小账，把镜头拉远看这场长跑最后谁划算。",
+      "chunk": "pay off in the long run / cheaper in the long run",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "现在花两天把文档写顺，从长远看能省下大量返工",
+        "sentence": "Writing clean handoff docs takes two extra days, but it saves weeks ___.",
+        "answer": "in the long run"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Buying one durable pair of running shoes is cheaper in the long run than replacing cheap ones.",
+          "zh": "从长远看，买一双耐穿的跑鞋比老换便宜鞋更省钱。",
+          "highlight": "in the long run"
+        },
+        "work": {
+          "en": "Writing clean handoff docs takes two extra days, but it saves weeks in the long run.",
+          "zh": "写好交接文档多花两天，但从长远看能省下好几周返工时间。",
+          "highlight": "in the long run"
+        },
+        "cet6": {
+          "en": "Investing in early childhood nutrition pays enormous social dividends in the long run.",
+          "zh": "在幼儿营养上的投入从长远来看会带来巨大的社会回报。",
+          "highlight": "in the long run"
+        }
+      },
+      "cet6Tip": "反义短语 in the short term / short run；六级议论文权衡短期与长期利弊的万能连接块。"
+    },
+    {
+      "id": "out-of-the-question",
+      "word": "out of the question",
+      "phonetic": "/aʊt əv ðə ˈkwestʃən/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "绝无可能；想都别想（不在讨论范围内）",
+      "coreImage": "直接把选项踢出讨论圈外，连谈都不用谈，彻底没门。",
+      "chunk": "completely out of the question",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "上线前两天重写底层架构，那根本不可能",
+        "sentence": "Rewriting the core engine two days before launch is completely ___.",
+        "answer": "out of the question"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Flying home for just one weekend was out of the question with holiday ticket prices.",
+          "zh": "节假日机票这么贵，只为了一个周末飞回家根本不现实。",
+          "highlight": "out of the question"
+        },
+        "work": {
+          "en": "Rewriting the core engine two days before launch is completely out of the question.",
+          "zh": "上线前两天重写核心引擎根本想都别想。",
+          "highlight": "out of the question"
+        },
+        "cet6": {
+          "en": "For many entry-level workers, buying a home near downtown is currently out of the question.",
+          "zh": "对许多初入职场的打工人而言，在市中心附近买房目前根本不可能。",
+          "highlight": "out of the question"
+        }
+      },
+      "cet6Tip": "六级听力经典陷阱辨析：out of the question（绝无可能）vs out of question（毫无疑问，少个 the 意思完全相反）！"
+    },
+    {
+      "id": "constraint",
+      "word": "constraint",
+      "phonetic": "/kənˈstreɪnt/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "客观制约条件；硬约束",
+      "coreImage": "客观摆在那儿的紧箍咒——预算上限、人手不足、硬件极限，必须戴着镣铐跳舞。",
+      "chunk": "budget constraints / time constraints / work within constraints",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "在预算和时间双重约束下，我们先做核心闭环",
+        "sentence": "Given our tight budget and time ___, we focused purely on the core user loop.",
+        "answer": "constraints"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Space constraints in a small apartment force you to buy only what you actually use.",
+          "zh": "小公寓的空间限制逼着你只买真正用得上的东西。",
+          "highlight": "Space constraints"
+        },
+        "work": {
+          "en": "Given our tight budget and time constraints, we focused purely on the core user loop.",
+          "zh": "在预算和排期双重约束下，我们只聚焦打磨核心用户闭环。",
+          "highlight": "time constraints"
+        },
+        "cet6": {
+          "en": "Water constraints are forcing agricultural regions to adopt precision drip irrigation.",
+          "zh": "水资源制约正迫使农业区采用精准滴灌技术。",
+          "highlight": "Water constraints"
+        }
+      },
+      "cet6Tip": "职场项目复盘和六级科技经济阅读极高频词，动词 constrain（客观制约）。"
+    },
+    {
+      "id": "jeopardize",
+      "word": "jeopardize",
+      "phonetic": "/ˈdʒepərdaɪz/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "危及；把…置于险境",
+      "coreImage": "一个鲁莽动作把好不容易攒下的安全、信誉或大局推到悬崖边上。",
+      "chunk": "jeopardize the launch / jeopardize trust",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "临上线硬塞未经测试的新代码，会危及整个发版",
+        "sentence": "Merging untested code tonight could ___ the entire global release.",
+        "answer": "jeopardize"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Checking work messages while driving isn't worth jeopardizing everyone's safety.",
+          "zh": "开车看工作消息，完全不值得拿大家的安全去冒险。",
+          "highlight": "jeopardizing everyone's safety"
+        },
+        "work": {
+          "en": "Merging untested code tonight could jeopardize the entire global release.",
+          "zh": "今晚合入未经测试的代码，可能会危及整个全球发版。",
+          "highlight": "could jeopardize"
+        },
+        "cet6": {
+          "en": "Short-sighted cost cutting can jeopardize product safety and long-term brand loyalty.",
+          "zh": "短视的降本削减可能危及产品安全与长期品牌忠诚度。",
+          "highlight": "jeopardize product safety"
+        }
+      },
+      "cet6Tip": "名词短语 in jeopardy = at stake / in danger；六级高分风险动词，替代 endanger。"
+    },
+    {
+      "id": "expose",
+      "word": "expose",
+      "phonetic": "/ɪkˈspoʊz/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "暴露出（弱点/风险）；让…接触到",
+      "coreImage": "掀开盖子让藏在里面的东西直接见光：既可能是暴露漏洞，也可能是让孩子接触新世界。",
+      "chunk": "expose a flaw / be exposed to",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "这次压力测试把后端缓存的弱点暴露无遗",
+        "sentence": "The weekend stress test ___ a hidden bottleneck in our login queue.",
+        "answer": "exposed"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Listening to different podcasts exposed me to real accents beyond textbook audio.",
+          "zh": "听不同播客让我接触到了课本录音之外的真实口音。",
+          "highlight": "exposed me to"
+        },
+        "work": {
+          "en": "The weekend stress test exposed a hidden bottleneck in our login queue.",
+          "zh": "周末压测把登录队列里一个隐藏瓶颈暴露出来了。",
+          "highlight": "exposed a hidden"
+        },
+        "cet6": {
+          "en": "Poorly secured Wi-Fi networks can expose users to identity theft.",
+          "zh": "缺乏安全防护的 Wi-Fi 网络可能让用户面临身份被盗风险。",
+          "highlight": "expose users to"
+        }
+      },
+      "cet6Tip": "名词 exposure（曝光度/接触机会/风险敞口），市场推广和六级阅读双高频。"
+    },
+    {
+      "id": "liability",
+      "word": "liability",
+      "phonetic": "/ˌlaɪəˈbɪləti/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "法律责任/赔偿风险；拖后腿的包袱",
+      "coreImage": "会计账本上资产（asset）的对面——让你背锅、赔钱或拖累整体的那个负资产。",
+      "chunk": "legal liability / turn into a liability",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "旧代码没人维护了，现在从资产变成了拖后腿的包袱",
+        "sentence": "Without documentation, that clever custom script has turned into a maintenance ___.",
+        "answer": "liability"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Always check whether your travel insurance includes basic personal liability coverage.",
+          "zh": "买旅游险时记得看下包不包含基础的个人责任险。",
+          "highlight": "personal liability"
+        },
+        "work": {
+          "en": "Without documentation, that clever custom script has turned into a maintenance liability.",
+          "zh": "没写文档，那个当初挺聪明的自研脚本现在反倒成了维护包袱。",
+          "highlight": "a maintenance liability"
+        },
+        "cet6": {
+          "en": "Lawmakers are debating how to assign legal liability when autonomous cars crash.",
+          "zh": "立法者正围绕自动驾驶汽车发生事故时如何界定法律责任展开辩论。",
+          "highlight": "legal liability"
+        }
+      },
+      "cet6Tip": "反义词 asset（资产/宝贵优势）；MBA 商业案例与六级科技法律阅读高频词。"
+    },
+    {
+      "id": "confidential",
+      "word": "confidential",
+      "phonetic": "/ˌkɒnfɪˈdenʃl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "机密的；严禁外泄的",
+      "coreImage": "盖着红色“内部绝密”印章的文件夹，只对信任圈内极少数人可见。",
+      "chunk": "strictly confidential / confidential data",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "提醒同事未公布的新作收入数据属于严格机密",
+        "sentence": "Please keep these unannounced revenue figures strictly ___ until the press release.",
+        "answer": "confidential"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Don't worry—whatever you tell me today stays completely confidential.",
+          "zh": "放心，你今天跟我说的话我绝对替你守口如瓶。",
+          "highlight": "completely confidential"
+        },
+        "work": {
+          "en": "Please keep these unannounced revenue figures strictly confidential until the press release.",
+          "zh": "新闻稿发出前，请对这些未公开的营收数据严格保密。",
+          "highlight": "strictly confidential"
+        },
+        "cet6": {
+          "en": "Employees should avoid pasting confidential client records into public AI chat tools.",
+          "zh": "员工应避免把机密客户记录粘贴进公开的 AI 聊天工具中。",
+          "highlight": "confidential client records"
+        }
+      },
+      "cet6Tip": "形近词别混：confident（自信的）vs confidential（机密的），一字之差意思大不同。"
+    },
+    {
+      "id": "compulsory",
+      "word": "compulsory",
+      "phonetic": "/kəmˈpʌlsəri/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "强制性的；必须履行的",
+      "coreImage": "白纸黑字写进规定里的必选项，没有“看心情选不选”的余地。",
+      "chunk": "compulsory training / compulsory education",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "许多国家将基础金融常识纳入了必修课",
+        "sentence": "Several educators argue that basic personal finance should be a ___ high school course.",
+        "answer": "compulsory"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Wearing seat belts in the back seat is compulsory here, even on short rides.",
+          "zh": "在这儿哪怕只坐几分钟短途，后排系安全带也是强制要求的。",
+          "highlight": "is compulsory"
+        },
+        "work": {
+          "en": "Everyone must finish the annual data-security quiz—it's compulsory for all staff.",
+          "zh": "所有员工都必须完成年度数据安全测验，这是全员强制项。",
+          "highlight": "it's compulsory"
+        },
+        "cet6": {
+          "en": "Several educators argue that basic personal finance should be a compulsory high school course.",
+          "zh": "几位教育学者主张，基础个人理财应成为高中必修课。",
+          "highlight": "a compulsory high school"
+        }
+      },
+      "cet6Tip": "同义词 mandatory（外企更常说 mandatory），反义词 optional / voluntary（自愿可选的）。"
+    },
+    {
+      "id": "exempt",
+      "word": "exempt",
+      "phonetic": "/ɪɡˈzempt/",
+      "pos": "adj. / v.",
+      "level": "L2",
+      "shortMeaning": "豁免的；免除（某项规定/税费）",
+      "coreImage": "规则对所有人都生效，唯独给你盖了一张“特批免除”通行证。",
+      "chunk": "exempt from / tax-exempt",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "年营收低于门槛的小微企业可免缴这项附加税",
+        "sentence": "Small workshops below the revenue threshold are ___ from the new environmental fee.",
+        "answer": "exempt"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Children under 1.2 meters tall are exempt from buying a subway ticket.",
+          "zh": "身高一米二以下的儿童免买地铁票。",
+          "highlight": "exempt from buying"
+        },
+        "work": {
+          "en": "No team is exempt from code review—even small config changes need a second pair of eyes.",
+          "zh": "没有任何团队可以豁免代码评审，哪怕小配置改动也得找第二双眼睛看一眼。",
+          "highlight": "exempt from"
+        },
+        "cet6": {
+          "en": "Small workshops below the revenue threshold are exempt from the new environmental fee.",
+          "zh": "营收低于门槛的小作坊可免缴这项新环保费。",
+          "highlight": "are exempt from"
+        }
+      },
+      "cet6Tip": "固定搭配 be exempt from...；六级政策经济类阅读高频词，名词 exemption（豁免）。"
+    },
+    {
+      "id": "safeguard",
+      "word": "safeguard",
+      "phonetic": "/ˈseɪfɡɑːrd/",
+      "pos": "v. / n.",
+      "level": "L2",
+      "shortMeaning": "防护保障；安全护栏机制",
+      "coreImage": "在悬崖公路边装上一排结实的金属护栏，防止车子打滑冲出去。",
+      "chunk": "safeguard user privacy / built-in safeguards",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "上线自动发布功能前，必须先加好人工审核护栏",
+        "sentence": "We added manual approval as a ___ before allowing any public deployment.",
+        "answer": "safeguard"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Turning on two-factor login is a simple safeguard against losing your main email account.",
+          "zh": "开启双重验证登录，是保护主邮箱不被盗的最简单护栏。",
+          "highlight": "a simple safeguard"
+        },
+        "work": {
+          "en": "We added manual approval as a safeguard before allowing any public deployment.",
+          "zh": "在允许公开部署之前，我们加了人工审批作为安全护栏。",
+          "highlight": "as a safeguard"
+        },
+        "cet6": {
+          "en": "Clear legal safeguards are needed to protect minors from addictive recommendation feeds.",
+          "zh": "需要明确的法律保障机制，保护未成年人免受令人上瘾的推荐流影响。",
+          "highlight": "legal safeguards"
+        }
+      },
+      "cet6Tip": "比 protect 更具“制度化防线、兜底护栏”的精准感，六级作文提对策极佳。"
+    },
+    {
+      "id": "protocol",
+      "word": "protocol",
+      "phonetic": "/ˈproʊtəkɒl/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "标准规程；应急流程协议",
+      "coreImage": "出事时不用临场慌乱拍脑袋，直接翻开按步骤写死的《标准操作规程》。",
+      "chunk": "follow protocol / safety protocol",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "线上服务器挂了时，大家直接照着应急规程执行回滚",
+        "sentence": "When the login server went down, the on-call team followed our rollback ___ step by step.",
+        "answer": "protocol"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Airport security follows strict protocol, so always pull laptops out of your bag early.",
+          "zh": "机场安检严格按规程办事，提前把笔记本电脑拿出来省事。",
+          "highlight": "strict protocol"
+        },
+        "work": {
+          "en": "When the login server went down, the on-call team followed our rollback protocol step by step.",
+          "zh": "登录服宕机时，值班团队一步步照着回滚应急规程操作。",
+          "highlight": "rollback protocol"
+        },
+        "cet6": {
+          "en": "Hospitals updated their hygiene protocols after studying how infections spread indoors.",
+          "zh": "医院在研究室内感染传播途径后，更新了卫生操作规程。",
+          "highlight": "hygiene protocols"
+        }
+      },
+      "cet6Tip": "科技语境指网络通信协议，职场和医疗/外交语境指“标准礼仪/规范操作流程”。"
+    },
+    {
+      "id": "threshold",
+      "word": "threshold",
+      "phonetic": "/ˈθreʃhoʊld/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "门槛；临界阈值",
+      "coreImage": "屋门口高出的那道门槛——跨过这条线，系统就触发警报或进入新状态。",
+      "chunk": "cross a threshold / pain threshold / alert threshold",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "一旦错误率超过 1% 的阈值，监控就会自动报警",
+        "sentence": "Whenever the crash rate crosses our 1% ___, the monitoring bot pages the team.",
+        "answer": "threshold"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I have a pretty low threshold for noisy cafés when I'm trying to read.",
+          "zh": "我看书时对咖啡馆噪音的容忍门槛挺低的。",
+          "highlight": "low threshold for"
+        },
+        "work": {
+          "en": "Whenever the crash rate crosses our 1% threshold, the monitoring bot pages the team.",
+          "zh": "只要崩溃率越过 1% 的阈值，监控机器人就会立刻告警呼叫团队。",
+          "highlight": "our 1% threshold"
+        },
+        "cet6": {
+          "en": "Climate scientists warn that warming past a critical threshold could speed up ice melt.",
+          "zh": "气候科学家警告，变暖一旦跨过临界阈值，可能会加速冰川融化。",
+          "highlight": "a critical threshold"
+        }
+      },
+      "cet6Tip": "数据监控、商业门槛（entry threshold）和六级科普阅读三栖高分词！"
+    },
+    {
+      "id": "excessive",
+      "word": "excessive",
+      "phonetic": "/ɪkˈsesɪv/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "过度的；超出合理限度的",
+      "coreImage": "水杯已经满到边了还不停往里倒，明显越过健康和合理的度。",
+      "chunk": "excessive screen time / excessive fees",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "玩家抱怨新版里弹出来的促销提示实在太多了",
+        "sentence": "Players complained about ___ pop-up offers interrupting their first ten minutes.",
+        "answer": "excessive"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Excessive caffeine late in the afternoon always wrecks my deep sleep.",
+          "zh": "下午太晚摄入过多咖啡因，每次都会毁掉我的深度睡眠。",
+          "highlight": "Excessive caffeine"
+        },
+        "work": {
+          "en": "Players complained about excessive pop-up offers interrupting their first ten minutes.",
+          "zh": "玩家抱怨头十分钟里过多的促销弹窗不停打断体验。",
+          "highlight": "excessive pop-up"
+        },
+        "cet6": {
+          "en": "Excessive packaging not only drives up retail costs but also strains municipal recycling.",
+          "zh": "过度包装不仅推高零售成本，也给城市垃圾回收带来压力。",
+          "highlight": "Excessive packaging"
+        }
+      },
+      "cet6Tip": "比 too much 正式有力得多，六级作文批评“过度使用/过度消费”必用词；名词 excess。"
+    },
+    {
+      "id": "scarcity",
+      "word": "scarcity",
+      "phonetic": "/ˈskersəti/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "稀缺；短缺不足",
+      "coreImage": "想要的人排长队，但货架上只剩寥寥几个，供远远小于求。",
+      "chunk": "water scarcity / create a sense of scarcity",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "淡水短缺正成为许多干旱地区面临的核心挑战",
+        "sentence": "Freshwater ___ is pushing arid regions to invest heavily in recycling plants.",
+        "answer": "scarcity"
+      },
+      "scenes": {
+        "daily": {
+          "en": "In a busy city, true quiet feels like a rare kind of scarcity.",
+          "zh": "在喧闹的大城市里，真正的安静感觉都成了稀缺品。",
+          "highlight": "a rare kind of scarcity"
+        },
+        "work": {
+          "en": "Limited-time skins rely on scarcity to boost urgency, but overusing them annoys fans.",
+          "zh": "限定皮肤靠稀缺感拉紧迫度，但用太滥会让粉丝反感。",
+          "highlight": "rely on scarcity"
+        },
+        "cet6": {
+          "en": "Freshwater scarcity is pushing arid regions to invest heavily in recycling plants.",
+          "zh": "淡水稀缺正促使干旱地区大力投资水循环处理厂。",
+          "highlight": "Freshwater scarcity"
+        }
+      },
+      "cet6Tip": "形容词 scarce（稀缺的，反义 abundant）；经济学第一概念、游戏运营与六级环保阅读高频词。"
+    }
+  ]
+}

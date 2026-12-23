@@ -1,0 +1,826 @@
+{
+  "theme": {
+    "id": "change-growth",
+    "title": "变化趋势、适应与长期习惯",
+    "subtitle": "技术演进、风口更替、韧性与持续积累",
+    "order": 9
+  },
+  "words": [
+    {
+      "id": "adapt-to",
+      "word": "adapt to",
+      "phonetic": "/əˈdæpt tuː/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "适应并调整自己去匹配新环境",
+      "coreImage": "环境变了不硬扛，主动微调自己的节奏和打法去贴合新现实。",
+      "chunk": "adapt quickly to / adapt to change",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "小团队最大的优势是能迅速适应平台规则变化",
+        "sentence": "Our biggest edge as a small team is how fast we can ___ store policy shifts.",
+        "answer": "adapt to"
+      },
+      "scenes": {
+        "daily": {
+          "en": "It took me a few winters to adapt to the dry indoor heating in northern China.",
+          "zh": "我过了好几个冬天才适应北方屋里干燥的暖气。",
+          "highlight": "adapt to"
+        },
+        "work": {
+          "en": "Our biggest edge as a small team is how fast we can adapt to store policy shifts.",
+          "zh": "作为小团队，我们最大的优势是适应商店规则变化特别快。",
+          "highlight": "adapt to"
+        },
+        "cet6": {
+          "en": "Traditional retailers had to adapt to mobile shopping or risk losing younger buyers.",
+          "zh": "传统零售商必须适应移动购物，否则就面临失去年轻买家的风险。",
+          "highlight": "adapt to"
+        }
+      },
+      "cet6Tip": "必辨形近词：adapt（适应/改编，含 a = adjust）vs adopt（采用/收养，含 o = option 选择采用）。"
+    },
+    {
+      "id": "shift",
+      "word": "shift",
+      "phonetic": "/ʃɪft/",
+      "pos": "v. / n.",
+      "level": "L1",
+      "shortMeaning": "重心转移；风向转变；换挡",
+      "coreImage": "把重心从左脚移到右脚，战略方向、消费偏好或话题顺滑地切到另一侧。",
+      "chunk": "shift focus to / a major shift in",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "下半年我们会把重心从拉新转向老玩家留存",
+        "sentence": "In the second half of the year, we're going to ___ our focus from user acquisition to retention.",
+        "answer": "shift"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I shifted my workouts from evenings to mornings so overtime wouldn't ruin my routine.",
+          "zh": "我把锻炼从晚上挪到了早上，免得加班把节奏打乱。",
+          "highlight": "shifted my workouts"
+        },
+        "work": {
+          "en": "In the second half of the year, we're going to shift our focus from user acquisition to retention.",
+          "zh": "下半年我们会把重心从拉新转向留存。",
+          "highlight": "shift our focus"
+        },
+        "cet6": {
+          "en": "A structural shift toward service jobs has reshaped urban labor markets worldwide.",
+          "zh": "向服务业岗位的结构性转移重塑了全球城市劳动力市场。",
+          "highlight": "A structural shift"
+        }
+      },
+      "cet6Tip": "六级高频替换 change，更强调“方向/重心/范式的切换”；名词 night shift 指“夜班”。"
+    },
+    {
+      "id": "fade-away",
+      "word": "fade away",
+      "phonetic": "/feɪd əˈweɪ/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "慢慢淡去；逐渐消退",
+      "coreImage": "牛仔裤洗久了颜色变浅，热度、记忆或恐惧随时间不知不觉淡得看不见。",
+      "chunk": "gradually fade away / the hype faded",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "一开始开口说英语的紧张感，练两周后就慢慢消退了",
+        "sentence": "That nervous feeling when speaking English starts to ___ after a couple of weeks.",
+        "answer": "fade away"
+      },
+      "scenes": {
+        "daily": {
+          "en": "That nervous feeling when speaking English starts to fade away after a couple of weeks.",
+          "zh": "说英语时那种紧张感，练个两周就会慢慢淡下去。",
+          "highlight": "fade away"
+        },
+        "work": {
+          "en": "Viral launch hype fades away fast unless the core loop keeps people coming back.",
+          "zh": "如果核心玩法留不住人，首发爆火的热度很快就会消退。",
+          "highlight": "fades away fast"
+        },
+        "cet6": {
+          "en": "Many regional dialects are slowly fading away as younger generations move to megacities.",
+          "zh": "随着年轻一代迁往超大城市，许多地方方言正逐渐消逝。",
+          "highlight": "fading away"
+        }
+      },
+      "cet6Tip": "比 disappear 更有“渐弱、褪色”的柔和动态感，六级文化与社会变迁话题常客。"
+    },
+    {
+      "id": "catch-on",
+      "word": "catch on",
+      "phonetic": "/kætʃ ɒn/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "流行起来；火起来；领悟过来",
+      "coreImage": "像星星之火突然点着干草，一个新玩法、新趋势迅速在人群里传开。",
+      "chunk": "start to catch on / never really caught on",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "那个轻量小游戏玩法没想到在海外社区迅速火了起来",
+        "sentence": "To our surprise, the mini-game event quickly ___ among overseas streamers.",
+        "answer": "caught on"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I didn't think pickleball would catch on here, yet every park court is packed now.",
+          "zh": "我没想到匹克球在这边能火起来，结果现在每个公园球场都爆满。",
+          "highlight": "catch on"
+        },
+        "work": {
+          "en": "To our surprise, the mini-game event quickly caught on among overseas streamers.",
+          "zh": "令我们意外的是，这个小游戏活动很快就在海外主播圈火了起来。",
+          "highlight": "caught on"
+        },
+        "cet6": {
+          "en": "Mobile payments caught on far faster in regions that skipped traditional credit cards.",
+          "zh": "在跳过传统信用卡阶段的地区，移动支付流行起来的速度快得多。",
+          "highlight": "caught on"
+        }
+      },
+      "cet6Tip": "比 become popular 地道十倍；六级听力中也常表“恍然大悟、听懂笑点”。"
+    },
+    {
+      "id": "phase-out",
+      "word": "phase out",
+      "phonetic": "/feɪz aʊt/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "分阶段逐步淘汰",
+      "coreImage": "不是一刀切突然拔插头，而是按阶段一步步退场下线旧版本或旧技术。",
+      "chunk": "gradually phase out / phased out by 2028",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们打算用两个季度逐步下线老版本后台",
+        "sentence": "We plan to ___ the legacy admin panel over the next two quarters.",
+        "answer": "phase out"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Our local grocery chain is phasing out free plastic produce bags this spring.",
+          "zh": "我们附近连锁超市今年春天正逐步取消免费塑料生鲜袋。",
+          "highlight": "phasing out"
+        },
+        "work": {
+          "en": "We plan to phase out the legacy admin panel over the next two quarters.",
+          "zh": "我们计划在接下来两个季度里逐步淘汰旧版管理后台。",
+          "highlight": "phase out"
+        },
+        "cet6": {
+          "en": "Several nations have announced schedules to phase out coal-fired power plants.",
+          "zh": "多个国家已公布逐步淘汰燃煤电厂的时间表。",
+          "highlight": "phase out"
+        }
+      },
+      "cet6Tip": "反义短语 phase in（分阶段引入）；六级环保/能源阅读出现频率极高。"
+    },
+    {
+      "id": "keep-up-with",
+      "word": "keep up with",
+      "phonetic": "/kiːp ʌp wɪð/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "跟上节奏/步伐；紧跟最新动态",
+      "coreImage": "跑在高速列车旁边努力不掉队，不管是追 AI 进展还是跟上原速英语。",
+      "chunk": "hard to keep up with / keep up with demand",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "AI 工具更新太快，每周都得花点时间才跟得上节奏",
+        "sentence": "AI models evolve so quickly that it's tough to ___ every new release.",
+        "answer": "keep up with"
+      },
+      "scenes": {
+        "daily": {
+          "en": "When native speakers talk fast, I used to struggle to keep up with the linking sounds.",
+          "zh": "以前母语者一说快，我就很难跟上他们的连读。",
+          "highlight": "keep up with"
+        },
+        "work": {
+          "en": "AI models evolve so quickly that it's tough to keep up with every new release.",
+          "zh": "AI 模型迭代太快了，要紧跟每个新版本真不容易。",
+          "highlight": "keep up with"
+        },
+        "cet6": {
+          "en": "Old urban drainage systems often fail to keep up with heavier summer rainstorms.",
+          "zh": "老旧的城市排水系统往往跟不上更强夏季暴雨的考验。",
+          "highlight": "keep up with"
+        }
+      },
+      "cet6Tip": "六级高频同义替换 keep pace with；口语聊行业动态和听力语速时天天用。"
+    },
+    {
+      "id": "wear-off",
+      "word": "wear off",
+      "phonetic": "/wer ɒf/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "（药效、新鲜感、情绪）慢慢消退失效",
+      "coreImage": "涂层一点点磨掉，咖啡因提神劲儿或者新手机的兴奋感慢慢散光。",
+      "chunk": "novelty wears off / once the caffeine wears off",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "下午三点一到，早上那杯美式的提神劲儿就散了",
+        "sentence": "By 3 p.m., my morning espresso starts to ___ and I need a quick walk.",
+        "answer": "wear off"
+      },
+      "scenes": {
+        "daily": {
+          "en": "By 3 p.m., my morning espresso starts to wear off and I need a quick walk.",
+          "zh": "一到下午三点，早上那杯浓缩的提神劲儿就散了，我得起身走两步。",
+          "highlight": "wear off"
+        },
+        "work": {
+          "en": "Once the launch novelty wears off, daily habits determine whether players stay.",
+          "zh": "首发新鲜感一过，决定玩家留不留的是日常玩法习惯。",
+          "highlight": "wears off"
+        },
+        "cet6": {
+          "en": "Psychologists note that the happiness boost from buying luxury goods wears off surprisingly fast.",
+          "zh": "心理学家指出，购买奢侈品带来的快乐提升消退得惊人地快。",
+          "highlight": "wears off"
+        }
+      },
+      "cet6Tip": "六级心理学/消费阅读超爱用 the novelty wears off（新鲜感消退）。"
+    },
+    {
+      "id": "bounce-back",
+      "word": "bounce back",
+      "phonetic": "/baʊns bæk/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "触底反弹；迅速恢复元气",
+      "coreImage": "篮球重重砸到地板上，借着弹性利落地弹回高处。",
+      "chunk": "bounce back quickly / bounce back from a dip",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "修完崩溃 bug 后，玩家评分两天内就反弹回来了",
+        "sentence": "After we shipped the hotfix, our store rating ___ within forty-eight hours.",
+        "answer": "bounced back"
+      },
+      "scenes": {
+        "daily": {
+          "en": "A good weekend of sleep helped me bounce back from that brutal cold.",
+          "zh": "周末好好睡了两觉，帮我从那场重感冒里迅速缓过劲来。",
+          "highlight": "bounce back from"
+        },
+        "work": {
+          "en": "After we shipped the hotfix, our store rating bounced back within forty-eight hours.",
+          "zh": "发完热修复补丁后，我们商店评分四十八小时内就反弹回来了。",
+          "highlight": "bounced back"
+        },
+        "cet6": {
+          "en": "Domestic tourism bounced back faster than analysts had predicted after travel reopened.",
+          "zh": "出行放开后，国内旅游业反弹的速度比分析人士预测的更快。",
+          "highlight": "bounced back"
+        }
+      },
+      "cet6Tip": "口语与商业报道高频短语，对应正式动词 rebound / recover quickly。"
+    },
+    {
+      "id": "build-up",
+      "word": "build up",
+      "phonetic": "/bɪld ʌp/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "逐步积累；越积越多",
+      "coreImage": "一块砖一块砖往上垒——既能积累口碑和信心，也能让压力或技术债越攒越高。",
+      "chunk": "build up momentum / build up trust",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "别等一口吃成胖子，每天十分钟慢慢把语感攒起来",
+        "sentence": "Ten minutes a day is enough to ___ real confidence in listening.",
+        "answer": "build up"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Ten minutes a day is enough to build up real confidence in listening.",
+          "zh": "每天十分钟就足够慢慢把听力信心攒起来。",
+          "highlight": "build up"
+        },
+        "work": {
+          "en": "We started teasing the anniversary patch two weeks early to build up anticipation.",
+          "zh": "我们提前两周开始放周年庆版本预告，把玩家期待值慢慢烘起来。",
+          "highlight": "build up anticipation"
+        },
+        "cet6": {
+          "en": "Small daily frustrations can build up into chronic burnout if left unaddressed.",
+          "zh": "如果置之不理，日常的小挫败会越积越多，演变成长期倦怠。",
+          "highlight": "build up into"
+        }
+      },
+      "cet6Tip": "六级常与 accumulate（正式积累）互换；合写名词 buildup 表示“累积/预热”。"
+    },
+    {
+      "id": "take-shape",
+      "word": "take shape",
+      "phonetic": "/teɪk ʃeɪp/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "初具雏形；逐渐成形",
+      "coreImage": "原本模糊的一团黏土，揉捏几轮后轮廓越来越清晰，已经看出成品模样了。",
+      "chunk": "starting to take shape / really taking shape",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "折腾了两周，这个 AI 原型终于初具雏形了",
+        "sentence": "After two weeks of rough demos, the new workflow is finally starting to ___.",
+        "answer": "take shape"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Once we hung the curtains and bookshelves, the new apartment really started to take shape.",
+          "zh": "窗帘和书架一装上，新公寓总算有家的样子了。",
+          "highlight": "started to take shape"
+        },
+        "work": {
+          "en": "After two weeks of rough demos, the new workflow is finally starting to take shape.",
+          "zh": "捣鼓了两周粗糙演示之后，这个新工作流终于初具雏形了。",
+          "highlight": "starting to take shape"
+        },
+        "cet6": {
+          "en": "A clearer global framework for AI safety standards is gradually beginning to take shape.",
+          "zh": "一套更清晰的全球 AI 安全标准框架正逐渐成形。",
+          "highlight": "beginning to take shape"
+        }
+      },
+      "cet6Tip": "汇报早期项目进展特别有画面感的短语，听起来既客观又让人安心。"
+    },
+    {
+      "id": "switch-over",
+      "word": "switch over",
+      "phonetic": "/swɪtʃ ˈoʊvər/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "全面切换过去（换工具/换轨道）",
+      "coreImage": "咔哒一下扳动道岔开关，从旧轨道彻底切到新轨道上运行。",
+      "chunk": "switch over to / smooth switchover",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们计划下个月把报表全部切到新看板上",
+        "sentence": "We're planning to ___ to the new analytics pipeline early next month.",
+        "answer": "switch over"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I switched over to decaf after 2 p.m. and my sleep improved immediately.",
+          "zh": "下午两点后我改喝低因咖啡，睡眠立马好多了。",
+          "highlight": "switched over to"
+        },
+        "work": {
+          "en": "We're planning to switch over to the new analytics pipeline early next month.",
+          "zh": "我们计划下月初把分析流程全面切到新管线上。",
+          "highlight": "switch over to"
+        },
+        "cet6": {
+          "en": "Subsidies helped many small delivery fleets switch over from diesel vans to electric ones.",
+          "zh": "补贴帮助许多小型配送车队从柴油货车切换成了电动车。",
+          "highlight": "switch over from"
+        }
+      },
+      "cet6Tip": "比单独用 change 精准得多，专门强调“从 A 系统/习惯彻底改换到 B”。"
+    },
+    {
+      "id": "burn-out",
+      "word": "burn out",
+      "phonetic": "/bɜːrn aʊt/",
+      "pos": "phr. v. / n.",
+      "level": "L1",
+      "shortMeaning": "精疲力竭；职业倦怠掏空",
+      "coreImage": "蜡烛两头一起烧，火苗突然彻底熄灭，整个人电量归零提不起劲。",
+      "chunk": "avoid burnout / completely burned out",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "每天学太猛很容易半个月就把热情耗干",
+        "sentence": "If you cram three hours every night, you'll ___ before the month is over.",
+        "answer": "burn out"
+      },
+      "scenes": {
+        "daily": {
+          "en": "If you cram three hours every night, you'll burn out before the month is over.",
+          "zh": "要是每晚硬啃三小时，月底还没到你就会精力耗尽彻底摆烂。",
+          "highlight": "burn out"
+        },
+        "work": {
+          "en": "Rotating on-call duties every week helps prevent engineers from burning out.",
+          "zh": "每周轮换值班能有效防止工程师被耗干。",
+          "highlight": "burning out"
+        },
+        "cet6": {
+          "en": "Constant after-hours messaging is a leading cause of workplace burnout.",
+          "zh": "下班后不停发工作消息是引发职场倦怠的主要原因。",
+          "highlight": "workplace burnout"
+        }
+      },
+      "cet6Tip": "合写名词 burnout（职业倦怠/耗竭）是外企讨论和六级职场健康阅读的绝对热词。"
+    },
+    {
+      "id": "transform",
+      "word": "transform",
+      "phonetic": "/trænsˈfɔːrm/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "彻底改造；使脱胎换骨",
+      "coreImage": "不是表面涂点新漆，而是把底层形态彻底重塑（trans 跨 + form 形态）。",
+      "chunk": "transform the way / completely transform",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "高铁网络彻底改变了中国人的跨城出行方式",
+        "sentence": "High-speed rail has ___ the way millions of people commute between cities.",
+        "answer": "transformed"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Adding two warm floor lamps completely transformed the feel of my living room.",
+          "zh": "添了两盏暖光落地灯，客厅的氛围一下子脱胎换骨。",
+          "highlight": "completely transformed"
+        },
+        "work": {
+          "en": "Small AI workflows have transformed how fast a solo operator can test product ideas.",
+          "zh": "轻量 AI 工作流彻底改变了单兵验证产品想法的速度。",
+          "highlight": "have transformed"
+        },
+        "cet6": {
+          "en": "High-speed rail has transformed the way millions of people commute between cities.",
+          "zh": "高铁彻底改变了数百万人在城市间的出行方式。",
+          "highlight": "has transformed"
+        }
+      },
+      "cet6Tip": "六级作文替换 big change 的王牌动词；名词 transformation（转型，如 digital transformation）。"
+    },
+    {
+      "id": "evolve",
+      "word": "evolve",
+      "phonetic": "/ɪˈvɒlv/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "逐步演变；迭代进化",
+      "coreImage": "顺着环境和反馈一代代自然长出更适配的形态，不是一夜突变。",
+      "chunk": "evolve over time / rapidly evolving",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "玩家习惯在变，我们的运营打法也得跟着迭代演进",
+        "sentence": "As player habits ___, our live-ops calendar has to stay flexible too.",
+        "answer": "evolve"
+      },
+      "scenes": {
+        "daily": {
+          "en": "My taste in podcasts has evolved from comedy shows to deeper tech interviews.",
+          "zh": "我听播客的口味慢慢从脱口秀演变成了更有深度的科技访谈。",
+          "highlight": "has evolved from"
+        },
+        "work": {
+          "en": "As player habits evolve, our live-ops calendar has to stay flexible too.",
+          "zh": "随着玩家习惯演进，我们的线上活动排期也得保持灵活。",
+          "highlight": "habits evolve"
+        },
+        "cet6": {
+          "en": "Languages constantly evolve as new technologies introduce fresh slang and metaphors.",
+          "zh": "随着新技术带来新俚语和隐喻，语言也在不断演变。",
+          "highlight": "constantly evolve"
+        }
+      },
+      "cet6Tip": "常搭配 evolve from A into B；名词 evolution（演变/进化），比 change 更有时间纵深感。"
+    },
+    {
+      "id": "emerge",
+      "word": "emerge",
+      "phonetic": "/ɪˈmɜːrdʒ/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "浮现出来；崭露头角",
+      "coreImage": "潜水艇慢慢浮出水面，一个新趋势、新玩家或清晰规律开始显露轮廓。",
+      "chunk": "emerge as / emerging markets",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "东南亚正在成为我们增长最快的新兴市场之一",
+        "sentence": "Southeast Asia has ___ as one of our fastest-growing mobile markets.",
+        "answer": "emerged"
+      },
+      "scenes": {
+        "daily": {
+          "en": "A few clear patterns emerged once I started tracking my weekly energy levels.",
+          "zh": "开始记录每周精力状态后，几条明显的规律一下子浮现出来了。",
+          "highlight": "patterns emerged"
+        },
+        "work": {
+          "en": "Southeast Asia has emerged as one of our fastest-growing mobile markets.",
+          "zh": "东南亚已崭露头角，成为我们增长最快的移动市场之一。",
+          "highlight": "emerged as"
+        },
+        "cet6": {
+          "en": "Short-form video has emerged as the primary news channel for many young adults.",
+          "zh": "短视频已显现为许多年轻人获取新闻的主要渠道。",
+          "highlight": "emerged as"
+        }
+      },
+      "cet6Tip": "六级高频搭配 emerge as（作为…显现/崛起）、emerging technology/market（新兴技术/市场）。"
+    },
+    {
+      "id": "dominant",
+      "word": "dominant",
+      "phonetic": "/ˈdɒmɪnənt/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "占主导地位的；头号压倒性的",
+      "coreImage": "在牌桌上握着最大话语权、市场份额遥遥领先的头号主角。",
+      "chunk": "a dominant player / become dominant",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "短短几年间，移动支付就成了日常零售的主导方式",
+        "sentence": "Within just a few years, QR codes became the ___ payment method in daily retail.",
+        "answer": "dominant"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Try brushing your teeth with your non-dominant hand—it feels weirdly tricky.",
+          "zh": "试试用非惯用手刷牙，感觉特别别扭费劲。",
+          "highlight": "non-dominant hand"
+        },
+        "work": {
+          "en": "Competing head-on with a dominant genre leader is tough; finding a sharp niche works better.",
+          "zh": "跟品类霸主正面硬碰硬太难，切一个锋利的细分切口更划算。",
+          "highlight": "a dominant genre leader"
+        },
+        "cet6": {
+          "en": "Within just a few years, QR codes became the dominant payment method in daily retail.",
+          "zh": "短短几年内，二维码就成了日常零售中占主导地位的支付方式。",
+          "highlight": "the dominant payment"
+        }
+      },
+      "cet6Tip": "动词 dominate（主导/称霸），商业竞争与六级经济类阅读高频词。"
+    },
+    {
+      "id": "obsolete",
+      "word": "obsolete",
+      "phonetic": "/ˌɒbsəˈliːt/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "过时淘汰的；跟不上时代的",
+      "coreImage": "像软盘和翻盖功能机一样被新技术彻底抛在身后，没人再用了。",
+      "chunk": "render obsolete / become obsolete",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "流媒体迅速让传统实体光盘变得过时淘汰",
+        "sentence": "Streaming services quickly made physical DVDs largely ___.",
+        "answer": "obsolete"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Paper road maps are almost obsolete now that every phone has live GPS.",
+          "zh": "现在每部手机都有实时导航，纸质公路地图几乎彻底过时了。",
+          "highlight": "almost obsolete"
+        },
+        "work": {
+          "en": "Rapid AI coding tools haven't made engineers obsolete, but they changed what skills matter most.",
+          "zh": "快速迭代的 AI 编程工具没让工程师被淘汰，但改变了最值钱的技能是什么。",
+          "highlight": "made engineers obsolete"
+        },
+        "cet6": {
+          "en": "Streaming services quickly made physical DVDs largely obsolete.",
+          "zh": "流媒体服务迅速让实体 DVD 光盘基本过时淘汰。",
+          "highlight": "largely obsolete"
+        }
+      },
+      "cet6Tip": "比 outdated 语气更强（直接指被新技术替代淘汰）；高分搭配 render sth. obsolete。"
+    },
+    {
+      "id": "resilient",
+      "word": "resilient",
+      "phonetic": "/rɪˈzɪliənt/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "有韧性的；抗压耐摔打的",
+      "coreImage": "像竹子被大风压弯却不会折断，风一过又稳稳弹直回来。",
+      "chunk": "remarkably resilient / build a resilient system",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "把收入分散到多个地区，能让业务在波动期更有韧性",
+        "sentence": "Diversifying across regions makes our publishing revenue far more ___.",
+        "answer": "resilient"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Kids are often more resilient than adults give them credit for when moving to a new school.",
+          "zh": "换新学校时，孩子的适应韧性往往比大人以为的强得多。",
+          "highlight": "more resilient"
+        },
+        "work": {
+          "en": "Diversifying across regions makes our publishing revenue far more resilient.",
+          "zh": "把市场分散到多个区域，会让我们的发行收入抗风险韧性强得多。",
+          "highlight": "far more resilient"
+        },
+        "cet6": {
+          "en": "Cities are redesigning coastal defenses to stay resilient against extreme storms.",
+          "zh": "各城市正重新设计海岸防线，以在极端风暴面前保持韧性。",
+          "highlight": "stay resilient against"
+        }
+      },
+      "cet6Tip": "名词 resilience（韧性/抗压恢复力），外企管理、MBA 面试和六级阅读超高频词！"
+    },
+    {
+      "id": "persistent",
+      "word": "persistent",
+      "phonetic": "/pərˈsɪstənt/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "执着不懈的；顽固持续不退的",
+      "coreImage": "既能形容人锲而不舍一直坚持（正面），也能形容老毛病或 bug 缠着不走（负面）。",
+      "chunk": "a persistent issue / persistent effort",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们终于彻底修掉了那个困扰三周的顽固内存泄漏",
+        "sentence": "Engineers finally fixed a ___ memory leak that had slowed down older Android phones.",
+        "answer": "persistent"
+      },
+      "scenes": {
+        "daily": {
+          "en": "If you have a persistent cough for more than two weeks, go get it checked.",
+          "zh": "如果咳嗽老不好、持续超过两周，一定要去医院查一下。",
+          "highlight": "a persistent cough"
+        },
+        "work": {
+          "en": "Engineers finally fixed a persistent memory leak that had slowed down older Android phones.",
+          "zh": "工程师终于修掉了那个拖慢老款安卓机的顽固内存泄漏。",
+          "highlight": "a persistent memory leak"
+        },
+        "cet6": {
+          "en": "Despite rapid economic progress, regional income gaps remain a persistent challenge.",
+          "zh": "尽管经济快速发展，区域收入差距仍是持续存在的挑战。",
+          "highlight": "a persistent challenge"
+        }
+      },
+      "cet6Tip": "褒贬两用都要会：persistent effort（坚持不懈的努力）vs persistent inflation/problem（顽固持续的问题）。"
+    },
+    {
+      "id": "gradual",
+      "word": "gradual",
+      "phonetic": "/ˈɡrædʒuəl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "循序渐进的；一步步缓变的",
+      "coreImage": "走缓坡楼梯一层层往上走（grad = 台阶），而不是坐火箭一口气窜上去。",
+      "chunk": "a gradual shift / gradual improvement",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "听力提升是个循序渐进的过程，两个月回头看才觉出巨大变化",
+        "sentence": "Improving listening comprehension is a ___ process, so track progress monthly rather than daily.",
+        "answer": "gradual"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Improving listening comprehension is a gradual process, so track progress monthly rather than daily.",
+          "zh": "听力提升是个循序渐进的过程，按月看变化比按天盯更有感觉。",
+          "highlight": "a gradual process"
+        },
+        "work": {
+          "en": "We prefer a gradual rollout so we can catch crashes before all users update.",
+          "zh": "我们更倾向于渐进式放量，好在全量更新前提前抓出崩溃。",
+          "highlight": "a gradual rollout"
+        },
+        "cet6": {
+          "en": "The city planned a gradual transition to electric taxis over five years.",
+          "zh": "该市规划在五年内逐步向电动出租车平稳过渡。",
+          "highlight": "a gradual transition"
+        }
+      },
+      "cet6Tip": "反义词 abrupt / sudden / drastic（骤然剧烈的）；副词 gradually 在图表作文里极常用。"
+    },
+    {
+      "id": "unprecedented",
+      "word": "unprecedented",
+      "phonetic": "/ʌnˈpresɪdentɪd/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "史无前例的；前所未有的",
+      "coreImage": "翻遍过去所有历史档案都找不到先例（un 无 + precedent 先例）。",
+      "chunk": "at an unprecedented pace / unprecedented scale",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "人工智能正以前所未有的速度重塑知识型工作",
+        "sentence": "Generative AI tools are reshaping knowledge work at an ___ pace.",
+        "answer": "unprecedented"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The sudden April snowstorm was pretty much unprecedented in my hometown.",
+          "zh": "四月份突然下这么大暴雪，在我们老家简直闻所未闻。",
+          "highlight": "pretty much unprecedented"
+        },
+        "work": {
+          "en": "Our holiday campaign drew unprecedented traffic, pushing servers to 95% capacity.",
+          "zh": "假日活动引来了史无前例的流量，把服务器负载直接顶到了 95%。",
+          "highlight": "unprecedented traffic"
+        },
+        "cet6": {
+          "en": "Generative AI tools are reshaping knowledge work at an unprecedented pace.",
+          "zh": "生成式 AI 工具正以前所未有的速度重塑知识型工作。",
+          "highlight": "at an unprecedented pace"
+        }
+      },
+      "cet6Tip": "六级作文开头引入时代大背景的黄金加分词：at an unprecedented rate / scale。"
+    },
+    {
+      "id": "transition",
+      "word": "transition",
+      "phonetic": "/trænˈzɪʃn/",
+      "pos": "n. / v.",
+      "level": "L2",
+      "shortMeaning": "平稳过渡；转型期",
+      "coreImage": "从旧岸跨到新岸中间的那座桥，强调衔接得顺不顺滑。",
+      "chunk": "a smooth transition / transition from A to B",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "为了保证交接平稳过渡，我俩重叠一起带了一周",
+        "sentence": "To ensure a smooth ___, we overlapped for a full week before I handed over the role.",
+        "answer": "transition"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The transition from vacation mode back to Monday mornings is always rough.",
+          "zh": "从放假模式切回周一早八的过渡期每次都好难熬。",
+          "highlight": "The transition from"
+        },
+        "work": {
+          "en": "To ensure a smooth transition, we overlapped for a full week before I handed over the role.",
+          "zh": "为保证平稳过渡，在交接岗位前我们重叠配合了一整周。",
+          "highlight": "a smooth transition"
+        },
+        "cet6": {
+          "en": "Retraining grants are vital to support workers during the transition to green industries.",
+          "zh": "在向绿色产业转型的过渡期，再培训补贴对支持劳动者至关重要。",
+          "highlight": "the transition to"
+        }
+      },
+      "cet6Tip": "MBA 面试讲职业转型（career transition）和六级能源/经济转型文章高频词。"
+    },
+    {
+      "id": "momentum",
+      "word": "momentum",
+      "phonetic": "/moʊˈmentəm/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "势头；惯性冲劲",
+      "coreImage": "滚雪球越滚越快的那股惯性——启动最费劲，一旦起势就拦不住。",
+      "chunk": "build momentum / keep the momentum going / lose momentum",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "趁着首发势头正猛，马上跟进一波社区二创活动",
+        "sentence": "Let's launch the creator challenge next week to keep the launch ___ going.",
+        "answer": "momentum"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Doing even five minutes on busy days keeps your study momentum alive.",
+          "zh": "再忙的日子哪怕只练五分钟，也能把学习势头不断档地保住。",
+          "highlight": "study momentum"
+        },
+        "work": {
+          "en": "Let's launch the creator challenge next week to keep the launch momentum going.",
+          "zh": "咱们下周上线创作者挑战赛，把首发这波势头接住延续下去。",
+          "highlight": "launch momentum"
+        },
+        "cet6": {
+          "en": "The campaign for four-day workweek trials has gained strong momentum across Europe.",
+          "zh": "四天工作制试点倡议在欧洲各地获得了强劲势头。",
+          "highlight": "gained strong momentum"
+        }
+      },
+      "cet6Tip": "固定三连动词：gain / build / keep / lose momentum，日常励志、运营汇报、六级阅读全适配。"
+    },
+    {
+      "id": "sustainable",
+      "word": "sustainable",
+      "phonetic": "/səˈsteɪnəbl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "可持续的；能长久撑下去的",
+      "coreImage": "不透支身体、不烧干预算也不透支地球，按这个节奏跑三年也不会崩。",
+      "chunk": "a sustainable pace / environmentally sustainable",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "每天 35 分钟是能坚持一整年的可持续节奏",
+        "sentence": "Thirty-five minutes a day is a much more ___ pace than weekend marathons.",
+        "answer": "sustainable"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Thirty-five minutes a day is a much more sustainable pace than weekend marathons.",
+          "zh": "每天三十五分钟比周末突击马拉松式学习可持续得多。",
+          "highlight": "more sustainable pace"
+        },
+        "work": {
+          "en": "Relying purely on heavy ad subsidies isn't a sustainable growth strategy.",
+          "zh": "纯靠大额广告补贴买量不是可持续的增长策略。",
+          "highlight": "a sustainable growth"
+        },
+        "cet6": {
+          "en": "Consumers are willing to pay slightly more for genuinely sustainable packaging.",
+          "zh": "消费者愿意为真正可持续的环保包装多付一点钱。",
+          "highlight": "genuinely sustainable"
+        }
+      },
+      "cet6Tip": "别只想到“环保可持续”！在职场和生活里，sustainable pace / growth（可持续节奏/增长）超级高频。"
+    }
+  ]
+}

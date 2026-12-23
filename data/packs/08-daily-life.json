@@ -1,0 +1,826 @@
+{
+  "theme": {
+    "id": "daily-life",
+    "title": "日常社交、出行与生活摩擦",
+    "subtitle": "高频自然口语、感受描述、生活场景通吃",
+    "order": 8
+  },
+  "words": [
+    {
+      "id": "run-into",
+      "word": "run into",
+      "phonetic": "/rʌn ˈɪntuː/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "偶遇（熟人）；意外撞上（麻烦/问题）",
+      "coreImage": "拐角走过去毫无防备地迎面碰上——可能是老同学，也可能是突发 bug。",
+      "chunk": "run into a problem / ran into an old friend",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "联调支付接口时我们碰上了一个意料之外的报错",
+        "sentence": "We ___ an unexpected timeout error while testing the overseas payment flow.",
+        "answer": "ran into"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Guess who I ran into at the coffee shop near my office this morning?",
+          "zh": "猜我今早在公司附近咖啡店偶遇谁了？",
+          "highlight": "ran into"
+        },
+        "work": {
+          "en": "We ran into an unexpected timeout error while testing the overseas payment flow.",
+          "zh": "测试海外支付流程时，我们撞上了一个意外超时报错。",
+          "highlight": "ran into"
+        },
+        "cet6": {
+          "en": "First-time entrepreneurs often run into cash-flow trouble even when orders are growing.",
+          "zh": "首次创业者即使订单在增长，也常常会遭遇现金流难题。",
+          "highlight": "run into"
+        }
+      },
+      "cet6Tip": "比 encounter / meet by chance 自然得多，讲工作卡点（the bottleneck we ran into）必用。"
+    },
+    {
+      "id": "make-it",
+      "word": "make it",
+      "phonetic": "/meɪk ɪt/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "及时赶到；能出席；最终成功",
+      "coreImage": "踩着时间线成功跨过终点，不管是赴约、赶航班还是事业熬出头。",
+      "chunk": "can't make it / barely made it",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "抱歉我有冲突会，今天下午的评审参加不了",
+        "sentence": "Sorry, I won't be able to ___ to the 3 p.m. review—I'll watch the recording.",
+        "answer": "make it"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Traffic was terrible, but we still made it to the theater before the lights dimmed.",
+          "zh": "路上堵惨了，但我们还是赶在影院熄灯前坐进去了。",
+          "highlight": "made it to"
+        },
+        "work": {
+          "en": "Sorry, I won't be able to make it to the 3 p.m. review—I'll watch the recording.",
+          "zh": "抱歉下午三点的评审我赶不过去了，回头我看录屏。",
+          "highlight": "make it to"
+        },
+        "cet6": {
+          "en": "Only a small fraction of early web startups made it through the dot-com bust.",
+          "zh": "只有极少数早期互联网初创公司挺过了互联网泡沫破裂。",
+          "highlight": "made it through"
+        }
+      },
+      "cet6Tip": "英语世界拒约/请假第一自然表达：Sorry, I can't make it tonight（别说 I can't join tonight）。"
+    },
+    {
+      "id": "hang-out",
+      "word": "hang out",
+      "phonetic": "/hæŋ aʊt/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "闲逛聚聚；待在一起放松",
+      "coreImage": "没有正式议程，纯属找朋友出来喝杯茶、散散步、轻松待会儿。",
+      "chunk": "hang out with friends / grab coffee and hang out",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "周末没什么安排，就找几个老友聚聚放松下",
+        "sentence": "I have no big plans this weekend—just going to ___ with a few college friends.",
+        "answer": "hang out"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I have no big plans this weekend—just going to hang out with a few college friends.",
+          "zh": "这周末没啥大安排，就跟几个大学朋友聚聚闲聊。",
+          "highlight": "hang out"
+        },
+        "work": {
+          "en": "After the conference wrapped up, our global team hung out at a ramen spot nearby.",
+          "zh": "大会一结束，我们全球团队就去附近拉面馆轻松聚了聚。",
+          "highlight": "hung out"
+        },
+        "cet6": {
+          "en": "Community libraries are redesigning open lounges where teenagers can safely hang out after school.",
+          "zh": "社区图书馆正在重新设计开放休息区，让青少年放学后有安全聚在一起的地方。",
+          "highlight": "hang out"
+        }
+      },
+      "cet6Tip": "过去式是 hung out；比 play with friends（像小孩玩耍）自然百倍，成年人聚会就说 hang out！"
+    },
+    {
+      "id": "end-up",
+      "word": "end up",
+      "phonetic": "/end ʌp/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "结果最终落得…；阴差阳错变成",
+      "coreImage": "最初打算走 A 路，兜兜转转一圈，最后竟然落脚在了意想不到的 B 处。",
+      "chunk": "end up doing / ended up staying",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "本来只想看十分钟短视频，结果刷到了半夜一点",
+        "sentence": "I only meant to watch one clip, but I ___ scrolling until 1 a.m.",
+        "answer": "ended up"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I only meant to watch one clip, but I ended up scrolling until 1 a.m.",
+          "zh": "本来只想看一条视频，结果一路刷到了凌晨一点。",
+          "highlight": "ended up scrolling"
+        },
+        "work": {
+          "en": "Skipping the spec review looked faster, yet we ended up spending twice as long fixing bugs.",
+          "zh": "跳过需求评审看着省事，结果最后修 bug 花了两倍时间。",
+          "highlight": "ended up spending"
+        },
+        "cet6": {
+          "en": "Millions of tons of wearable clothing still end up in landfills every year.",
+          "zh": "每年仍有数百万吨仍可穿着的衣物最终流入垃圾填埋场。",
+          "highlight": "end up in"
+        }
+      },
+      "cet6Tip": "后面接动词必须用 -ing（end up doing）；讲故事和六级环保/社会文章超高频。"
+    },
+    {
+      "id": "deal-with",
+      "word": "deal with",
+      "phonetic": "/diːl wɪð/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "处理应对；和…打交道",
+      "coreImage": "把棘手的人、烦人的杂事或情绪稳稳接过来逐件料理妥当。",
+      "chunk": "deal with stress / easy to deal with",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "早高峰挤地铁最让人头大，我选择提前半小时出门避开",
+        "sentence": "I leave thirty minutes early so I don't have to ___ rush-hour crowds.",
+        "answer": "deal with"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I leave thirty minutes early so I don't have to deal with rush-hour crowds.",
+          "zh": "我早出门半小时，这样就不用应付早高峰人潮了。",
+          "highlight": "deal with"
+        },
+        "work": {
+          "en": "Part of live operations is staying calm when dealing with unexpected server spikes.",
+          "zh": "做线上运营的一部分功夫，就是应对突发服务器流量暴涨时保持冷静。",
+          "highlight": "dealing with"
+        },
+        "cet6": {
+          "en": "The documentary deals with how coastal fishing towns adapt to warming oceans.",
+          "zh": "这部纪录片探讨了沿海渔村如何适应海水变暖。",
+          "highlight": "deals with"
+        }
+      },
+      "cet6Tip": "在六级阅读/听力讲书本或电影主题时，deal with = focus on / be about（探讨/涉及）。"
+    },
+    {
+      "id": "get-used-to",
+      "word": "get used to",
+      "phonetic": "/ɡet juːst tuː/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "逐渐习惯于；适应过来",
+      "coreImage": "一开始觉得别扭、听不清或不顺手，熬过一阵后慢慢变成自然常态。",
+      "chunk": "get used to doing / takes time to get used to",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "刚开始听原速播客觉得太快，听了两周就慢慢习惯了",
+        "sentence": "It took me two weeks to ___ listening to native-speed podcasts without subtitles.",
+        "answer": "get used to"
+      },
+      "scenes": {
+        "daily": {
+          "en": "It took me two weeks to get used to listening to native-speed podcasts without subtitles.",
+          "zh": "我花了两周才慢慢习惯不看字幕听原速播客。",
+          "highlight": "get used to listening"
+        },
+        "work": {
+          "en": "Once you get used to async updates, you spend way less time in status meetings.",
+          "zh": "一旦习惯了异步同步进度，花在例会上的时间会少很多。",
+          "highlight": "get used to"
+        },
+        "cet6": {
+          "en": "Consumers quickly get used to instant delivery, making slower shipping feel frustrating.",
+          "zh": "消费者很快就会习惯即时配送，从而对较慢的物流感到烦躁。",
+          "highlight": "get used to"
+        }
+      },
+      "cet6Tip": "必避语法坑：get/be used to 里的 to 是介词，接动词 -ing；而 used to do 表示“过去常常”。"
+    },
+    {
+      "id": "settle-down",
+      "word": "settle down",
+      "phonetic": "/ˈsetl daʊn/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "安定下来；静下心专注",
+      "coreImage": "像摇晃的水杯里的泥沙慢慢落底，从漂泊忙碌变得平稳安顿。",
+      "chunk": "settle down in / settle down to work",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "搬完家折腾了一周，终于算安顿下来了",
+        "sentence": "After a hectic week of unpacking boxes, I'm finally starting to ___ in the new place.",
+        "answer": "settle down"
+      },
+      "scenes": {
+        "daily": {
+          "en": "After a hectic week of unpacking boxes, I'm finally starting to settle down in the new place.",
+          "zh": "折腾拆箱忙了一整周，我总算开始在新住处安顿下来了。",
+          "highlight": "settle down"
+        },
+        "work": {
+          "en": "Once the post-launch rush settles down, let's schedule a proper retrospective.",
+          "zh": "等上线后这阵忙乱劲儿平稳下来，我们约一次认真的复盘。",
+          "highlight": "settles down"
+        },
+        "cet6": {
+          "en": "High housing costs have delayed the age at which young adults choose to settle down.",
+          "zh": "高昂的住房成本推迟了年轻人选择安家落户的年龄。",
+          "highlight": "settle down"
+        }
+      },
+      "cet6Tip": "既能形容人“定居成家”，也能形容工作节奏“趋于平静”（things settle down）。"
+    },
+    {
+      "id": "put-off",
+      "word": "put off",
+      "phonetic": "/pʊt ɒf/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "一再拖延推迟；让人倒胃口/劝退",
+      "coreImage": "把眼前该干的事往后挪到明天，或者某种毛病让人兴致全无被劝退。",
+      "chunk": "put off doing / put someone off",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "我一直拖着没去预约看牙医",
+        "sentence": "I've been ___ booking that dental checkup for three months.",
+        "answer": "putting off"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I've been putting off booking that dental checkup for three months.",
+          "zh": "预约洗牙体检这事我一拖再拖，拖了整整三个月。",
+          "highlight": "putting off booking"
+        },
+        "work": {
+          "en": "Long loading screens immediately put off casual mobile players.",
+          "zh": "漫长的加载界面会瞬间劝退轻度手游玩家。",
+          "highlight": "put off"
+        },
+        "cet6": {
+          "en": "People often put off saving for retirement because the payoff feels too distant.",
+          "zh": "人们常常推迟养老储蓄，因为回报显得过于遥远。",
+          "highlight": "put off saving"
+        }
+      },
+      "cet6Tip": "六级听力双义都要抓：put off doing = postpone（拖延）；put sb. off = discourage（劝退）。"
+    },
+    {
+      "id": "turn-down",
+      "word": "turn down",
+      "phonetic": "/tɜːrn daʊn/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "婉拒（邀请/offer）；把音量/温度调低",
+      "coreImage": "手腕向下拧一格：礼貌把机会或请求拒掉，或把声音拧小。",
+      "chunk": "turn down an offer / hard to turn down",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "尽管薪水不错，他还是婉拒了那份需要频繁出差的 offer",
+        "sentence": "Even with higher pay, she decided to ___ the offer because of the constant travel.",
+        "answer": "turn down"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Even with higher pay, she decided to turn down the offer because of the constant travel.",
+          "zh": "尽管薪水更高，但因为要天天出差，她还是决定婉拒那份 offer。",
+          "highlight": "turn down the offer"
+        },
+        "work": {
+          "en": "We had to turn down the partnership because their timeline didn't fit our Q4 release.",
+          "zh": "因为对方档期和我们四季度发版对不上，我们不得不婉拒了这次合作。",
+          "highlight": "turn down"
+        },
+        "cet6": {
+          "en": "Small lenders frequently turn down loan applications that lack steady income records.",
+          "zh": "小型贷款机构经常拒绝缺乏稳定收入记录的贷款申请。",
+          "highlight": "turn down"
+        }
+      },
+      "cet6Tip": "比 refuse / reject 柔和自然得多，六级听力与日常求职沟通必会。"
+    },
+    {
+      "id": "count-on",
+      "word": "count on",
+      "phonetic": "/kaʊnt ɒn/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "指望；放心依靠",
+      "coreImage": "心里早就把这人或这件事稳稳算进靠谱账本里，笃定不会掉链子。",
+      "chunk": "you can count on / wouldn't count on it",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "这事交给我，你尽管放心，周五前一定到位",
+        "sentence": "You can ___ me to have the translated deck ready before Friday noon.",
+        "answer": "count on"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Spring weather here is unpredictable, so don't count on sunshine this weekend.",
+          "zh": "这儿春天天气说变就变，周末别太指望一定出太阳。",
+          "highlight": "count on"
+        },
+        "work": {
+          "en": "You can count on me to have the translated deck ready before Friday noon.",
+          "zh": "周五中午前把翻译好的 PPT 准备好这事，你尽管放心交给我。",
+          "highlight": "count on me"
+        },
+        "cet6": {
+          "en": "Rural communities still count on local post offices for more than just mail.",
+          "zh": "乡村社区至今仍指望当地邮局提供远不止寄信之外的服务。",
+          "highlight": "count on"
+        }
+      },
+      "cet6Tip": "口语极自然，替换 rely on / depend on；否定句 Don't count on it（别抱太大指望）。"
+    },
+    {
+      "id": "look-forward-to",
+      "word": "look forward to",
+      "phonetic": "/lʊk ˈfɔːrwərd tuː/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "期待；盼望着",
+      "coreImage": "站在时间线上往前张望，满心欢喜地等着那一天到来。",
+      "chunk": "look forward to working with / looking forward to it",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "邮件和开会结尾万金油：期待下周和您合作",
+        "sentence": "Thanks for the productive chat—I'm really ___ working with your team.",
+        "answer": "looking forward to"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'm really looking forward to sleeping in this Saturday after a long week.",
+          "zh": "忙了一整周，我太期待这周六睡个懒觉了。",
+          "highlight": "looking forward to sleeping"
+        },
+        "work": {
+          "en": "Thanks for the productive chat—I'm really looking forward to working with your team.",
+          "zh": "感谢这次高效的交流，非常期待接下来和你们团队合作。",
+          "highlight": "looking forward to working"
+        },
+        "cet6": {
+          "en": "Readers look forward to the annual book fair as a chance to meet independent authors.",
+          "zh": "读者们期待一年一度的书展，视其为结识独立作家的机会。",
+          "highlight": "look forward to"
+        }
+      },
+      "cet6Tip": "高频语法坑：这里的 to 是介词，必须接动词 -ing（looking forward to hearing/working）！"
+    },
+    {
+      "id": "chill-out",
+      "word": "chill out",
+      "phonetic": "/tʃɪl aʊt/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "放松放空；别急躁冷静下",
+      "coreImage": "把烧滚的神经放进凉水里降降温，舒舒服服歇口气。",
+      "chunk": "just chill out / a chill vibe",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "忙完项目周五晚上只想窝在沙发上彻底放空",
+        "sentence": "After this marathon week, I just want to order noodles and ___ on the couch.",
+        "answer": "chill out"
+      },
+      "scenes": {
+        "daily": {
+          "en": "After this marathon week, I just want to order noodles and chill out on the couch.",
+          "zh": "连轴转完这周，我只想点碗面窝沙发上彻底放空。",
+          "highlight": "chill out"
+        },
+        "work": {
+          "en": "Our Friday design critique has a pretty chill vibe—everyone shares rough drafts openly.",
+          "zh": "我们周五的设计评审氛围很轻松，大家都敞开分享半成品草稿。",
+          "highlight": "a pretty chill vibe"
+        },
+        "cet6": {
+          "en": "Short mental breaks give overworked brains a chance to chill out and regain creativity.",
+          "zh": "短暂的脑力休息让过度运转的大脑有机会放松并恢复创造力。",
+          "highlight": "chill out"
+        }
+      },
+      "cet6Tip": "日常美语极高频，单独用形容词 chill 表示“随和的、氛围轻松的”。"
+    },
+    {
+      "id": "accommodate",
+      "word": "accommodate",
+      "phonetic": "/əˈkɒmədeɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "迁就配合（需求/时间）；容纳",
+      "coreImage": "腾出足够的空间或弹性，把对方的特殊需求妥善安顿进来。",
+      "chunk": "accommodate different time zones / accommodate requests",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "为了照顾欧洲同事的时区，我们把例会调到了下午四点",
+        "sentence": "We moved the weekly sync to 4 p.m. to ___ our colleagues in Europe.",
+        "answer": "accommodate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The restaurant was super nice and easily accommodated my friend's food allergy.",
+          "zh": "那家餐厅特别贴心，很痛快地配合调整了我朋友忌口的菜。",
+          "highlight": "easily accommodated"
+        },
+        "work": {
+          "en": "We moved the weekly sync to 4 p.m. to accommodate our colleagues in Europe.",
+          "zh": "为了配合欧洲同事的时区，我们把周会改到了下午四点。",
+          "highlight": "accommodate our colleagues"
+        },
+        "cet6": {
+          "en": "Rapidly growing suburbs are struggling to build enough schools to accommodate new families.",
+          "zh": "快速扩张的郊区正难以建出足够多的学校来容纳新搬来的家庭。",
+          "highlight": "accommodate new families"
+        }
+      },
+      "cet6Tip": "注意拼写双 c 双 m（a-c-c-o-m-m-o-d-a-t-e）；外企跨时区协作超高频词。"
+    },
+    {
+      "id": "spontaneous",
+      "word": "spontaneous",
+      "phonetic": "/spɒnˈteɪniəs/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "即兴自发的；说走就走的",
+      "coreImage": "没提前写剧本或排计划，当下灵光一闪、自然而然就发生的。",
+      "chunk": "a spontaneous trip / spontaneous conversation",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "我们临时起意，周五晚上来了一场说走就走的短途自驾",
+        "sentence": "We took a ___ weekend road trip to the coast without booking anything ahead.",
+        "answer": "spontaneous"
+      },
+      "scenes": {
+        "daily": {
+          "en": "We took a spontaneous weekend road trip to the coast without booking anything ahead.",
+          "zh": "我们啥都没提前订，临时起意来了趟周末海边自驾。",
+          "highlight": "a spontaneous weekend"
+        },
+        "work": {
+          "en": "The best product ideas often come from spontaneous hallway chats rather than formal decks.",
+          "zh": "最好的产品点子往往来自茶水间即兴闲聊，而不是正式汇报 PPT。",
+          "highlight": "spontaneous hallway chats"
+        },
+        "cet6": {
+          "en": "Unstructured playtime gives children space for spontaneous curiosity and problem-solving.",
+          "zh": "非结构化的玩耍时间给了孩子自发好奇心与解决问题的空间。",
+          "highlight": "spontaneous curiosity"
+        }
+      },
+      "cet6Tip": "形容词高频加分词，对应反义词 planned / scripted（提前写死稿子的）。"
+    },
+    {
+      "id": "hassle",
+      "word": "hassle",
+      "phonetic": "/ˈhæsl/",
+      "pos": "n. / v.",
+      "level": "L2",
+      "shortMeaning": "麻烦琐事；折腾人的破事",
+      "coreImage": "不算天大灾难，但手续繁琐、跑断腿、让人特别心烦的折腾事。",
+      "chunk": "save the hassle / not worth the hassle",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "为了省二十块钱换乘三次公交，实在不值得这么折腾",
+        "sentence": "Switching buses three times just to save twenty yuan isn't worth the ___.",
+        "answer": "hassle"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Switching buses three times just to save twenty yuan isn't worth the hassle.",
+          "zh": "为了省二十块钱倒三趟公交，真不值当这么折腾。",
+          "highlight": "worth the hassle"
+        },
+        "work": {
+          "en": "Adding one-click login removes a huge hassle for first-time mobile users.",
+          "zh": "加上一键登录能帮首次进来的手机用户省掉一大堆注册麻烦。",
+          "highlight": "a huge hassle"
+        },
+        "cet6": {
+          "en": "Simplified digital receipts have cut down the hassle of filing small travel expenses.",
+          "zh": "简化的电子票据减少了报销小额差旅费用的繁琐麻烦。",
+          "highlight": "the hassle of"
+        }
+      },
+      "cet6Tip": "口语极地道的词，替代 trouble；常用搭配 hassle-free（省心免折腾的）。"
+    },
+    {
+      "id": "hectic",
+      "word": "hectic",
+      "phonetic": "/ˈhektɪk/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "忙得团团转的；节奏混乱紧张的",
+      "coreImage": "日程塞得密不透风，消息一个接一个炸，连喝口水喘气都来不及。",
+      "chunk": "a hectic week / hectic schedule",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "这周忙得脚不沾地，下周终于能喘口气",
+        "sentence": "This week has been super ___, so I'm looking forward to a quiet Sunday.",
+        "answer": "hectic"
+      },
+      "scenes": {
+        "daily": {
+          "en": "This week has been super hectic, so I'm looking forward to a quiet Sunday.",
+          "zh": "这周忙得团团转，我太盼着周日安安静静待一天了。",
+          "highlight": "super hectic"
+        },
+        "work": {
+          "en": "Launch weeks are always hectic, so we lock all major code changes three days early.",
+          "zh": "首发周向来忙得打仗一样，所以我们提前三天就把大改动锁死了。",
+          "highlight": "always hectic"
+        },
+        "cet6": {
+          "en": "Many urban commuters use audiobooks to turn hectic train rides into calm learning time.",
+          "zh": "许多城市通勤族用有声书把兵荒马乱的早晚高峰变成安静学习时间。",
+          "highlight": "hectic train rides"
+        }
+      },
+      "cet6Tip": "比 busy 更有“焦头烂额、节奏狂快”的画面感，口语聊近况百搭。"
+    },
+    {
+      "id": "overwhelming",
+      "word": "overwhelming",
+      "phonetic": "/ˌoʊvərˈwelmɪŋ/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "铺天盖地让人喘不过气的；压倒性的",
+      "coreImage": "像十米高的海浪迎头拍过来，要么让你招架不住（信息过载），要么优势一边倒（压倒性支持）。",
+      "chunk": "feel overwhelming / overwhelming majority",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "一上来背五千词表太让人崩溃，拆成小目标好多了",
+        "sentence": "Opening a 5,000-word list feels ___, whereas learning ten words a day feels doable.",
+        "answer": "overwhelming"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Opening a 5,000-word list feels overwhelming, whereas learning ten words a day feels doable.",
+          "zh": "一打开五千词表让人压力山大，但每天只刷十个词就觉得完全能坚持。",
+          "highlight": "feels overwhelming"
+        },
+        "work": {
+          "en": "The player response to the co-op mode was overwhelmingly positive.",
+          "zh": "玩家对联机合作模式的反响呈现出压倒性的好评。",
+          "highlight": "overwhelmingly positive"
+        },
+        "cet6": {
+          "en": "An overwhelming majority of survey participants favored flexible working hours.",
+          "zh": "压倒性多数的受访者支持弹性工作制。",
+          "highlight": "An overwhelming majority"
+        }
+      },
+      "cet6Tip": "记清两层高分用法：修饰感受（压力山大/信息过载），修饰比例（overwhelming majority 绝大多数）。"
+    },
+    {
+      "id": "versatile",
+      "word": "versatile",
+      "phonetic": "/ˈvɜːrsətl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "多才多艺的；多用途百搭的",
+      "coreImage": "像瑞士军刀一样，切菜、开瓶、拧螺丝切换自如，放哪儿都能派上大用场。",
+      "chunk": "a versatile tool / highly versatile",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "这件薄夹克特别百搭，上班通勤和周末爬山都能穿",
+        "sentence": "This light jacket is super ___—it works for both office days and weekend hikes.",
+        "answer": "versatile"
+      },
+      "scenes": {
+        "daily": {
+          "en": "This light jacket is super versatile—it works for both office days and weekend hikes.",
+          "zh": "这件薄夹克特别百搭实用，工作日通勤和周末爬山都能穿。",
+          "highlight": "super versatile"
+        },
+        "work": {
+          "en": "Python is so versatile that our ops team uses it for both quick charts and audio scripts.",
+          "zh": "Python 特别全能，我们运营组拿它既画速查图又跑音频脚本。",
+          "highlight": "so versatile"
+        },
+        "cet6": {
+          "en": "Bamboo is prized as a versatile, fast-growing material for furniture and textiles.",
+          "zh": "竹子因用途广泛且生长迅速，作为家具和纺织材料备受青睐。",
+          "highlight": "a versatile"
+        }
+      },
+      "cet6Tip": "夸工具实用、夸人多面手、六级科普夸材料都极好用的高分词。"
+    },
+    {
+      "id": "affordable",
+      "word": "affordable",
+      "phonetic": "/əˈfɔːrdəbl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "买得起的；价格亲民的",
+      "coreImage": "不显得廉价（cheap），而是普通人掏钱包时觉得合理、负担得起。",
+      "chunk": "affordable housing / surprisingly affordable",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "对年轻人来说，市中心可负担住房越来越紧缺",
+        "sentence": "Access to ___ housing has become the top concern for young graduates in major cities.",
+        "answer": "affordable"
+      },
+      "scenes": {
+        "daily": {
+          "en": "That neighborhood café serves great pour-over coffee at surprisingly affordable prices.",
+          "zh": "小区那家咖啡店手冲做得特别棒，价格还意外地亲民。",
+          "highlight": "affordable prices"
+        },
+        "work": {
+          "en": "We priced the starter pack to be affordable in emerging markets like Brazil and Indonesia.",
+          "zh": "我们把新手礼包的定价调得很亲民，适配巴西和印尼这类新兴市场。",
+          "highlight": "to be affordable"
+        },
+        "cet6": {
+          "en": "Access to affordable housing has become the top concern for young graduates in major cities.",
+          "zh": "能否住上负担得起的房子，已成为大城市年轻毕业生的头号关切。",
+          "highlight": "affordable housing"
+        }
+      },
+      "cet6Tip": "比 cheap 礼貌专业得多（cheap 常含“廉价劣质”感）；六级民生类文章高频词。"
+    },
+    {
+      "id": "convenient",
+      "word": "convenient",
+      "phonetic": "/kənˈviːniənt/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "省事方便的；顺手合时宜的",
+      "coreImage": "刚好踩在你的动线或时间点上，不用绕弯折腾顺手就能办成。",
+      "chunk": "when it's convenient / super convenient",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "明天上午十点对您来说方便开个短会吗",
+        "sentence": "Would 10 a.m. tomorrow be ___ for a quick fifteen-minute call?",
+        "answer": "convenient"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Having a grocery store right outside the subway exit is insanely convenient.",
+          "zh": "地铁口一出来就是超市，简直方便到离谱。",
+          "highlight": "insanely convenient"
+        },
+        "work": {
+          "en": "Would 10 a.m. tomorrow be convenient for a quick fifteen-minute call?",
+          "zh": "明天上午十点方便打个十五分钟的短会电话吗？",
+          "highlight": "be convenient for"
+        },
+        "cet6": {
+          "en": "While digital wallets are convenient, outages remind cities to keep backup payment options.",
+          "zh": "尽管电子钱包很方便，但系统故障提醒城市保留备用支付方式。",
+          "highlight": "are convenient"
+        }
+      },
+      "cet6Tip": "避坑！不能说 If you are convenient（中式英语），必须说 If it's convenient for you！"
+    },
+    {
+      "id": "genuine",
+      "word": "genuine",
+      "phonetic": "/ˈdʒenjuɪn/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "发自真心的；货真价实的",
+      "coreImage": "不是客套演出来的假笑，也不是山寨货，实打实透着真诚和原装质地。",
+      "chunk": "genuine interest / a genuine concern",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "她对别人的故事总是抱有发自内心的好奇",
+        "sentence": "People warm up to her quickly because she shows ___ curiosity about their stories.",
+        "answer": "genuine"
+      },
+      "scenes": {
+        "daily": {
+          "en": "People warm up to her quickly because she shows genuine curiosity about their stories.",
+          "zh": "大家很快就能跟她熟起来，因为她对别人的故事怀着发自内心的好奇。",
+          "highlight": "genuine curiosity"
+        },
+        "work": {
+          "en": "Before building a complex feature, check whether it solves a genuine user pain point.",
+          "zh": "开发复杂功能前，先确认它解决的是不是真实的用户痛点。",
+          "highlight": "a genuine user"
+        },
+        "cet6": {
+          "en": "Online shoppers increasingly struggle to tell genuine reviews apart from paid promotions.",
+          "zh": "网购消费者越来越难区分真实评价和付费推广。",
+          "highlight": "genuine reviews"
+        }
+      },
+      "cet6Tip": "替代 real / sincere 的高质感词；注意读音末尾是 /-ɪn/ 不是 /-aɪn/。"
+    },
+    {
+      "id": "considerate",
+      "word": "considerate",
+      "phonetic": "/kənˈsɪdərət/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "体贴周到的；替他人着想的",
+      "coreImage": "做决定前心里顺带替别人也想了一步，不给旁人添堵。",
+      "chunk": "considerate of others / very considerate",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "室友早起时总是轻手轻脚的，特别体贴人",
+        "sentence": "My roommate is super ___—he always makes coffee quietly when he wakes up early.",
+        "answer": "considerate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "My roommate is super considerate—he always makes coffee quietly when he wakes up early.",
+          "zh": "我室友特别替人着想，早起煮咖啡总是轻手轻脚的。",
+          "highlight": "super considerate"
+        },
+        "work": {
+          "en": "Sending a short agenda ahead of time is a considerate way to respect everyone's calendar.",
+          "zh": "提前发一份简短议程，是尊重大家日程的体贴做法。",
+          "highlight": "a considerate way"
+        },
+        "cet6": {
+          "en": "Small, considerate gestures on crowded transit can noticeably improve daily moods.",
+          "zh": "拥挤公共交通上的细微体贴举动，能明显改善人们的日常心情。",
+          "highlight": "considerate gestures"
+        }
+      },
+      "cet6Tip": "六级高频形近词必辨：considerate（体贴周到的）vs considerable（相当大的/可观的）！"
+    },
+    {
+      "id": "awkward",
+      "word": "awkward",
+      "phonetic": "/ˈɔːkwərd/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "尴尬局促的；别扭不顺手的",
+      "coreImage": "电梯里突然冷场的十秒钟，或者一把怎么握都硌手的剪刀。",
+      "chunk": "an awkward silence / feel awkward",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "刚开口练英语时觉得舌头别扭很正常，说一周就顺了",
+        "sentence": "Speaking English out loud feels a bit ___ at first, then gets natural fast.",
+        "answer": "awkward"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Speaking English out loud feels a bit awkward at first, then gets natural fast.",
+          "zh": "一开始大声说英语会觉得有点别扭尴尬，但很快就会变自然。",
+          "highlight": "a bit awkward"
+        },
+        "work": {
+          "en": "The translated button label sounds a little awkward to native English speakers.",
+          "zh": "这个翻译过来的按钮文案在英语母语者听来有点别扭生硬。",
+          "highlight": "a little awkward"
+        },
+        "cet6": {
+          "en": "Many job seekers find salary negotiation the most awkward part of the hiring process.",
+          "zh": "许多求职者觉得谈薪是招聘流程中最尴尬的环节。",
+          "highlight": "the most awkward"
+        }
+      },
+      "cet6Tip": "形容社交冷场、中式表达生硬（awkward phrasing）、界面别扭三处通杀！"
+    },
+    {
+      "id": "refreshing",
+      "word": "refreshing",
+      "phonetic": "/rɪˈfreʃɪŋ/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "令人耳目一新的；提神清爽的",
+      "coreImage": "闷热屋里突然推开窗灌进一阵凉风，让人精神一振、眼前一亮。",
+      "chunk": "refreshingly honest / a refreshing change",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "在一堆套话汇报里，她坦诚直给的复盘让人耳目一新",
+        "sentence": "Her honest post-mortem was a ___ change from the usual polished corporate slides.",
+        "answer": "refreshing"
+      },
+      "scenes": {
+        "daily": {
+          "en": "A cold sparkling lemon water is so refreshing after a humid summer walk.",
+          "zh": "闷热夏天走完路喝一杯冰气泡柠檬水，简直太清爽提神了。",
+          "highlight": "so refreshing"
+        },
+        "work": {
+          "en": "Her honest post-mortem was a refreshing change from the usual polished corporate slides.",
+          "zh": "比起平时包装过度的职场套话 PPT，她坦诚的复盘让人耳目一新。",
+          "highlight": "a refreshing change"
+        },
+        "cet6": {
+          "en": "Readers praised the author's refreshing willingness to admit what science still doesn't know.",
+          "zh": "读者赞赏作者令人耳目一新的坦诚——大方承认科学目前仍未知的领域。",
+          "highlight": "refreshing willingness"
+        }
+      },
+      "cet6Tip": "戒掉口头禅 good 的绝佳替代词之一！尤其适合夸人坦率（refreshingly direct）或创意新鲜。"
+    }
+  ]
+}

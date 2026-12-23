@@ -1,0 +1,826 @@
+{
+  "theme": {
+    "id": "stance",
+    "title": "态度观点、说服与分歧",
+    "subtitle": "礼貌反驳、拿出论据、看懂六级作者态度",
+    "order": 6
+  },
+  "words": [
+    {
+      "id": "convince",
+      "word": "convince",
+      "phonetic": "/kənˈvɪns/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "说服；使信服",
+      "coreImage": "把对方心里的怀疑彻底打消，让他打心底认同你的判断。",
+      "chunk": "convince someone that / hard to convince",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "拿小规模试点数据说服管理层批下预算",
+        "sentence": "The pilot conversion numbers finally ___ leadership to approve the budget.",
+        "answer": "convinced"
+      },
+      "scenes": {
+        "daily": {
+          "en": "It didn't take much to convince me to order hotpot on a freezing night.",
+          "zh": "这么冷的晚上，根本不用怎么劝我就同意吃火锅了。",
+          "highlight": "convince me to"
+        },
+        "work": {
+          "en": "The pilot conversion numbers finally convinced leadership to approve the budget.",
+          "zh": "试点转化数据最终说服了管理层批准预算。",
+          "highlight": "convinced leadership to"
+        },
+        "cet6": {
+          "en": "Clear labeling can help convince shoppers to choose more energy-efficient appliances.",
+          "zh": "清晰的能效标签有助于说服消费者选购更节能的家电。",
+          "highlight": "convince shoppers to"
+        }
+      },
+      "cet6Tip": "形容词 convincing（令人信服的）；句型 be convinced that...（深信……）。"
+    },
+    {
+      "id": "push-back",
+      "word": "push back",
+      "phonetic": "/pʊʃ bæk/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "顶回去/据理反驳；把排期往后推",
+      "coreImage": "不合理的需求迎面压过来，你稳稳抬手把它顶回去，或把截止日往后挪。",
+      "chunk": "push back on / push back the deadline",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "对方临时硬塞需求时，要敢于有理有据地顶回去",
+        "sentence": "We had to ___ on the last-minute scope change because QA had already frozen the build.",
+        "answer": "push back"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Let's push back dinner by half an hour—traffic on the ring road is awful.",
+          "zh": "咱们晚饭往后推半小时吧，环路堵得太厉害了。",
+          "highlight": "push back dinner"
+        },
+        "work": {
+          "en": "We had to push back on the last-minute scope change because QA had already frozen the build.",
+          "zh": "测试已经封包了，我们不得不顶回这个临时的需求变更。",
+          "highlight": "push back on"
+        },
+        "cet6": {
+          "en": "Local residents pushed back against plans to turn the neighborhood park into a parking lot.",
+          "zh": "当地居民强烈抵制把社区公园改建成停车场的计划。",
+          "highlight": "pushed back against"
+        }
+      },
+      "cet6Tip": "外企沟通王牌短语：push back on sth.（对某要求提出异议）；合写 pushback 作名词表“阻力/反弹”。"
+    },
+    {
+      "id": "dismiss",
+      "word": "dismiss",
+      "phonetic": "/dɪsˈmɪs/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "不予考虑；轻率否定；驳回",
+      "coreImage": "挥挥手把一个想法或担忧直接扫出桌面，觉得“根本不值一提”。",
+      "chunk": "dismiss the idea / dismiss A as B",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "别轻易把老玩家的吐槽当成小众噪音一笔带过",
+        "sentence": "Don't ___ those forum complaints as minor noise—they point to a real balance issue.",
+        "answer": "dismiss"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I used to dismiss stretching as boring until my lower back started hurting.",
+          "zh": "以前我总觉得拉伸无聊不当回事，直到腰开始疼了。",
+          "highlight": "dismiss stretching as"
+        },
+        "work": {
+          "en": "Don't dismiss those forum complaints as minor noise—they point to a real balance issue.",
+          "zh": "别把论坛里那些抱怨当成小噪音一笔带过，背后是真实的平衡性问题。",
+          "highlight": "dismiss those forum"
+        },
+        "cet6": {
+          "en": "Many experts initially dismissed electric vehicles as a niche product for wealthy buyers.",
+          "zh": "许多专家起初把电动汽车贬为只属于富裕买家的利基产品而不屑一顾。",
+          "highlight": "dismissed electric vehicles as"
+        }
+      },
+      "cet6Tip": "高频熟词僻义！考研六级阅读里极少考“解雇”，90% 考 dismiss A as B（把 A 轻蔑地归为 B）。"
+    },
+    {
+      "id": "insist",
+      "word": "insist",
+      "phonetic": "/ɪnˈsɪst/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "坚决主张；执意坚持",
+      "coreImage": "双脚死死钉在原地，不管别人怎么劝都不松口。",
+      "chunk": "insist on / insist that",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "朋友执意要抢着买这顿饭的单",
+        "sentence": "My friend ___ on paying for dinner since it was my birthday.",
+        "answer": "insisted"
+      },
+      "scenes": {
+        "daily": {
+          "en": "My friend insisted on paying for dinner since it was my birthday.",
+          "zh": "我朋友执意要请客买单，因为那天是我生日。",
+          "highlight": "insisted on paying"
+        },
+        "work": {
+          "en": "The partner insisted on reviewing every localized banner before we could publish.",
+          "zh": "合作方坚持要求在发布前逐张审核所有本地化横幅。",
+          "highlight": "insisted on reviewing"
+        },
+        "cet6": {
+          "en": "Supporters insist that stricter privacy rules will ultimately boost consumer trust.",
+          "zh": "支持者坚称，更严格的隐私规则最终会提升消费者信任。",
+          "highlight": "insist that"
+        }
+      },
+      "cet6Tip": "接动作必须用 insist on doing（别说 insist to do）；六级阅读中常引出固执或强烈立场。"
+    },
+    {
+      "id": "acknowledge",
+      "word": "acknowledge",
+      "phonetic": "/əkˈnɒlɪdʒ/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "坦承；正视承认；确认收到",
+      "coreImage": "大大方方点点头，公开承认某个事实、功劳或不足的存在。",
+      "chunk": "acknowledge the risk / acknowledge the effort",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "先坦承方案的局限，再讲我们的兜底做法",
+        "sentence": "Let's ___ the limitations upfront before walking through our mitigation plan.",
+        "answer": "acknowledge"
+      },
+      "scenes": {
+        "daily": {
+          "en": "It takes maturity to acknowledge when you were wrong in an argument.",
+          "zh": "吵架时能坦然承认自己错了，需要挺高的成熟度。",
+          "highlight": "acknowledge when"
+        },
+        "work": {
+          "en": "Let's acknowledge the limitations upfront before walking through our mitigation plan.",
+          "zh": "我们先坦诚指出方案的局限性，再讲缓释计划。",
+          "highlight": "acknowledge the limitations"
+        },
+        "cet6": {
+          "en": "The report acknowledges that remote schooling widened learning gaps in low-income areas.",
+          "zh": "报告承认，远程教学扩大了低收入地区的学习差距。",
+          "highlight": "acknowledges that"
+        }
+      },
+      "cet6Tip": "比 admit 更成熟中性（admit 常带“认错/供认”感）；六级写作让步段神词。"
+    },
+    {
+      "id": "object-to",
+      "word": "object to",
+      "phonetic": "/əbˈdʒekt tuː/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "反对；提出异议",
+      "coreImage": "把一块牌子竖在面前挡住，明确表示“我不同意这么干”。",
+      "chunk": "object to the proposal / have no objection to",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "没人反对的话，我们就按这个方案往下走",
+        "sentence": "If nobody ___ to moving the stand-up to 10:30, I'll update the calendar invite.",
+        "answer": "objects"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Would you object to sitting near the window? It's a bit brighter over there.",
+          "zh": "你介意坐靠窗那边吗？那儿亮堂一点。",
+          "highlight": "object to sitting"
+        },
+        "work": {
+          "en": "If nobody objects to moving the stand-up to 10:30, I'll update the calendar invite.",
+          "zh": "如果没人反对把站会改到十点半，我就去更新日历邀请。",
+          "highlight": "objects to moving"
+        },
+        "cet6": {
+          "en": "Many commuters objected to the sudden hike in subway fares during a slow economy.",
+          "zh": "许多通勤族反对在经济放缓期间突然上调地铁票价。",
+          "highlight": "objected to"
+        }
+      },
+      "cet6Tip": "注意重音：动词读 /əbˈdʒekt/（反对），且 to 是介词，后接动词 -ing！"
+    },
+    {
+      "id": "back-up",
+      "word": "back up",
+      "phonetic": "/bæk ʌp/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "用证据撑腰佐证；做备份",
+      "coreImage": "站在你身后稳稳撑腰：拿硬数据支撑论点，或留一份备份防意外。",
+      "chunk": "back up your claim / have a backup plan",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "每个核心判断最好都能用真实数据撑腰",
+        "sentence": "Make sure you have real usage numbers to ___ that recommendation.",
+        "answer": "back up"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Always back up your phone photos before traveling—you never know what might happen.",
+          "zh": "出门旅游前记得把手机照片备份好，谁知道路上会不会出岔子。",
+          "highlight": "back up"
+        },
+        "work": {
+          "en": "Make sure you have real usage numbers to back up that recommendation.",
+          "zh": "确保你有真实的使用数据来支撑这条建议。",
+          "highlight": "back up that"
+        },
+        "cet6": {
+          "en": "Several independent lab trials backed up the original study's conclusions.",
+          "zh": "多项独立实验室测试佐证了原始研究的结论。",
+          "highlight": "backed up"
+        }
+      },
+      "cet6Tip": "口语与六级阅读常用它替代 support with evidence；合写 backup 是名词“备份/备选方案”。"
+    },
+    {
+      "id": "take-for-granted",
+      "word": "take for granted",
+      "phonetic": "/teɪk fɔːr ˈɡræntɪd/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "视为理所当然（不再珍惜或未经核实就假定）",
+      "coreImage": "像呼吸空气一样习惯到彻底麻木，忘了它其实来之不易，或者直接当成既定前提。",
+      "chunk": "take it for granted / never take ... for granted",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "平时把好睡眠当成理所当然，直到失眠才懂多珍贵",
+        "sentence": "You ___ a good night's sleep ___ until you spend a week struggling with insomnia.",
+        "answer": "take ... for granted"
+      },
+      "scenes": {
+        "daily": {
+          "en": "You take a good night's sleep for granted until you spend a week struggling with insomnia.",
+          "zh": "平时总把睡个好觉当理所当然，直到连着失眠一周才体会到多珍贵。",
+          "highlight": "take a good night's sleep for granted"
+        },
+        "work": {
+          "en": "Never take player loyalty for granted—one clumsy update can break years of trust.",
+          "zh": "永远别把玩家忠诚度当成理所当然，一次糟糕的更新就能毁掉多年信任。",
+          "highlight": "take player loyalty for granted"
+        },
+        "cet6": {
+          "en": "Modern city dwellers often take reliable clean tap water for granted.",
+          "zh": "现代城市居民常常把稳定洁净的自来水视为理所当然。",
+          "highlight": "take ... for granted"
+        }
+      },
+      "cet6Tip": "六级高频写作和翻译短语，也是英文口语里极自然的表达。"
+    },
+    {
+      "id": "skeptical",
+      "word": "skeptical",
+      "phonetic": "/ˈskeptɪkl/",
+      "pos": "adj.",
+      "level": "L1",
+      "shortMeaning": "持怀疑态度的；半信半疑的",
+      "coreImage": "听完对方天花乱坠的说法后挑起一边眉毛：“真有这么神？我先打个问号。”",
+      "chunk": "skeptical about / remain skeptical",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我一开始对这版自动化脚本也半信半疑，跑通后才服气",
+        "sentence": "I was ___ about the automated workflow at first, until it cut our prep time in half.",
+        "answer": "skeptical"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'm always a little skeptical about five-star reviews that all sound weirdly similar.",
+          "zh": "那些口气出奇一致的五星好评，我向来都有点半信半疑。",
+          "highlight": "a little skeptical about"
+        },
+        "work": {
+          "en": "I was skeptical about the automated workflow at first, until it cut our prep time in half.",
+          "zh": "一开始我对那个自动化工作流也持怀疑态度，直到它把准备时间直接砍半。",
+          "highlight": "skeptical about"
+        },
+        "cet6": {
+          "en": "Economists remain skeptical that short-term tax cuts alone can revive consumer confidence.",
+          "zh": "经济学家对单靠短期减税就能重振消费信心依然持怀疑态度。",
+          "highlight": "remain skeptical"
+        }
+      },
+      "cet6Tip": "六级阅读作者态度题最高频正确选项之一（常对应 doubtful / questioning）。"
+    },
+    {
+      "id": "biased",
+      "word": "biased",
+      "phonetic": "/ˈbaɪəst/",
+      "pos": "adj.",
+      "level": "L1",
+      "shortMeaning": "有偏见的；一边倒不客观的",
+      "coreImage": "秤砣本身就歪向一边，量出来的结果天然偏向某一方。",
+      "chunk": "biased toward / unbiased feedback",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "只采访核心老玩家会让调研结论带有偏差",
+        "sentence": "If we only interview hardcore fans, our survey results will be heavily ___.",
+        "answer": "biased"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I might be a little biased, since my sister runs that bakery, but their croissants are amazing.",
+          "zh": "我可能有点偏心，毕竟那家面包房是我姐开的，但他们家可颂确实绝了。",
+          "highlight": "a little biased"
+        },
+        "work": {
+          "en": "If we only interview hardcore fans, our survey results will be heavily biased.",
+          "zh": "如果只访谈核心硬核玩家，我们的调研结果就会严重失真带偏。",
+          "highlight": "heavily biased"
+        },
+        "cet6": {
+          "en": "Training AI systems on incomplete historical data can produce biased hiring recommendations.",
+          "zh": "用不完整的历史数据训练 AI 系统，可能会产出带有偏见的招聘建议。",
+          "highlight": "biased hiring"
+        }
+      },
+      "cet6Tip": "反义词 unbiased / objective；名词 bias（偏见/数据偏差）在 AI 和六级科技文章里必考。"
+    },
+    {
+      "id": "fair-enough",
+      "word": "fair enough",
+      "phonetic": "/fer ɪˈnʌf/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "说得有道理；行，能理解",
+      "coreImage": "哪怕原本想法不同，听完对方的理由后大方摊手认可：“好吧，这在理。”",
+      "chunk": "Fair enough, let's... / that's fair enough",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "听完研发解释工作量后，大方认可并调整排期",
+        "sentence": "___—if refactoring takes three days, let's push the test launch to Monday.",
+        "answer": "Fair enough"
+      },
+      "scenes": {
+        "daily": {
+          "en": "You're exhausted after that long flight? Fair enough, let's grab dinner another night.",
+          "zh": "长途飞完太累了？完全理解，咱改天再约饭。",
+          "highlight": "Fair enough"
+        },
+        "work": {
+          "en": "Fair enough—if refactoring takes three days, let's push the test launch to Monday.",
+          "zh": "行，说得在理——既然重构要三天，咱们就把测试上线挪到周一。",
+          "highlight": "Fair enough"
+        },
+        "cet6": {
+          "en": "In workplace dialogues, saying fair enough signals pragmatic agreement without losing face.",
+          "zh": "在职场对话中，说 fair enough 传递出既务实认可又不失分寸的沟通信号。",
+          "highlight": "fair enough"
+        }
+      },
+      "cet6Tip": "老外开会和日常聊天高频润滑剂，替掉干巴巴的 OK / I agree，瞬间显得很地道。"
+    },
+    {
+      "id": "overlook",
+      "word": "overlook",
+      "phonetic": "/ˌoʊvərˈlʊk/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "疏漏没注意到；俯瞰",
+      "coreImage": "视线直接从头顶扫过去，漏掉了脚底下本来很关键的一小块细节。",
+      "chunk": "easy to overlook / overlook a key detail",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "盯转化率时很容易漏看退款率的变化",
+        "sentence": "When everyone focuses on gross revenue, it's easy to ___ rising refund rates.",
+        "answer": "overlook"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I completely overlooked the service fee at the bottom of the ticket page.",
+          "zh": "我完全没注意到购票页最底下那一行服务费。",
+          "highlight": "completely overlooked"
+        },
+        "work": {
+          "en": "When everyone focuses on gross revenue, it's easy to overlook rising refund rates.",
+          "zh": "大家都盯着总流水时，很容易疏漏掉正在上升的退款率。",
+          "highlight": "easy to overlook"
+        },
+        "cet6": {
+          "en": "Many productivity studies overlook the hidden mental cost of frequent context switching.",
+          "zh": "许多效率研究忽视了频繁切换任务带来的隐性脑力消耗。",
+          "highlight": "overlook the hidden"
+        }
+      },
+      "cet6Tip": "辨析：overlook 是“不小心漏看”，ignore 是“故意无视”，neglect 是“长期疏忽不管”。"
+    },
+    {
+      "id": "advocate",
+      "word": "advocate",
+      "phonetic": "/ˈædvəkeɪt/",
+      "pos": "v. / n.",
+      "level": "L2",
+      "shortMeaning": "公开提倡；拥护者",
+      "coreImage": "站上台拿着话筒大声呼吁大家支持某种理念或做法（voc = 声音）。",
+      "chunk": "strongly advocate / an advocate for",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "越来越多城市规划师提倡建设步行友好街区",
+        "sentence": "Urban planners increasingly ___ designing walkable neighborhoods over wider highways.",
+        "answer": "advocate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'm a big advocate for taking a real lunch break away from your desk.",
+          "zh": "我特别提倡午休时真离开工位好好吃顿饭。",
+          "highlight": "a big advocate for"
+        },
+        "work": {
+          "en": "Our user research lead advocated simplifying the tutorial before adding any new modes.",
+          "zh": "我们的用研负责人主张先简化新手引导，再加任何新模式。",
+          "highlight": "advocated simplifying"
+        },
+        "cet6": {
+          "en": "Urban planners increasingly advocate designing walkable neighborhoods over wider highways.",
+          "zh": "城市规划师越来越提倡打造步行友好街区，而非一味拓宽公路。",
+          "highlight": "increasingly advocate"
+        }
+      },
+      "cet6Tip": "动词直接接名词或 doing（不加 for），名词才用 an advocate for/of；六级高频词。"
+    },
+    {
+      "id": "endorse",
+      "word": "endorse",
+      "phonetic": "/ɪnˈdɔːrs/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "公开背书认可；代言支持",
+      "coreImage": "像在支票背面签下自己的大名，用自身信誉为某个方案或产品站台。",
+      "chunk": "fully endorse / celebrity endorsement",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "两个核心部门负责人都已经为这个方案背书拍板了",
+        "sentence": "Both engineering and publishing leads have ___ the Q3 roadmap.",
+        "answer": "endorsed"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'd happily endorse this noise-canceling headphone—it saved my daily subway commute.",
+          "zh": "这款降噪耳机我真心实名推荐，简直救了我的日常地铁通勤。",
+          "highlight": "happily endorse"
+        },
+        "work": {
+          "en": "Both engineering and publishing leads have endorsed the Q3 roadmap.",
+          "zh": "研发和发行两位负责人都已经背书认可了三季度路线图。",
+          "highlight": "endorsed the Q3"
+        },
+        "cet6": {
+          "en": "Medical associations refused to endorse the supplement due to weak clinical evidence.",
+          "zh": "由于临床证据薄弱，医学协会拒绝为该保健品背书。",
+          "highlight": "refused to endorse"
+        }
+      },
+      "cet6Tip": "六级阅读高频支持类动词，同义词 back / support / approve of。"
+    },
+    {
+      "id": "controversial",
+      "word": "controversial",
+      "phonetic": "/ˌkɒntrəˈvɜːrʃl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "有争议的；引发激辩的",
+      "coreImage": "话题一抛出来，人群立刻劈成正反两派吵得不可开交。",
+      "chunk": "a controversial decision / spark controversy",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "把原免费道具改成月卡制，成了这版最有争议的改动",
+        "sentence": "Moving that feature behind a subscription became the most ___ change of the year.",
+        "answer": "controversial"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Whether pineapple belongs on pizza is still weirdly controversial among my friends.",
+          "zh": "披萨上该不该放菠萝，在我朋友之间到现在还是个莫名能吵起来的话题。",
+          "highlight": "weirdly controversial"
+        },
+        "work": {
+          "en": "Moving that feature behind a subscription became the most controversial change of the year.",
+          "zh": "把那个功能放到订阅付费墙后面，成了今年最具争议的改动。",
+          "highlight": "the most controversial"
+        },
+        "cet6": {
+          "en": "Congestion pricing proved controversial at first, though traffic fell sharply within months.",
+          "zh": "拥堵收费起初颇具争议，但几个月内车流就明显下降了。",
+          "highlight": "proved controversial"
+        }
+      },
+      "cet6Tip": "名词 controversy（争议）；六级议论文和听力辩论主题最高频形容词之一。"
+    },
+    {
+      "id": "undermine",
+      "word": "undermine",
+      "phonetic": "/ˌʌndərˈmaɪn/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "暗中削弱；动摇（信任/基础）",
+      "coreImage": "在城墙底下悄悄挖地道（under + mine），表面看着没事，根基却一点点被掏空。",
+      "chunk": "undermine trust / undermine credibility",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "朝令夕改的需求变动会悄悄消耗团队信任",
+        "sentence": "Constantly changing targets mid-sprint can quietly ___ team morale.",
+        "answer": "undermine"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Staying up late on weekends can undermine all the good sleep habits you built all week.",
+          "zh": "周末通宵熬夜会悄悄毁掉你周一到周五好不容易养起来的作息。",
+          "highlight": "can undermine"
+        },
+        "work": {
+          "en": "Constantly changing targets mid-sprint can quietly undermine team morale.",
+          "zh": "迭代跑到一半老是改目标，会悄无声息地动摇团队士气。",
+          "highlight": "quietly undermine"
+        },
+        "cet6": {
+          "en": "Clickbait headlines gradually undermine public trust in serious journalism.",
+          "zh": "标题党文章正逐步侵蚀公众对严肃新闻的信任。",
+          "highlight": "undermine public trust"
+        }
+      },
+      "cet6Tip": "六级破坏类核心词，专指“潜移默化地削弱/动摇（信任、权威、效果）”，作文必用！"
+    },
+    {
+      "id": "refute",
+      "word": "refute",
+      "phonetic": "/rɪˈfjuːt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "用证据驳倒；证伪",
+      "coreImage": "不是光嘴上说“我不同意”，而是甩出铁证把对方的论点直接击碎。",
+      "chunk": "refute a claim / refute with data",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "新实验数据直接推翻了那条流行十年的旧假说",
+        "sentence": "The new clinical trial firmly ___ the long-standing claim that the herb cured insomnia.",
+        "answer": "refuted"
+      },
+      "scenes": {
+        "daily": {
+          "en": "It's hard to refute my mom's logic when she brings out old photos as proof.",
+          "zh": "我妈一甩出老照片当铁证，她的逻辑我根本没法反驳。",
+          "highlight": "hard to refute"
+        },
+        "work": {
+          "en": "The cohort analysis refuted the assumption that cheaper bundles hurt overall revenue.",
+          "zh": "队列分析数据推翻了“低价礼包会拉低总营收”的假设。",
+          "highlight": "refuted the assumption"
+        },
+        "cet6": {
+          "en": "The new clinical trial firmly refuted the long-standing claim that the herb cured insomnia.",
+          "zh": "新的临床试验有力驳倒了那种草药能治失眠的长期说法。",
+          "highlight": "firmly refuted"
+        }
+      },
+      "cet6Tip": "辨析：deny 是嘴上否认（未必有证据），refute 是拿出证据证明对方是错的。"
+    },
+    {
+      "id": "plausible",
+      "word": "plausible",
+      "phonetic": "/ˈplɔːzəbl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "看似合理的；讲得通的",
+      "coreImage": "听上去有鼻子有眼、合乎逻辑，值得认真验证，但还不等于百分百坐实。",
+      "chunk": "a plausible explanation / sound plausible",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "这个解释听上去合情合理，我们跑个数据验证一下",
+        "sentence": "That's a ___ explanation for the spike, so let's verify it against server logs.",
+        "answer": "plausible"
+      },
+      "scenes": {
+        "daily": {
+          "en": "His excuse about a flat tire sounded plausible enough that nobody questioned him.",
+          "zh": "他拿爆胎当借口听着还挺合情合理，大伙也就没追问。",
+          "highlight": "sounded plausible"
+        },
+        "work": {
+          "en": "That's a plausible explanation for the spike, so let's verify it against server logs.",
+          "zh": "这对数据突增是个听着挺合理的解释，咱拿服务端日志验证一下。",
+          "highlight": "a plausible explanation"
+        },
+        "cet6": {
+          "en": "Scientists proposed several plausible scenarios for how ancient lakes dried up.",
+          "zh": "科学家针对远古湖泊如何干涸提出了几种合乎逻辑的推演情景。",
+          "highlight": "plausible scenarios"
+        }
+      },
+      "cet6Tip": "六级高频词，反义词 implausible（难以置信/牵强的）；比 reasonable 更带“推测合理性”。"
+    },
+    {
+      "id": "compelling",
+      "word": "compelling",
+      "phonetic": "/kəmˈpelɪŋ/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "极有说服力的；扣人心弦的",
+      "coreImage": "磁力太强，让你看完理由或故事就忍不住点头认同、移不开眼。",
+      "chunk": "a compelling case / compelling reason",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "如果找不到强有力的理由，先别急着重做整套架构",
+        "sentence": "Unless there's a ___ business reason, we shouldn't rewrite the billing system now.",
+        "answer": "compelling"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The documentary was so compelling that I stayed up an extra hour to finish it.",
+          "zh": "那部纪录片太抓人了，我硬是晚睡了一小时把它看完。",
+          "highlight": "so compelling"
+        },
+        "work": {
+          "en": "Unless there's a compelling business reason, we shouldn't rewrite the billing system now.",
+          "zh": "除非有极其充分的业务理由，否则我们现在不该重写计费系统。",
+          "highlight": "a compelling business reason"
+        },
+        "cet6": {
+          "en": "The authors present compelling evidence that green commuting reduces urban stress.",
+          "zh": "作者给出了极具说服力的证据，证明绿色通勤能降低城市压力。",
+          "highlight": "compelling evidence"
+        }
+      },
+      "cet6Tip": "外企提案最高级夸奖词：make a compelling case（论证极有分量）。"
+    },
+    {
+      "id": "reluctant",
+      "word": "reluctant",
+      "phonetic": "/rɪˈlʌktənt/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "不情愿的；犹豫勉强的",
+      "coreImage": "心里打鼓不想迈步，哪怕最后做了也是被推着勉勉强强去的。",
+      "chunk": "reluctant to do / understandably reluctant",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "老用户通常不太情愿换用一套全新界面",
+        "sentence": "Long-time users are often ___ to switch to a brand-new interface overnight.",
+        "answer": "reluctant"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I was reluctant to try cold showers at first, yet they really wake me up.",
+          "zh": "一开始我挺抗拒洗冷水澡的，但洗完确实提神。",
+          "highlight": "reluctant to try"
+        },
+        "work": {
+          "en": "Long-time users are often reluctant to switch to a brand-new interface overnight.",
+          "zh": "老用户往往不太情愿一夜之间切到一套完全陌生的界面。",
+          "highlight": "reluctant to switch"
+        },
+        "cet6": {
+          "en": "Small clinics remain reluctant to adopt expensive software without clear training support.",
+          "zh": "在缺乏明确培训支持的情况下，小型诊所仍不愿采用昂贵的软件。",
+          "highlight": "remain reluctant to"
+        }
+      },
+      "cet6Tip": "搭配 be reluctant to do；比 unwilling 更细腻，带“顾虑、迟疑、不太乐意”的画面。"
+    },
+    {
+      "id": "prevail",
+      "word": "prevail",
+      "phonetic": "/prɪˈveɪl/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "占上风；普遍盛行",
+      "coreImage": "几股力量博弈到最后，其中一种观点或风气稳稳压过其他成为主流。",
+      "chunk": "prevailing view / common sense prevailed",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "尽管争议不断，理性务实的声音最终还是占了上风",
+        "sentence": "After hours of heated debate, a more pragmatic view finally ___.",
+        "answer": "prevailed"
+      },
+      "scenes": {
+        "daily": {
+          "en": "We almost argued over which route to take, but common sense prevailed and we checked the map.",
+          "zh": "我们差点为走哪条路吵起来，好在理智占了上风，老老实实查了地图。",
+          "highlight": "common sense prevailed"
+        },
+        "work": {
+          "en": "The prevailing assumption in our industry is that video ads always beat static banners.",
+          "zh": "我们行业里普遍盛行的看法是视频广告总比静态横幅效果好。",
+          "highlight": "The prevailing assumption"
+        },
+        "cet6": {
+          "en": "After hours of heated debate, a more pragmatic view finally prevailed.",
+          "zh": "经过数小时激烈辩论，更务实的观点最终占了上风。",
+          "highlight": "finally prevailed"
+        }
+      },
+      "cet6Tip": "形容词 prevailing（普遍流行的，如 prevailing view 主流观点）和 prevalent（盛行的）都是六级核心词。"
+    },
+    {
+      "id": "assert",
+      "word": "assert",
+      "phonetic": "/əˈsɜːrt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "断言；坚定宣称；维护（权利）",
+      "coreImage": "语气笃定、掷地有声地抛出一个明确结论，态度比 claim 更强硬自信。",
+      "chunk": "assert that / assertive communication",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "作者在文章开头就斩钉截铁地断言创造力无法外包",
+        "sentence": "In the opening chapter, the author ___ that human judgment cannot be fully automated.",
+        "answer": "asserts"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Learning to assert your boundaries politely makes friendships much healthier.",
+          "zh": "学会礼貌而坚定地表达个人边界，会让友情健康得多。",
+          "highlight": "assert your boundaries"
+        },
+        "work": {
+          "en": "The vendor asserted that their tool was 99% accurate, so we asked for a live demo.",
+          "zh": "供应商笃定宣称他们工具准确率达 99%，于是我们要求现场演示验证。",
+          "highlight": "asserted that"
+        },
+        "cet6": {
+          "en": "In the opening chapter, the author asserts that human judgment cannot be fully automated.",
+          "zh": "作者在开篇就断言，人类判断力无法被完全自动化。",
+          "highlight": "the author asserts"
+        }
+      },
+      "cet6Tip": "声称梯度：claim（声称，未必真）< assert（强硬断言）< maintain（一贯坚持）；形容词 assertive（坚定自信的）。"
+    },
+    {
+      "id": "condemn",
+      "word": "condemn",
+      "phonetic": "/kənˈdem/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "强烈谴责；严厉批评",
+      "coreImage": "站在道德或原则高地上毫不留情地痛批，语气远重于普通抱怨。",
+      "chunk": "widely condemned / condemn the practice",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "消费者组织强烈谴责这种隐蔽的自动扣费套路",
+        "sentence": "Consumer groups strongly ___ the hidden auto-renewal fees as misleading.",
+        "answer": "condemned"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Fans quickly condemned the scalpers who resold concert tickets at five times the price.",
+          "zh": "歌迷们立刻严厉谴责那些五倍倒卖演唱会门票的黄牛。",
+          "highlight": "quickly condemned"
+        },
+        "work": {
+          "en": "Players rightly condemned the pay-to-win update, forcing the studio to roll it back.",
+          "zh": "玩家们理所当然地痛批那个氪金变强更新，迫使工作室回滚了版本。",
+          "highlight": "rightly condemned"
+        },
+        "cet6": {
+          "en": "Consumer groups strongly condemned the hidden auto-renewal fees as misleading.",
+          "zh": "消费者组织强烈谴责隐蔽的自动续费条款存在误导性。",
+          "highlight": "strongly condemned"
+        }
+      },
+      "cet6Tip": "注意末尾 n 不发音 /kənˈdem/；六级阅读批判类高频词，同义词 denounce / criticize sharply。"
+    },
+    {
+      "id": "objective",
+      "word": "objective",
+      "phonetic": "/əbˈdʒektɪv/",
+      "pos": "adj. / n.",
+      "level": "L2",
+      "shortMeaning": "客观中立的；核心目标（名词）",
+      "coreImage": "双义一体：抛开情绪像相机一样如实记录（客观）；瞄准镜锁定的那个靶心（目标）。",
+      "chunk": "stay objective / primary objective",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "复盘会要尽量保持客观，对事不对人",
+        "sentence": "Let's stay ___ during the review and look closely at the event timeline.",
+        "answer": "objective"
+      },
+      "scenes": {
+        "daily": {
+          "en": "It's hard to stay completely objective when giving advice to your own family.",
+          "zh": "给自家亲戚提建议时，很难做到完全客观抽离。",
+          "highlight": "completely objective"
+        },
+        "work": {
+          "en": "Let's stay objective during the review and look closely at the event timeline.",
+          "zh": "复盘时咱们保持客观，仔细看事件时间线本身。",
+          "highlight": "stay objective"
+        },
+        "cet6": {
+          "en": "The primary objective of the pilot program is to cut rural delivery times in half.",
+          "zh": "该试点项目的首要目标是将乡村配送时间缩短一半。",
+          "highlight": "The primary objective"
+        }
+      },
+      "cet6Tip": "反义词 subjective（主观的）；六级阅读作者态度题常客，名词 objective = goal（OKR 里的 O）。"
+    }
+  ]
+}

@@ -1,0 +1,826 @@
+{
+  "theme": {
+    "id": "tradeoffs",
+    "title": "决策权衡与优先级",
+    "subtitle": "方案取舍、暂缓推进、判断划不划算",
+    "order": 3
+  },
+  "words": [
+    {
+      "id": "trade-off",
+      "word": "trade-off",
+      "phonetic": "/ˈtreɪd ɒf/",
+      "pos": "n.",
+      "level": "L1",
+      "shortMeaning": "权衡；有得有失的取舍",
+      "coreImage": "天平两端不能同时往上翘，想多拿速度就得适当让出一点完美度。",
+      "chunk": "a trade-off between A and B / it comes down to a trade-off",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "本质上这是上线速度和画面精度之间的权衡",
+        "sentence": "It really comes down to a ___ between launch speed and visual polish.",
+        "answer": "trade-off"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Living near the subway is a trade-off: shorter commute, higher rent.",
+          "zh": "住地铁口就是个取舍：通勤短了，房租贵了。",
+          "highlight": "a trade-off"
+        },
+        "work": {
+          "en": "It really comes down to a trade-off between launch speed and visual polish.",
+          "zh": "归根结底，这是上线速度和视觉打磨之间的权衡。",
+          "highlight": "a trade-off between"
+        },
+        "cet6": {
+          "en": "Policymakers often face a tough trade-off between short-term growth and environmental protection.",
+          "zh": "决策者常常面临短期增长与环境保护之间的艰难权衡。",
+          "highlight": "a tough trade-off"
+        }
+      },
+      "cet6Tip": "职场面试、MBA 观点题和六级议论文三杀核心词，比 balance 更能点出“牺牲一方换另一方”。"
+    },
+    {
+      "id": "prioritize",
+      "word": "prioritize",
+      "phonetic": "/praɪˈɒrətaɪz/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "排优先级；把…放第一位",
+      "coreImage": "桌上堆了十件事，你果断挑出最关键的两件摆在最上面先干。",
+      "chunk": "prioritize stability over / need to prioritize",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "这周人手紧，必须优先保主线版本稳定",
+        "sentence": "With tight bandwidth this week, we have to ___ stability over new features.",
+        "answer": "prioritize"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'm trying to prioritize sleep this month instead of scrolling until midnight.",
+          "zh": "这个月我打算把睡觉放第一位，不再熬到半夜刷手机了。",
+          "highlight": "prioritize sleep"
+        },
+        "work": {
+          "en": "With tight bandwidth this week, we have to prioritize stability over new features.",
+          "zh": "这周人手紧，我们必须把稳定性排在新功能前面。",
+          "highlight": "prioritize stability over"
+        },
+        "cet6": {
+          "en": "Cities must prioritize public transit investments if they hope to curb emissions.",
+          "zh": "城市若想遏制碳排放，就必须优先投入公共交通建设。",
+          "highlight": "prioritize public transit"
+        }
+      },
+      "cet6Tip": "搭配 prioritize A over B（优先选 A 而非 B）；名词 priority（top priority 头等大事）。"
+    },
+    {
+      "id": "weigh",
+      "word": "weigh",
+      "phonetic": "/weɪ/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "权衡；掂量轻重",
+      "coreImage": "把利弊分别放进秤盘里掂一掂分量，看哪边更沉。",
+      "chunk": "weigh the pros and cons / weigh our options",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "换工作前得认真权衡一下利弊",
+        "sentence": "Before accepting the offer, take a weekend to ___ the pros and cons carefully.",
+        "answer": "weigh"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Before accepting the offer, take a weekend to weigh the pros and cons carefully.",
+          "zh": "接这个 offer 之前，花个周末把利弊仔细掂量一下。",
+          "highlight": "weigh the pros and cons"
+        },
+        "work": {
+          "en": "We're still weighing whether to build the analytics tool in-house or buy one.",
+          "zh": "我们还在权衡这个数据分析工具是自研还是直接采购。",
+          "highlight": "weighing whether to"
+        },
+        "cet6": {
+          "en": "Consumers increasingly weigh brand ethics alongside price when making purchases.",
+          "zh": "消费者在购物时，越来越倾向于将品牌伦理与价格放在一起权衡。",
+          "highlight": "weigh brand ethics"
+        }
+      },
+      "cet6Tip": "熟词僻义重点：不只是“称体重”；短语 weigh in（发表意见/参与讨论）在外企会议也高频。"
+    },
+    {
+      "id": "lean-toward",
+      "word": "lean toward",
+      "phonetic": "/liːn təˈwɔːrd/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "倾向于选择",
+      "coreImage": "还没彻底拍板，但身体重心已经明显歪向其中那个选项了。",
+      "chunk": "I'd lean toward / leaning toward option B",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "考虑到排期，我目前更倾向方案 B",
+        "sentence": "Given our tight timeline, I'd ___ the lighter prototype first.",
+        "answer": "lean toward"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'm leaning toward taking the high-speed train rather than flying—less hassle.",
+          "zh": "我更倾向坐高铁而不是坐飞机，省心点。",
+          "highlight": "leaning toward"
+        },
+        "work": {
+          "en": "Given our tight timeline, I'd lean toward the lighter prototype first.",
+          "zh": "考虑到排期紧，我倾向于先做更轻量的原型。",
+          "highlight": "lean toward"
+        },
+        "cet6": {
+          "en": "Recent polls show younger voters leaning toward candidates who focus on housing reform.",
+          "zh": "近期民调显示，年轻选民更倾向于关注住房改革的候选人。",
+          "highlight": "leaning toward"
+        }
+      },
+      "cet6Tip": "表达个人建议时比 I choose 更留有讨论余地，非常符合外企沟通分寸感。"
+    },
+    {
+      "id": "compromise",
+      "word": "compromise",
+      "phonetic": "/ˈkɒmprəmaɪz/",
+      "pos": "n. / v.",
+      "level": "L1",
+      "shortMeaning": "妥协折中；损害（底线/安全）",
+      "coreImage": "双刃意象：双方各退一步达成折中；或者为了快而让安全/质量打了折扣。",
+      "chunk": "reach a compromise / without compromising quality",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "降本可以，但绝不能以牺牲核心体验为代价",
+        "sentence": "We can trim secondary art assets without ___ core combat feel.",
+        "answer": "compromising"
+      },
+      "scenes": {
+        "daily": {
+          "en": "He wanted beach weather and I wanted mountains, so we compromised on a coastal town.",
+          "zh": "他想看海我想爬山，最后我们折中选了个靠山的海滨小镇。",
+          "highlight": "compromised on"
+        },
+        "work": {
+          "en": "We can trim secondary art assets without compromising core combat feel.",
+          "zh": "我们可以砍掉次要美术资源，同时不牺牲核心战斗手感。",
+          "highlight": "without compromising"
+        },
+        "cet6": {
+          "en": "Weak password habits can easily compromise sensitive personal records.",
+          "zh": "薄弱的密码习惯很容易危及敏感的个人数据安全。",
+          "highlight": "compromise sensitive"
+        }
+      },
+      "cet6Tip": "六级超爱考第二义“危及、损害（安全/信誉/质量）”，记住 without compromising... 句型！"
+    },
+    {
+      "id": "hold-off",
+      "word": "hold off",
+      "phonetic": "/hoʊld ɒf/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "暂缓；先按兵不动",
+      "coreImage": "手抬起来先按住按钮不按下，等时机成熟或信息齐了再动手。",
+      "chunk": "hold off on / hold off until",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "等灰度数据出来前，我们先暂缓扩大买量预算",
+        "sentence": "Let's ___ on scaling ad spend until we see the seven-day retention numbers.",
+        "answer": "hold off"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'm going to hold off on buying a new laptop until the fall sale.",
+          "zh": "我打算先忍忍不买新电脑，等秋季大促再下手。",
+          "highlight": "hold off on"
+        },
+        "work": {
+          "en": "Let's hold off on scaling ad spend until we see the seven-day retention numbers.",
+          "zh": "在看到七日留存数据之前，我们先暂缓放大广告投放预算。",
+          "highlight": "hold off on"
+        },
+        "cet6": {
+          "en": "Many homebuyers chose to hold off until interest rates showed clearer signs of falling.",
+          "zh": "许多购房者选择暂时观望，直到利率出现更明显的下降信号。",
+          "highlight": "hold off until"
+        }
+      },
+      "cet6Tip": "比 delay / postpone 更地道自然，固定接介词 on + 动名词（hold off on doing）。"
+    },
+    {
+      "id": "commit",
+      "word": "commit",
+      "phonetic": "/kəˈmɪt/",
+      "pos": "v.",
+      "level": "L1",
+      "shortMeaning": "正式承诺；投入（资源/时间）",
+      "coreImage": "把筹码真正推到牌桌中间，签字画押认真投入，不再骑墙观望。",
+      "chunk": "commit to a deadline / commit resources",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "评估完工作量之前，先别轻易承诺上线日期",
+        "sentence": "Don't ___ to a hard launch date until engineering finishes sizing the task.",
+        "answer": "commit"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I can't commit to dinner on Friday yet—let me check my work schedule first.",
+          "zh": "周五晚饭我这会儿还不敢把话说死，我先看下排班。",
+          "highlight": "commit to dinner"
+        },
+        "work": {
+          "en": "Don't commit to a hard launch date until engineering finishes sizing the task.",
+          "zh": "在研发评估完工作量前，别轻易拍板硬性的上线日期。",
+          "highlight": "commit to"
+        },
+        "cet6": {
+          "en": "Over thirty countries committed to cutting plastic packaging by half within a decade.",
+          "zh": "超过三十个国家承诺在十年内将塑料包装减半。",
+          "highlight": "committed to cutting"
+        }
+      },
+      "cet6Tip": "注意 commit to 的 to 是介词，后面接动词 -ing；职场别只会说 promise。"
+    },
+    {
+      "id": "stick-to",
+      "word": "stick to",
+      "phonetic": "/stɪk tuː/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "坚持；严格遵守不跑偏",
+      "coreImage": "像强力胶一样死死粘在既定计划或原则上，不被中途杂念带跑。",
+      "chunk": "stick to the plan / stick to a budget",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "每天只练 30 分钟反而比猛学 3 小时更容易坚持",
+        "sentence": "A simple 30-minute routine is much easier to ___ than an ambitious three-hour plan.",
+        "answer": "stick to"
+      },
+      "scenes": {
+        "daily": {
+          "en": "A simple 30-minute routine is much easier to stick to than an ambitious three-hour plan.",
+          "zh": "简单的每日 30 分钟流程，比宏大的三小时计划容易坚持多了。",
+          "highlight": "stick to"
+        },
+        "work": {
+          "en": "Let's stick to the agenda so we can finish the sync on time.",
+          "zh": "咱们紧扣议程聊，好准点结束同步会。",
+          "highlight": "stick to the agenda"
+        },
+        "cet6": {
+          "en": "Studies show people are more likely to stick to new habits when they track small wins.",
+          "zh": "研究表明，当人们记录微小进步时，更有可能坚持新习惯。",
+          "highlight": "stick to new habits"
+        }
+      },
+      "cet6Tip": "六级常与 adhere to（正式书面语）互换；口语里 stick to 远比 insist on 自然。"
+    },
+    {
+      "id": "cut-back",
+      "word": "cut back",
+      "phonetic": "/kʌt bæk/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "削减；缩减开销或用量",
+      "coreImage": "拿剪刀把长得太茂盛的枝条往回剪短一截，主动收紧用量。",
+      "chunk": "cut back on / cut back spending",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "最近打算少喝点含糖饮料",
+        "sentence": "I'm trying to ___ on sugary drinks and switch to sparkling water.",
+        "answer": "cut back"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'm trying to cut back on sugary drinks and switch to sparkling water.",
+          "zh": "我最近在尽量少喝含糖饮料，改喝气泡水。",
+          "highlight": "cut back on"
+        },
+        "work": {
+          "en": "We cut back on low-ROI channels and shifted that budget to creator partnerships.",
+          "zh": "我们削减了低回报渠道的投放，把预算转去了达人合作。",
+          "highlight": "cut back on"
+        },
+        "cet6": {
+          "en": "When inflation rises, households typically cut back on dining out and travel first.",
+          "zh": "通胀上升时，家庭通常会最先削减外出就餐和旅行开支。",
+          "highlight": "cut back on"
+        }
+      },
+      "cet6Tip": "固定搭配 cut back on sth.；六级阅读常替换 reduce / scale down。"
+    },
+    {
+      "id": "pay-off",
+      "word": "pay off",
+      "phonetic": "/peɪ ɒf/",
+      "pos": "phr. v.",
+      "level": "L1",
+      "shortMeaning": "得到回报；值回投入",
+      "coreImage": "前期埋头浇水施肥没动静，到了收获季终于结出实打实的果子。",
+      "chunk": "finally paid off / pay off in the long run",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "前期花时间打磨教程，最后在留存上见了回报",
+        "sentence": "Spending an extra week polishing the tutorial really ___ in higher retention.",
+        "answer": "paid off"
+      },
+      "scenes": {
+        "daily": {
+          "en": "All those early morning runs finally paid off when I finished the 10K easily.",
+          "zh": "那些早起晨跑的坚持终于见回报了，十公里跑下来挺轻松。",
+          "highlight": "finally paid off"
+        },
+        "work": {
+          "en": "Spending an extra week polishing the tutorial really paid off in higher retention.",
+          "zh": "多花一周打磨新手引导，最终在更高的留存上得到了实打实的回报。",
+          "highlight": "really paid off"
+        },
+        "cet6": {
+          "en": "Investments in basic scientific research often take decades to pay off commercially.",
+          "zh": "对基础科学研究的投入往往需要数十年才能在商业上产生回报。",
+          "highlight": "pay off commercially"
+        }
+      },
+      "cet6Tip": "另一个日常义是“还清债务”（pay off a loan），两种用法都很常见。"
+    },
+    {
+      "id": "make-sense",
+      "word": "make sense",
+      "phonetic": "/meɪk sens/",
+      "pos": "phr.",
+      "level": "L1",
+      "shortMeaning": "有道理；合乎情理；划算",
+      "coreImage": "拼图咔哒一声严丝合缝，听上去顺理成章、想得通。",
+      "chunk": "makes total sense / make sense to do",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "从投入产出看，先跑个小规模测试更合理",
+        "sentence": "Does it ___ to run a small pilot before committing the full budget?",
+        "answer": "make sense"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Oh, now it makes sense why the café was empty—they changed their opening hours.",
+          "zh": "哦，难怪咖啡馆里没人呢，原来他们改营业时间了。",
+          "highlight": "makes sense"
+        },
+        "work": {
+          "en": "Does it make sense to run a small pilot before committing the full budget?",
+          "zh": "在投入全部预算前先跑个小规模试点，这样合理吗？",
+          "highlight": "make sense to"
+        },
+        "cet6": {
+          "en": "From an economic standpoint, it makes little sense to build stadiums that sit empty most of the year.",
+          "zh": "从经济角度看，建一座一年大部分时间闲置的体育场并不划算。",
+          "highlight": "makes little sense"
+        }
+      },
+      "cet6Tip": "口语万能回应：Makes sense（有道理，我懂了）；make sense of 则是“弄懂（复杂事物）”。"
+    },
+    {
+      "id": "rule-of-thumb",
+      "word": "rule of thumb",
+      "phonetic": "/ˌruːl əv ˈθʌm/",
+      "pos": "n. phr.",
+      "level": "L1",
+      "shortMeaning": "经验法则；粗略实用标准",
+      "coreImage": "不用拿尺子精确量，伸出大拇指一比划就能快速估算的实用经验。",
+      "chunk": "as a rule of thumb / a good rule of thumb",
+      "cloze": {
+        "scene": "daily",
+        "promptZh": "按经验法则，至少留出三个月生活费当应急金",
+        "sentence": "As a ___, try to keep at least three months of living expenses in cash.",
+        "answer": "rule of thumb"
+      },
+      "scenes": {
+        "daily": {
+          "en": "As a rule of thumb, try to keep at least three months of living expenses in cash.",
+          "zh": "按经验法则，手头尽量留出至少三个月生活费的现金。",
+          "highlight": "As a rule of thumb"
+        },
+        "work": {
+          "en": "A good rule of thumb for presentations is one key takeaway per slide.",
+          "zh": "做演示文稿的一个实用经验法则是：每页只讲一个核心结论。",
+          "highlight": "A good rule of thumb"
+        },
+        "cet6": {
+          "en": "While a rule of thumb speeds up daily decisions, complex financial risks require exact models.",
+          "zh": "尽管经验法则能加快日常决策，但复杂的金融风险仍需精确模型。",
+          "highlight": "a rule of thumb"
+        }
+      },
+      "cet6Tip": "不要直译成“拇指规则”；六级听力访谈里出现频率很高，指“实用经验标准”。"
+    },
+    {
+      "id": "feasible",
+      "word": "feasible",
+      "phonetic": "/ˈfiːzəbl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "可行的；行得通的",
+      "coreImage": "不只停在纸面空想，算完时间、钱和技术条件后真能落地干成。",
+      "chunk": "technically feasible / economically feasible",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "两周内把这套原型做出来，技术上可行吗",
+        "sentence": "Is it technically ___ to ship a working prototype in two weeks?",
+        "answer": "feasible"
+      },
+      "scenes": {
+        "daily": {
+          "en": "A day trip there isn't really feasible without renting a car.",
+          "zh": "不租车的话，去那儿当天往返其实不太可行。",
+          "highlight": "really feasible"
+        },
+        "work": {
+          "en": "Is it technically feasible to ship a working prototype in two weeks?",
+          "zh": "两周内交付一个可运行的原型，技术上可行吗？",
+          "highlight": "technically feasible"
+        },
+        "cet6": {
+          "en": "Cheaper battery storage is finally making solar power economically feasible for rural towns.",
+          "zh": "更便宜的电池储能终于让太阳能在乡村城镇具备了经济可行性。",
+          "highlight": "economically feasible"
+        }
+      },
+      "cet6Tip": "职场与六级高分词，替代 possible / workable；名词 feasibility（可行性）。"
+    },
+    {
+      "id": "viable",
+      "word": "viable",
+      "phonetic": "/ˈvaɪəbl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "切实可行的；能长期存活运转的",
+      "coreImage": "源自生命力（vita），指一个方案不仅能启动，还能在现实中长久活下去。",
+      "chunk": "a viable alternative / commercially viable",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "如果不解决获客成本，这个模式就很难长期跑通",
+        "sentence": "Without lower acquisition costs, the subscription model won't stay commercially ___.",
+        "answer": "viable"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Cycling to work became a viable option once the city built protected bike lanes.",
+          "zh": "城市修好独立自行车道后，骑车上班成了个切实可行的选择。",
+          "highlight": "a viable option"
+        },
+        "work": {
+          "en": "Without lower acquisition costs, the subscription model won't stay commercially viable.",
+          "zh": "如果降不下获客成本，这个订阅模式在商业上就很难持续跑通。",
+          "highlight": "commercially viable"
+        },
+        "cet6": {
+          "en": "Researchers are racing to develop a viable alternative to single-use food plastics.",
+          "zh": "研究人员正加紧研发一次性食品塑料的可行替代品。",
+          "highlight": "a viable alternative"
+        }
+      },
+      "cet6Tip": "微差：feasible 偏“条件允许能不能做”，viable 偏“做出来后能不能长期活下去”（MVP 里的 V 就是它）。"
+    },
+    {
+      "id": "inevitable",
+      "word": "inevitable",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "不可避免的；必然发生的",
+      "coreImage": "大势所趋，怎么绕都躲不开，迟早一定会撞上。",
+      "chunk": "almost inevitable / an inevitable result",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "快速迭代时出点小摩擦在所难免",
+        "sentence": "Some friction is ___ when two teams merge their workflows for the first time.",
+        "answer": "inevitable"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Getting caught in the rain feels inevitable the one day you forget an umbrella.",
+          "zh": "偏偏忘带伞的那天肯定会淋雨，简直像逃不掉的定律。",
+          "highlight": "feels inevitable"
+        },
+        "work": {
+          "en": "Some friction is inevitable when two teams merge their workflows for the first time.",
+          "zh": "两个团队第一次合并工作流时，出点摩擦是在所难免的。",
+          "highlight": "friction is inevitable"
+        },
+        "cet6": {
+          "en": "Many analysts view automation of routine clerical work as an inevitable trend.",
+          "zh": "许多分析人士认为，常规文职工作的自动化是不可避免的趋势。",
+          "highlight": "an inevitable trend"
+        }
+      },
+      "cet6Tip": "六级阅读与写作高频词，同义替换 unavoidable / bound to happen。"
+    },
+    {
+      "id": "pragmatic",
+      "word": "pragmatic",
+      "phonetic": "/præɡˈmætɪk/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "务实的；重实际效果的",
+      "coreImage": "不纠结理想化的完美理论，看当前手里有什么条件，选最管用的干法。",
+      "chunk": "a pragmatic approach / stay pragmatic",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "我们先采取务实做法，用现成组件把核心闭环跑出来",
+        "sentence": "Let's take a ___ approach and use off-the-shelf components for the first release.",
+        "answer": "pragmatic"
+      },
+      "scenes": {
+        "daily": {
+          "en": "She's very pragmatic about travel—comfortable shoes matter more than fancy outfits.",
+          "zh": "她出门旅游特别务实，鞋舒服比穿得花哨重要多了。",
+          "highlight": "very pragmatic"
+        },
+        "work": {
+          "en": "Let's take a pragmatic approach and use off-the-shelf components for the first release.",
+          "zh": "我们采取务实一点的做法，第一版先用现成组件跑起来。",
+          "highlight": "a pragmatic approach"
+        },
+        "cet6": {
+          "en": "The committee proposed a pragmatic compromise that both industry leaders and unions could accept.",
+          "zh": "委员会提出了一项务实的折中方案，行业领袖和工会都能接受。",
+          "highlight": "a pragmatic compromise"
+        }
+      },
+      "cet6Tip": "比 practical 更有“权衡现实、不教条”的格局感，外企和管理类语境非常加分。"
+    },
+    {
+      "id": "arbitrary",
+      "word": "arbitrary",
+      "phonetic": "/ˈɑːrbətreri/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "武断的；拍脑袋随意的",
+      "coreImage": "没有依据和标准，全凭个人一时兴起拍脑袋定出来的。",
+      "chunk": "an arbitrary deadline / seem arbitrary",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "这个截止日期听起来有点拍脑袋，得说明背后依据",
+        "sentence": "The Friday deadline felt ___ until leadership explained the partner event tie-in.",
+        "answer": "arbitrary"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Some gym cancellation rules feel completely arbitrary and designed to annoy members.",
+          "zh": "有些健身房的退卡规定完全像拍脑袋定的，纯粹折腾会员。",
+          "highlight": "completely arbitrary"
+        },
+        "work": {
+          "en": "The Friday deadline felt arbitrary until leadership explained the partner event tie-in.",
+          "zh": "在管理层解释要配合合作方活动之前，周五这个截止日看着挺拍脑袋的。",
+          "highlight": "felt arbitrary"
+        },
+        "cet6": {
+          "en": "Critics argued that the age cutoff was arbitrary and ignored individual readiness.",
+          "zh": "批评者认为，这根年龄一刀切红线过于武断，忽视了个体准备度。",
+          "highlight": "was arbitrary"
+        }
+      },
+      "cet6Tip": "六级高频态度词，带明显批评色彩，表“毫无章法、随意武断”，反义词 systematic / well-founded。"
+    },
+    {
+      "id": "justify",
+      "word": "justify",
+      "phonetic": "/ˈdʒʌstɪfaɪ/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "证明…合理；为…提供正当理由",
+      "coreImage": "拿出硬证据把账算平，证明这笔投入或这个决定站得住脚。",
+      "chunk": "justify the cost / hard to justify",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "留存提升幅度太小，撑不起这笔额外成本",
+        "sentence": "A 1% lift isn't enough to ___ doubling our monthly server costs.",
+        "answer": "justify"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I use this ergonomic chair eight hours a day, so it's easy to justify the price.",
+          "zh": "这把人体工学椅我每天坐八小时，所以这价格完全值回票价说得过去。",
+          "highlight": "justify the price"
+        },
+        "work": {
+          "en": "A 1% lift isn't enough to justify doubling our monthly server costs.",
+          "zh": "1% 的提升不足以证明把每月服务器成本翻倍是合理的。",
+          "highlight": "justify doubling"
+        },
+        "cet6": {
+          "en": "Advocates argue that cleaner air easily justifies the upfront cost of electric buses.",
+          "zh": "支持者认为，更洁净的空气足以证明电动公交前期投入的合理性。",
+          "highlight": "justifies the upfront cost"
+        }
+      },
+      "cet6Tip": "ROI 讨论和六级议论文核心动词；注意不是“仅仅”，和 just（公正）同源。"
+    },
+    {
+      "id": "allocate",
+      "word": "allocate",
+      "phonetic": "/ˈæləkeɪt/",
+      "pos": "v.",
+      "level": "L2",
+      "shortMeaning": "分配（预算、时间、人手）",
+      "coreImage": "把有限的蛋糕提前按比例切块，精准分给最该拿到资源的项目。",
+      "chunk": "allocate budget / allocate time to",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "今年把 30% 的营销预算分给海外达人合作",
+        "sentence": "We decided to ___ 30% of our launch budget to overseas creator campaigns.",
+        "answer": "allocate"
+      },
+      "scenes": {
+        "daily": {
+          "en": "If you allocate just twenty minutes every evening, you'll finish the book in two weeks.",
+          "zh": "只要每天晚上拨出二十分钟，两周就能看完这本书。",
+          "highlight": "allocate just twenty minutes"
+        },
+        "work": {
+          "en": "We decided to allocate 30% of our launch budget to overseas creator campaigns.",
+          "zh": "我们决定把首发预算的 30% 分配给海外达人推广活动。",
+          "highlight": "allocate 30%"
+        },
+        "cet6": {
+          "en": "Local governments must decide how to allocate limited funding between schools and roads.",
+          "zh": "地方政府必须决定如何在学校和道路之间分配有限资金。",
+          "highlight": "allocate limited funding"
+        }
+      },
+      "cet6Tip": "搭配 allocate sth. to sth.；比 spend / give 更具资源统筹感，六级经济类阅读常客。"
+    },
+    {
+      "id": "criteria",
+      "word": "criteria",
+      "phonetic": "/kraɪˈtɪriə/",
+      "pos": "n. (pl.)",
+      "level": "L2",
+      "shortMeaning": "评判标准；准绳",
+      "coreImage": "挂在门口的一把把标尺，符合哪几条才能放行过关。",
+      "chunk": "meet the criteria / evaluation criteria",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "动手做之前，先把验收标准对齐清楚",
+        "sentence": "Let's agree on the acceptance ___ before we start building the prototype.",
+        "answer": "criteria"
+      },
+      "scenes": {
+        "daily": {
+          "en": "My main criteria for an apartment are quiet neighbors and good natural light.",
+          "zh": "我挑房子的主要标准就是邻居安静、采光好。",
+          "highlight": "main criteria"
+        },
+        "work": {
+          "en": "Let's agree on the acceptance criteria before we start building the prototype.",
+          "zh": "动手做原型之前，我们先把验收标准定下来。",
+          "highlight": "acceptance criteria"
+        },
+        "cet6": {
+          "en": "Scholarship committees evaluate applicants using clear academic and community service criteria.",
+          "zh": "奖学金委员会依据明确的学业和社区服务标准评估申请者。",
+          "highlight": "clear ... criteria"
+        }
+      },
+      "cet6Tip": "易错语法点：criteria 是复数（单数是 criterion），别写成 criterias。"
+    },
+    {
+      "id": "substantial",
+      "word": "substantial",
+      "phonetic": "/səbˈstænʃl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "可观的；实质性的",
+      "coreImage": "分量沉甸甸、摸得着真料，绝不是微不足道的一丁点。",
+      "chunk": "a substantial improvement / substantial savings",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "这项改动带来了可观的能耗下降",
+        "sentence": "Upgrading the old cooling system resulted in a ___ drop in energy use.",
+        "answer": "substantial"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Cooking at home four nights a week led to substantial savings on my food bill.",
+          "zh": "每周在家做四顿晚饭，伙食费实打实省了一大笔。",
+          "highlight": "substantial savings"
+        },
+        "work": {
+          "en": "The revamped onboarding flow drove a substantial jump in day-seven retention.",
+          "zh": "改版后的新手流程带动七日留存实现了可观跃升。",
+          "highlight": "a substantial jump"
+        },
+        "cet6": {
+          "en": "Upgrading the old cooling system resulted in a substantial drop in energy use.",
+          "zh": "升级老旧制冷系统带来了可观的能耗下降。",
+          "highlight": "a substantial drop"
+        }
+      },
+      "cet6Tip": "六级高频替换 big / large / significant；副词 substantially（大幅度地）。"
+    },
+    {
+      "id": "marginal",
+      "word": "marginal",
+      "phonetic": "/ˈmɑːrdʒɪnl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "微小的；边缘的；边际的",
+      "coreImage": "贴在纸页最边上那一窄条空白，分量很小、影响微弱。",
+      "chunk": "marginal gains / marginal cost",
+      "cloze": {
+        "scene": "work",
+        "promptZh": "再多花两周抠细节，带来的收益提升非常微小",
+        "sentence": "Spending another two weeks tweaking animations would only bring ___ gains.",
+        "answer": "marginal"
+      },
+      "scenes": {
+        "daily": {
+          "en": "The newer phone model is much pricier, yet the camera upgrade feels marginal.",
+          "zh": "新款手机贵了不少，但相机升级幅度微乎其微。",
+          "highlight": "feels marginal"
+        },
+        "work": {
+          "en": "Spending another two weeks tweaking animations would only bring marginal gains.",
+          "zh": "再花两周抠动画细节，带来的收益提升已经很微小了。",
+          "highlight": "marginal gains"
+        },
+        "cet6": {
+          "en": "Once digital software is built, the marginal cost of serving one extra user is near zero.",
+          "zh": "软件一旦建成，多服务一名用户的边际成本几乎为零。",
+          "highlight": "the marginal cost"
+        }
+      },
+      "cet6Tip": "商业与六级阅读双高频词，反义词 substantial；词根 margin（页边/利润率/余地）。"
+    },
+    {
+      "id": "optimal",
+      "word": "optimal",
+      "phonetic": "/ˈɒptɪməl/",
+      "pos": "adj.",
+      "level": "L2",
+      "shortMeaning": "最优的；最理想的",
+      "coreImage": "在所有现实限制条件下，算出来综合表现最好的那个黄金平衡点。",
+      "chunk": "the optimal balance / under optimal conditions",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "研究表明七到八小时是多数成年人的最佳睡眠时长",
+        "sentence": "Sleep studies suggest seven to eight hours is the ___ range for most adults.",
+        "answer": "optimal"
+      },
+      "scenes": {
+        "daily": {
+          "en": "Early October is the optimal time to visit Beijing—cool air and clear skies.",
+          "zh": "十月初是来北京玩的最理想时段，天高气爽。",
+          "highlight": "the optimal time"
+        },
+        "work": {
+          "en": "We ran an A/B test to find the optimal price point for the starter bundle.",
+          "zh": "我们跑了 A/B 测试，来找新手礼包的最优定价点。",
+          "highlight": "the optimal price point"
+        },
+        "cet6": {
+          "en": "Sleep studies suggest seven to eight hours is the optimal range for most adults.",
+          "zh": "睡眠研究表明，七到八小时对多数成年人来说是最佳区间。",
+          "highlight": "the optimal range"
+        }
+      },
+      "cet6Tip": "比 best 更显理性精准；动词 optimize（优化）同样是职场与六级超高频词。"
+    },
+    {
+      "id": "dilemma",
+      "word": "dilemma",
+      "phonetic": "/dɪˈlemə/",
+      "pos": "n.",
+      "level": "L2",
+      "shortMeaning": "两难困境",
+      "coreImage": "站在岔路口，往左往右各自都有绕不开的痛点，选哪边都纠结。",
+      "chunk": "face a dilemma / an ethical dilemma",
+      "cloze": {
+        "scene": "cet6",
+        "promptZh": "免费产品普遍面临盈利和体验之间的两难困境",
+        "sentence": "Free platforms face a classic ___: show more ads or risk losing active users.",
+        "answer": "dilemma"
+      },
+      "scenes": {
+        "daily": {
+          "en": "I'm in a bit of a dilemma—two close friends scheduled their weddings on the same day.",
+          "zh": "我有点左右为难，两个好朋友居然把婚礼定在同一天了。",
+          "highlight": "in a bit of a dilemma"
+        },
+        "work": {
+          "en": "Free platforms face a classic dilemma: show more ads or risk losing active users.",
+          "zh": "免费平台面临经典的两难：多放广告，还是冒着掉活跃用户的风险。",
+          "highlight": "a classic dilemma"
+        },
+        "cet6": {
+          "en": "Self-driving technology raises thorny ethical dilemmas that traditional traffic laws never addressed.",
+          "zh": "自动驾驶技术引发了传统交通法从未涉及的棘手伦理困境。",
+          "highlight": "ethical dilemmas"
+        }
+      },
+      "cet6Tip": "注意拼写 di-lemma（一个 l 两个 m）；六级作文分析矛盾问题时极好用。"
+    }
+  ]
+}
