@@ -242,8 +242,290 @@ html, body {
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-card);
-  padding: 18px 18px 20px;
+  padding: 16px 16px 18px;
   animation: cardFade 0.2s ease-out;
+}
+
+.flashcard.has-hero {
+  padding-top: 12px;
+}
+
+/* Comic Scene Hero (Front Card) */
+.scene-hero {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface-muted);
+  border: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+  margin-bottom: 14px;
+  cursor: zoom-in;
+}
+
+.scene-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  display: block;
+}
+
+.hero-overlay-top {
+  position: absolute;
+  top: 9px;
+  left: 9px;
+  right: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.hero-pill {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(24, 22, 19, 0.72);
+  color: #F6F3EC;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.hero-audio-fab {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: none;
+  border-radius: 999px;
+  padding: 7px 13px;
+  background: rgba(24, 22, 19, 0.78);
+  color: #FFFFFF;
+  font-size: 12.5px;
+  font-weight: 700;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+.hero-audio-fab:active {
+  transform: scale(0.95);
+}
+
+.hero-audio-fab.playing {
+  background: var(--accent);
+}
+
+.hero-audio-fab svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.compact-intent-line {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  margin: 0 0 12px;
+  line-height: 1.45;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.compact-intent-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  background: var(--surface-muted);
+  padding: 2px 6px;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+
+/* Back Card Compact Anchor Thumb */
+.back-hero-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.back-thumb {
+  width: 86px;
+  height: 86px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+  flex-shrink: 0;
+  cursor: zoom-in;
+  position: relative;
+}
+
+.back-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  display: block;
+}
+
+.back-thumb-zoom {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(24, 22, 19, 0.68);
+  color: #FFFFFF;
+}
+
+.back-hero-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* Scene Switcher Tabs (Anti-Text-Wall) */
+.scene-tabs-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 14px;
+  margin-bottom: 10px;
+}
+
+.scene-tabs {
+  display: inline-flex;
+  background: var(--surface-muted);
+  padding: 3px;
+  border-radius: 11px;
+  gap: 2px;
+}
+
+.scene-tab-btn {
+  border: none;
+  background: transparent;
+  color: var(--ink-secondary);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 6px 11px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.scene-tab-btn.active {
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.scene-tab-btn.active[data-scene="daily"] { color: var(--daily); }
+.scene-tab-btn.active[data-scene="work"] { color: var(--work); }
+.scene-tab-btn.active[data-scene="cet6"] { color: var(--cet6); }
+
+.scene-expand-btn {
+  border: none;
+  background: transparent;
+  color: var(--ink-muted);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Library Illustrated Spotlight & Row Thumb */
+.comic-spotlight {
+  background: linear-gradient(135deg, var(--accent-soft), var(--daily-tint));
+  border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
+  border-radius: var(--radius-md);
+  padding: 13px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.comic-spotlight-title {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.comic-spotlight-sub {
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+  margin-top: 3px;
+}
+
+.comic-spotlight-btn {
+  border: none;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 8px 13px;
+  border-radius: 999px;
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.word-row-thumb {
+  width: 44px;
+  height: 44px;
+  border-radius: 9px;
+  object-fit: cover;
+  object-position: center 40%;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(14, 13, 11, 0.88);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  gap: 14px;
+  cursor: zoom-out;
+}
+
+.lightbox-img {
+  max-width: 100%;
+  max-height: 78dvh;
+  border-radius: 16px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+}
+
+.lightbox-hint {
+  font-size: 13px;
+  color: rgba(246, 243, 236, 0.78);
+  font-weight: 600;
 }
 
 @keyframes cardFade {
@@ -323,11 +605,11 @@ html, body {
 }
 
 .cloze-sentence {
-  font-size: 20px;
-  line-height: 1.6;
+  font-size: 18.5px;
+  line-height: 1.55;
   font-weight: 500;
   color: var(--ink);
-  margin: 8px 0 18px;
+  margin: 4px 0 12px;
   letter-spacing: -0.01em;
 }
 
@@ -597,7 +879,7 @@ html, body {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  margin-top: 14px;
+  margin-top: 0;
 }
 
 .scene-item {

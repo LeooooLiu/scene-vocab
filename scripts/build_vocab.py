@@ -95,6 +95,9 @@ def main() -> int:
                 "work": f"audio/{wid}__work.mp3",
                 "cet6": f"audio/{wid}__cet6.mp3",
             }
+            img_rel = f"images/{wid}.webp"
+            if os.path.exists(os.path.join(ROOT, img_rel)):
+                compiled["image"] = img_rel
             all_words.append(compiled)
 
     themes.sort(key=lambda t: t["order"])
@@ -108,12 +111,13 @@ def main() -> int:
         return 1
 
     out = {
-        "version": "1.0.0",
+        "version": "1.1.0",
         "meta": {
             "total": len(all_words),
             "l1Count": l1_count,
             "l2Count": l2_count,
             "themeCount": len(themes),
+            "imageCount": sum(1 for w in all_words if w.get("image")),
         },
         "themes": themes,
         "words": all_words,

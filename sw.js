@@ -1,5 +1,6 @@
-const SHELL_CACHE = 'scene-vocab-shell-v1';
+const SHELL_CACHE = 'scene-vocab-shell-v2';
 const AUDIO_CACHE = 'scene-vocab-audio-v1';
+const IMAGE_CACHE = 'scene-vocab-images-v1';
 
 const SHELL_ASSETS = [
   './',
@@ -26,7 +27,7 @@ self.addEventListener('activate', (event) => {
     caches.keys().then((keys) =>
       Promise.all(
         keys
-          .filter((k) => k !== SHELL_CACHE && k !== AUDIO_CACHE)
+          .filter((k) => k !== SHELL_CACHE && k !== AUDIO_CACHE && k !== IMAGE_CACHE)
           .map((k) => caches.delete(k))
       )
     ).then(() => self.clients.claim())
@@ -40,7 +41,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Audio clips: Cache-First with progressive caching on play
+  // Audio clips: Cache-First
   if (url.pathname.includes('/audio/') && url.pathname.endsWith('.mp3')) {
     event.respondWith(
       caches.open(AUDIO_CACHE).then(async (cache) => {
@@ -48,11 +49,9 @@ self.addEventListener('fetch', (event) => {
         if (hit) return hit;
         try {
           const resp = await fetch(request);
-          if (resp && resp.ok) {
-            cache.put(request, resp.clone());
-          }
+          if (resp && resp.ok) cache.put(request, resp.clone());
           return resp;
-        } catch (err) {
+        } catch {
           return new Response('', { status: 503, statusText: 'Offline' });
         }
       })
@@ -60,20 +59,35 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // App shell & vocab JSON: Stale-While-Revalidate for fast load + fresh updates
+  // Scene illustrations: Cache-First
+  if (url.pathname.includes('/images/') && url.pathname.endsWith('.webp')) {
+    event.respondWith(
+      caches.open(IMAGE_CACHE).then(async (cache) => {
+        const hit = await cache.match(request);
+        if (hit) return hit;
+        try {
+          const resp = await fetch(request);
+          if (resp && resp.ok) cache.put(request, resp.clone());
+          return resp;
+        } catch {
+          return new Response('', { status: 503, statusText: 'Offline' });
+        }
+      })
+    );
+    return;
+  }
+
+  // App shell & vocab JSON: Network-First for fast refresh, cache fallback offline
   event.respondWith(
     caches.open(SHELL_CACHE).then(async (cache) => {
-      const cached = await cache.match(request);
-      const networkPromise = fetch(request)
-        .then((resp) => {
-          if (resp && resp.ok) {
-            cache.put(request, resp.clone());
-          }
-          return resp;
-        })
-        .catch(() => null);
-
-      return cached || (await networkPromise) || caches.match('./index.html');
+      try {
+        const resp = await fetch(request);
+        if (resp && resp.ok) cache.put(request, resp.clone());
+        return resp;
+      } catch {
+        const cached = await cache.match(request);
+        return cached || caches.match('./index.html');
+      }
     })
   );
 });

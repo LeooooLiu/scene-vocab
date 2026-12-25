@@ -24,12 +24,15 @@ let state = loadState();
 
 let activeTab = 'study';
 let activeThemeId = null;
+let illustratedOnlyMode = false;
 let sessionQueue = [];
 let sessionCursor = 0;
 let sessionCompleted = 0;
 let isRevealed = false;
 let showLetterHint = false;
 let listenBlindLocal = false;
+let activeBackScene = 'work';
+let expandAllScenes = false;
 
 let libSearch = '';
 let libLevel = 'all';
@@ -60,6 +63,8 @@ const elSheetBackdrop = document.getElementById('detail-sheet-backdrop');
 const elSheetMetaLabel = document.getElementById('sheet-meta-label');
 const elSheetBody = document.getElementById('sheet-body');
 const elSheetCloseBtn = document.getElementById('sheet-close-btn');
+const elLightbox = document.getElementById('lightbox');
+const elLightboxImg = document.getElementById('lightbox-img');
 const elImportInput = document.getElementById('import-file-input');
 const elToast = document.getElementById('toast');
 
@@ -139,57 +144,91 @@ function renderClozeHtml(sentence, answer, hintVisible) {
     .join('');
 }
 
-function renderBackContentHtml(word) {
+function renderSingleSceneItem(word, sk) {
+  const sc = word.scenes[sk];
+  const hlClass = `hl-${sk}`;
+  return `
+    <div class="scene-item ${sk}">
+      <div class="scene-body">
+        <span class="scene-tag">${SCENE_LABELS[sk]}</span>
+        <div class="scene-en">${highlightSentence(sc.en, sc.highlight, hlClass)}</div>
+        <div class="scene-zh">${esc(sc.zh)}</div>
+      </div>
+      <button
+        class="audio-icon-btn small js-play-audio"
+        type="button"
+        data-url="${esc(word.audio[sk])}"
+        data-text="${esc(sc.en)}"
+        aria-label="播放${SCENE_LABELS[sk]}例句"
+      >${SPEAKER_SVG}</button>
+    </div>
+  `;
+}
+
+function renderBackContentHtml(word, { selectedScene, showAll }) {
   const chunks = word.chunk
     .split('/')
     .map((c) => c.trim())
     .filter(Boolean);
 
-  const scenesHtml = ['daily', 'work', 'cet6']
-    .map((sk) => {
-      const sc = word.scenes[sk];
-      const hlClass = `hl-${sk}`;
-      return `
-        <div class="scene-item ${sk}">
-          <div class="scene-body">
-            <span class="scene-tag">${SCENE_LABELS[sk]}</span>
-            <div class="scene-en">${highlightSentence(sc.en, sc.highlight, hlClass)}</div>
-            <div class="scene-zh">${esc(sc.zh)}</div>
+  const headerHtml = word.image
+    ? `
+      <div class="back-hero-row">
+        <div class="back-thumb js-zoom-img" data-img="${esc(word.image)}" title="点击放大场景图">
+          <img src="${esc(word.image)}" alt="${esc(word.word)} 场景图" loading="eager" />
+          <span class="back-thumb-zoom">大图</span>
+        </div>
+        <div class="back-hero-main">
+          <div class="word-title-wrap">
+            <div
+              class="headword js-play-audio"
+              data-url="${esc(word.audio.word)}"
+              data-text="${esc(word.word)}"
+            >${esc(word.word)}</div>
+            <div class="phonetic-row">
+              <span class="phonetic">${esc(word.phonetic)}</span>
+              <span class="pos-tag">${esc(word.pos)}</span>
+            </div>
+            <div class="short-meaning">${esc(word.shortMeaning)}</div>
           </div>
           <button
-            class="audio-icon-btn small js-play-audio"
+            class="audio-icon-btn js-play-audio"
             type="button"
-            data-url="${esc(word.audio[sk])}"
-            data-text="${esc(sc.en)}"
-            aria-label="播放${SCENE_LABELS[sk]}例句"
+            data-url="${esc(word.audio.word)}"
+            data-text="${esc(word.word)}"
+            aria-label="播放单词发音"
           >${SPEAKER_SVG}</button>
         </div>
-      `;
-    })
-    .join('');
-
-  return `
-    <div class="word-header">
-      <div class="word-title-wrap">
-        <div
-          class="headword js-play-audio"
+      </div>
+    `
+    : `
+      <div class="word-header">
+        <div class="word-title-wrap">
+          <div
+            class="headword js-play-audio"
+            data-url="${esc(word.audio.word)}"
+            data-text="${esc(word.word)}"
+          >${esc(word.word)}</div>
+          <div class="phonetic-row">
+            <span class="phonetic">${esc(word.phonetic)}</span>
+            <span class="pos-tag">${esc(word.pos)}</span>
+          </div>
+          <div class="short-meaning">${esc(word.shortMeaning)}</div>
+        </div>
+        <button
+          class="audio-icon-btn js-play-audio"
+          type="button"
           data-url="${esc(word.audio.word)}"
           data-text="${esc(word.word)}"
-        >${esc(word.word)}</div>
-        <div class="phonetic-row">
-          <span class="phonetic">${esc(word.phonetic)}</span>
-          <span class="pos-tag">${esc(word.pos)}</span>
-        </div>
-        <div class="short-meaning">${esc(word.shortMeaning)}</div>
+          aria-label="播放单词发音"
+        >${SPEAKER_SVG}</button>
       </div>
-      <button
-        class="audio-icon-btn js-play-audio"
-        type="button"
-        data-url="${esc(word.audio.word)}"
-        data-text="${esc(word.word)}"
-        aria-label="播放单词发音"
-      >${SPEAKER_SVG}</button>
-    </div>
+    `;
+
+  const visibleScenes = showAll ? ['daily', 'work', 'cet6'] : [selectedScene];
+
+  return `
+    ${headerHtml}
 
     <div class="core-image-box">
       <div class="core-image-label">核心画面 · 一句话看透</div>
@@ -199,8 +238,25 @@ function renderBackContentHtml(word) {
       </div>
     </div>
 
+    <div class="scene-tabs-bar">
+      <div class="scene-tabs" role="tablist">
+        ${['daily', 'work', 'cet6']
+          .map(
+            (sk) => `
+            <button
+              class="scene-tab-btn ${!showAll && selectedScene === sk ? 'active' : ''}"
+              data-scene="${sk}"
+              type="button"
+              role="tab"
+            >${SCENE_LABELS[sk]}</button>`
+          )
+          .join('')}
+      </div>
+      <button class="scene-expand-btn" type="button">${showAll ? '收起为单标签' : '展开全部'}</button>
+    </div>
+
     <div class="scenes-stack">
-      ${scenesHtml}
+      ${visibleScenes.map((sk) => renderSingleSceneItem(word, sk)).join('')}
     </div>
 
     <div class="tip-box">
@@ -209,12 +265,47 @@ function renderBackContentHtml(word) {
   `;
 }
 
+function bindBackInteractiveControls(container, word, onUpdate) {
+  bindAudioButtons(container);
+  bindZoomImages(container);
+  container.querySelectorAll('.scene-tab-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      onUpdate({ selectedScene: btn.dataset.scene, showAll: false });
+    });
+  });
+  container.querySelector('.scene-expand-btn')?.addEventListener('click', () => {
+    onUpdate({ toggleAll: true });
+  });
+}
+
+function openLightbox(imgSrc) {
+  elLightboxImg.src = imgSrc;
+  elLightbox.classList.remove('hidden');
+}
+
+function closeLightbox() {
+  elLightbox.classList.add('hidden');
+  elLightboxImg.src = '';
+}
+
+function bindZoomImages(container) {
+  container.querySelectorAll('.js-zoom-img').forEach((el) => {
+    el.addEventListener('click', (e) => {
+      if (e.target.closest('.js-play-audio')) return;
+      const src = el.dataset.img;
+      if (src) openLightbox(src);
+    });
+  });
+}
+
 function updateTopBar() {
   const isStudy = activeTab === 'study';
   elStudyControls.classList.toggle('hidden', !isStudy);
 
   if (activeTab === 'study') {
-    elTopTitle.textContent = activeThemeId ? '主题专刷' : '今日刷词';
+    if (illustratedOnlyMode) elTopTitle.textContent = '场景图体验';
+    else elTopTitle.textContent = activeThemeId ? '主题专刷' : '今日刷词';
+
     if (sessionQueue.length > 0 && sessionCursor < sessionQueue.length) {
       elQueuePill.textContent = `${sessionCursor + 1} / ${sessionQueue.length}`;
       elQueuePill.classList.remove('hidden');
@@ -233,7 +324,10 @@ function updateTopBar() {
   elSpeedToggleBtn.textContent = state.settings.playbackRate === 0.85 ? '0.85x' : '1.0x';
   elSpeedToggleBtn.classList.toggle('active', state.settings.playbackRate === 0.85);
 
-  if (isStudy && activeThemeId && themeMap.has(activeThemeId)) {
+  if (isStudy && illustratedOnlyMode) {
+    elThemeBannerText.textContent = `当前专刷：已配轻漫画场景图（${vocabData?.meta?.imageCount || 0} 词）`;
+    elThemeBanner.classList.remove('hidden');
+  } else if (isStudy && activeThemeId && themeMap.has(activeThemeId)) {
     elThemeBannerText.textContent = `当前专刷：${themeMap.get(activeThemeId).title}`;
     elThemeBanner.classList.remove('hidden');
   } else {
@@ -243,17 +337,32 @@ function updateTopBar() {
 
 function startStudySession(opts = {}) {
   audioPlayer.stop();
-  activeThemeId = opts.themeId ?? activeThemeId;
-  sessionQueue = buildStudyQueue(vocabData.words, state, {
-    themeId: activeThemeId,
-    extraNew: opts.extraNew || 0,
-    freeReview: Boolean(opts.freeReview),
-  });
+  if (opts.illustratedOnly !== undefined) illustratedOnlyMode = Boolean(opts.illustratedOnly);
+  if (opts.themeId !== undefined) activeThemeId = opts.themeId;
+
+  if (illustratedOnlyMode) {
+    const illustrated = vocabData.words.filter((w) => Boolean(w.image));
+    sessionQueue = illustrated.map((w) => ({
+      word: w,
+      kind: state.records[w.id] ? 'review' : 'new',
+    }));
+  } else {
+    sessionQueue = buildStudyQueue(vocabData.words, state, {
+      themeId: activeThemeId,
+      extraNew: opts.extraNew || 0,
+      freeReview: Boolean(opts.freeReview),
+    });
+  }
+
   sessionCursor = 0;
   sessionCompleted = 0;
   isRevealed = false;
   showLetterHint = false;
   listenBlindLocal = Boolean(state.settings.blindListen);
+  expandAllScenes = false;
+  if (sessionQueue[0]) {
+    activeBackScene = sessionQueue[0].word.cloze.scene;
+  }
   renderStudy();
 }
 
@@ -279,65 +388,123 @@ function renderStudy() {
     : `<span class="badge badge-l2">L2 职场×六级</span>`;
   const kindBadge = kind === 'new'
     ? `<span class="badge badge-theme">新词</span>`
-    : `<span class="badge badge-theme">到期复习</span>`;
+    : `<span class="badge badge-theme">复习</span>`;
   const sceneBadge = `<span class="badge badge-scene-${sceneKey}">${SCENE_LABELS[sceneKey]}</span>`;
 
   if (!isRevealed) {
-    let frontInner = '';
-    if (state.settings.recallMode === 'cloze') {
-      frontInner = `
-        <div class="front-prompt-box">
-          <div class="front-prompt-label">场景意图 · 想一下用哪个词</div>
-          <div class="front-prompt-zh">${esc(word.cloze.promptZh)}</div>
-        </div>
-        <div class="cloze-sentence">${renderClozeHtml(word.cloze.sentence, word.cloze.answer, showLetterHint)}</div>
-        <div class="front-helper-row">
-          <button id="hint-toggle-btn" class="subtle-btn" type="button">
-            ${showLetterHint ? '隐藏首字母' : '首字母提示'}
-          </button>
+    const hasHero = Boolean(word.image);
+    const heroHtml = hasHero
+      ? `
+        <div class="scene-hero js-zoom-img" data-img="${esc(word.image)}">
+          <img src="${esc(word.image)}" alt="看图回想场景" loading="eager" />
+          <div class="hero-overlay-top">
+            <span class="hero-pill">${esc(word.level)} · ${SCENE_LABELS[sceneKey]}</span>
+            <span class="hero-pill">${kind === 'new' ? '新词' : '复习'}</span>
+          </div>
           <button
-            class="subtle-btn js-play-audio"
-            type="button"
-            data-url="${esc(word.audio[sceneKey])}"
-            data-text="${esc(sceneObj.en)}"
-          >
-            ${SPEAKER_SVG}
-            <span>听原句提示</span>
-          </button>
-        </div>
-      `;
-    } else {
-      frontInner = `
-        <div class="listen-hero">
-          <button
-            id="listen-main-play"
-            class="listen-play-circle js-play-audio"
+            class="hero-audio-fab js-play-audio"
             type="button"
             data-url="${esc(word.audio[sceneKey])}"
             data-text="${esc(sceneObj.en)}"
             aria-label="播放原句音频"
-          >${SPEAKER_SVG}</button>
-          <div class="listen-caption">听原声语流，脑内直接反应出画面的意思</div>
-          ${
-            listenBlindLocal
-              ? `<div class="blind-mask">纯盲听模式 · 先用耳朵抓重读实词</div>`
-              : `<div class="listen-sentence">${highlightSentence(sceneObj.en, sceneObj.highlight, 'hl-neutral')}</div>`
-          }
-          <div class="front-helper-row">
-            <button id="blind-toggle-btn" class="subtle-btn" type="button">
-              ${listenBlindLocal ? '显示英文原句' : '切换纯盲听'}
-            </button>
-          </div>
+          >
+            ${SPEAKER_SVG}
+            <span>听原句</span>
+          </button>
         </div>
-      `;
-    }
-
-    elStudyStage.innerHTML = `
-      <article class="flashcard">
+      `
+      : `
         <div class="card-meta-row">
           <div class="meta-left">${levelBadge}${kindBadge}<span class="badge badge-theme">${esc(theme?.title || '')}</span></div>
           ${sceneBadge}
         </div>
+      `;
+
+    let frontInner = '';
+    if (state.settings.recallMode === 'cloze') {
+      if (hasHero) {
+        frontInner = `
+          ${heroHtml}
+          <div class="cloze-sentence">${renderClozeHtml(word.cloze.sentence, word.cloze.answer, showLetterHint)}</div>
+          <div class="compact-intent-line">
+            <span class="compact-intent-tag">意图</span>
+            <span>${esc(word.cloze.promptZh)}</span>
+          </div>
+          <div class="front-helper-row">
+            <button id="hint-toggle-btn" class="subtle-btn" type="button">
+              ${showLetterHint ? '隐藏首字母' : '首字母提示'}
+            </button>
+          </div>
+        `;
+      } else {
+        frontInner = `
+          ${heroHtml}
+          <div class="front-prompt-box">
+            <div class="front-prompt-label">场景意图 · 想一下用哪个词</div>
+            <div class="front-prompt-zh">${esc(word.cloze.promptZh)}</div>
+          </div>
+          <div class="cloze-sentence">${renderClozeHtml(word.cloze.sentence, word.cloze.answer, showLetterHint)}</div>
+          <div class="front-helper-row">
+            <button id="hint-toggle-btn" class="subtle-btn" type="button">
+              ${showLetterHint ? '隐藏首字母' : '首字母提示'}
+            </button>
+            <button
+              class="subtle-btn js-play-audio"
+              type="button"
+              data-url="${esc(word.audio[sceneKey])}"
+              data-text="${esc(sceneObj.en)}"
+            >
+              ${SPEAKER_SVG}
+              <span>听原句提示</span>
+            </button>
+          </div>
+        `;
+      }
+    } else {
+      if (hasHero) {
+        frontInner = `
+          ${heroHtml}
+          ${
+            listenBlindLocal
+              ? `<div class="blind-mask">看图盲听 · 点图右下角「听原句」抓重读实词</div>`
+              : `<div class="listen-sentence">${highlightSentence(sceneObj.en, sceneObj.highlight, 'hl-neutral')}</div>`
+          }
+          <div class="front-helper-row" style="margin-top:12px;">
+            <button id="blind-toggle-btn" class="subtle-btn" type="button">
+              ${listenBlindLocal ? '显示英文原句' : '切换纯盲听'}
+            </button>
+          </div>
+        `;
+      } else {
+        frontInner = `
+          ${heroHtml}
+          <div class="listen-hero">
+            <button
+              id="listen-main-play"
+              class="listen-play-circle js-play-audio"
+              type="button"
+              data-url="${esc(word.audio[sceneKey])}"
+              data-text="${esc(sceneObj.en)}"
+              aria-label="播放原句音频"
+            >${SPEAKER_SVG}</button>
+            <div class="listen-caption">听原声语流，脑内直接反应出画面的意思</div>
+            ${
+              listenBlindLocal
+                ? `<div class="blind-mask">纯盲听模式 · 先用耳朵抓重读实词</div>`
+                : `<div class="listen-sentence">${highlightSentence(sceneObj.en, sceneObj.highlight, 'hl-neutral')}</div>`
+            }
+            <div class="front-helper-row">
+              <button id="blind-toggle-btn" class="subtle-btn" type="button">
+                ${listenBlindLocal ? '显示英文原句' : '切换纯盲听'}
+              </button>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    elStudyStage.innerHTML = `
+      <article class="flashcard ${hasHero ? 'has-hero' : ''}">
         ${frontInner}
       </article>
     `;
@@ -356,6 +523,8 @@ function renderStudy() {
       listenBlindLocal = !listenBlindLocal;
       renderStudy();
     });
+    bindAudioButtons(elStudyStage);
+    bindZoomImages(elStudyStage);
   } else {
     elStudyStage.innerHTML = `
       <article class="flashcard">
@@ -363,7 +532,7 @@ function renderStudy() {
           <div class="meta-left">${levelBadge}<span class="badge badge-theme">${esc(theme?.title || '')}</span></div>
           ${kindBadge}
         </div>
-        ${renderBackContentHtml(word)}
+        ${renderBackContentHtml(word, { selectedScene: activeBackScene, showAll: expandAllScenes })}
       </article>
     `;
 
@@ -393,17 +562,28 @@ function renderStudy() {
     elStudyDock.querySelectorAll('.rate-btn').forEach((btn) => {
       btn.addEventListener('click', () => handleRating(btn.dataset.rate));
     });
-  }
 
-  bindAudioButtons(elStudyStage);
+    bindBackInteractiveControls(elStudyStage, word, (chg) => {
+      if (chg.toggleAll) {
+        expandAllScenes = !expandAllScenes;
+      } else {
+        activeBackScene = chg.selectedScene;
+        expandAllScenes = false;
+      }
+      renderStudy();
+    });
+  }
 }
 
 function revealCard() {
-  isRevealed = true;
-  renderStudy();
   const current = sessionQueue[sessionCursor];
   if (current) {
-    // Auto-pronounce headword gently on reveal
+    activeBackScene = current.word.cloze.scene;
+    expandAllScenes = false;
+  }
+  isRevealed = true;
+  renderStudy();
+  if (current) {
     const firstWordBtn = elStudyStage.querySelector('.audio-icon-btn');
     audioPlayer.play(current.word.audio.word, current.word.word, firstWordBtn);
   }
@@ -417,7 +597,6 @@ function handleRating(rating) {
   applyReview(state, current.word.id, rating);
   sessionCompleted += 1;
 
-  // If rated "again", re-insert 3 cards later in the current session for immediate reinforcement
   if (rating === 'again') {
     const insertAt = Math.min(sessionCursor + 4, sessionQueue.length);
     sessionQueue.splice(insertAt, 0, { word: current.word, kind: 'review' });
@@ -427,6 +606,10 @@ function handleRating(rating) {
   isRevealed = false;
   showLetterHint = false;
   listenBlindLocal = Boolean(state.settings.blindListen);
+  expandAllScenes = false;
+  if (sessionQueue[sessionCursor]) {
+    activeBackScene = sessionQueue[sessionCursor].word.cloze.scene;
+  }
   renderStudy();
   window.scrollTo({ top: 0, behavior: 'instant' });
 }
@@ -441,10 +624,10 @@ function renderStudyDone() {
       <div class="done-icon">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
       </div>
-      <h2 class="done-title">${activeThemeId ? '本组主题已刷完' : '今日刷词任务已完成'}</h2>
+      <h2 class="done-title">${illustratedOnlyMode ? '12 张场景图体验完成' : activeThemeId ? '本组主题已刷完' : '今日刷词任务已完成'}</h2>
       <p class="done-desc">
         今天已累计刷词 <strong>${summary.todayReviewed}</strong> 次（新学 ${summary.todayNew} 词），已连续打卡 <strong>${summary.streak}</strong> 天。<br />
-        碎片时间见好就收，记忆留在脑子里最稳。
+        碎片时间见好就收，画面和声音留在脑子里最稳。
       </p>
       <div class="done-actions">
         ${
@@ -463,10 +646,12 @@ function renderStudyDone() {
   `;
 
   document.getElementById('done-more-new')?.addEventListener('click', () => {
+    illustratedOnlyMode = false;
     activeThemeId = null;
     startStudySession({ extraNew: 5 });
   });
   document.getElementById('done-free-review')?.addEventListener('click', () => {
+    illustratedOnlyMode = false;
     startStudySession({ freeReview: true });
   });
   document.getElementById('done-go-library')?.addEventListener('click', () => {
@@ -476,10 +661,15 @@ function renderStudyDone() {
 
 function renderLibrary() {
   const q = libSearch.trim().toLowerCase();
+  const imgCount = vocabData.meta.imageCount || 0;
   const filtered = vocabData.words.filter((w) => {
     if (libLevel !== 'all' && w.level !== libLevel) return false;
-    const st = getWordStatus(state, w.id);
-    if (libStatus !== 'all' && st !== libStatus) return false;
+    if (libStatus === 'illustrated') {
+      if (!w.image) return false;
+    } else if (libStatus !== 'all') {
+      const st = getWordStatus(state, w.id);
+      if (st !== libStatus) return false;
+    }
     if (q) {
       const hay = `${w.word} ${w.shortMeaning} ${w.chunk} ${w.coreImage}`.toLowerCase();
       if (!hay.includes(q)) return false;
@@ -487,8 +677,22 @@ function renderLibrary() {
     return true;
   });
 
+  const spotlightHtml =
+    imgCount > 0 && !q
+      ? `
+        <div class="comic-spotlight">
+          <div>
+            <div class="comic-spotlight-title">轻漫画场景图首批上线（${imgCount} 词）</div>
+            <div class="comic-spotlight-sub">看图 + 听原句触发场景直觉，直接刷完体验手感</div>
+          </div>
+          <button id="btn-study-illustrated" class="comic-spotlight-btn" type="button">专刷这 ${imgCount} 词</button>
+        </div>
+      `
+      : '';
+
   if (filtered.length === 0) {
-    elLibraryList.innerHTML = `<div class="loading-state">没有匹配的词条，换个关键词或筛选条件试试。</div>`;
+    elLibraryList.innerHTML = `${spotlightHtml}<div class="loading-state">没有匹配的词条，换个关键词或筛选条件试试。</div>`;
+    bindLibrarySpotlight();
     return;
   }
 
@@ -502,15 +706,19 @@ function renderLibrary() {
     .filter((t) => byTheme.has(t.id))
     .map((t) => {
       const words = byTheme.get(t.id);
-      const isOpen = q.length > 0 || openThemes.has(t.id);
+      const isOpen = q.length > 0 || libStatus === 'illustrated' || openThemes.has(t.id);
       const learnedInTheme = words.filter((w) => getWordStatus(state, w.id) !== 'new').length;
       const rowsHtml = isOpen
         ? `<div class="theme-words">
             ${words
               .map((w) => {
                 const st = getWordStatus(state, w.id);
+                const thumb = w.image
+                  ? `<img class="word-row-thumb" src="${esc(w.image)}" alt="" loading="lazy" />`
+                  : '';
                 return `
                   <div class="word-row" data-word-id="${esc(w.id)}">
+                    ${thumb}
                     <div class="word-row-left">
                       <div class="word-row-top">
                         <span class="word-row-en">${esc(w.word)}</span>
@@ -543,7 +751,8 @@ function renderLibrary() {
     })
     .join('');
 
-  elLibraryList.innerHTML = html;
+  elLibraryList.innerHTML = spotlightHtml + html;
+  bindLibrarySpotlight();
 
   elLibraryList.querySelectorAll('[data-toggle-theme]').forEach((hdr) => {
     hdr.addEventListener('click', (e) => {
@@ -558,9 +767,10 @@ function renderLibrary() {
   elLibraryList.querySelectorAll('[data-study-theme]').forEach((btn) => {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
+      illustratedOnlyMode = false;
       activeThemeId = btn.dataset.studyTheme;
       switchTab('study');
-      startStudySession({ themeId: activeThemeId });
+      startStudySession({ themeId: activeThemeId, illustratedOnly: false });
     });
   });
 
@@ -572,13 +782,39 @@ function renderLibrary() {
   });
 }
 
+function bindLibrarySpotlight() {
+  document.getElementById('btn-study-illustrated')?.addEventListener('click', () => {
+    activeThemeId = null;
+    illustratedOnlyMode = true;
+    switchTab('study');
+    startStudySession({ illustratedOnly: true, themeId: null });
+  });
+}
+
 function openWordSheet(word) {
   const theme = themeMap.get(word.theme);
   elSheetMetaLabel.textContent = `${word.level} · ${theme?.title || ''}`;
-  elSheetBody.innerHTML = renderBackContentHtml(word);
+  let sheetScene = word.cloze.scene;
+  let sheetShowAll = false;
+
+  const renderSheet = () => {
+    elSheetBody.innerHTML = renderBackContentHtml(word, {
+      selectedScene: sheetScene,
+      showAll: sheetShowAll,
+    });
+    bindBackInteractiveControls(elSheetBody, word, (chg) => {
+      if (chg.toggleAll) sheetShowAll = !sheetShowAll;
+      else {
+        sheetScene = chg.selectedScene;
+        sheetShowAll = false;
+      }
+      renderSheet();
+    });
+  };
+
+  renderSheet();
   elSheetBackdrop.classList.remove('hidden');
   elSheetBackdrop.setAttribute('aria-hidden', 'false');
-  bindAudioButtons(elSheetBody);
 }
 
 function closeWordSheet() {
@@ -718,6 +954,7 @@ function renderProgress() {
     state.settings.levelScope = e.target.value;
     saveState(state);
     activeThemeId = null;
+    illustratedOnlyMode = false;
     startStudySession();
     showToast('已更新刷词范围');
   });
@@ -730,6 +967,8 @@ function renderProgress() {
     state = createEmptyState();
     saveState(state);
     applyThemeMode();
+    illustratedOnlyMode = false;
+    activeThemeId = null;
     startStudySession();
     renderProgress();
     showToast('已重置学习记录');
@@ -739,23 +978,30 @@ function renderProgress() {
 async function precacheAllAudio(e) {
   const btn = e.currentTarget;
   if (!('caches' in window)) {
-    showToast('当前浏览器不支持离线音频缓存');
+    showToast('当前浏览器不支持离线缓存');
     return;
   }
   btn.disabled = true;
-  const urls = [];
+  const audioUrls = [];
+  const imageUrls = [];
   for (const w of vocabData.words) {
-    urls.push(w.audio.word, w.audio.daily, w.audio.work, w.audio.cet6);
+    audioUrls.push(w.audio.word, w.audio.daily, w.audio.work, w.audio.cet6);
+    if (w.image) imageUrls.push(w.image);
   }
-  const cache = await caches.open('scene-vocab-audio-v1');
+  const audioCache = await caches.open('scene-vocab-audio-v1');
+  const imageCache = await caches.open('scene-vocab-images-v1');
+  const allJobs = [
+    ...imageUrls.map((u) => ({ cache: imageCache, url: u })),
+    ...audioUrls.map((u) => ({ cache: audioCache, url: u })),
+  ];
   let done = 0;
   let failed = 0;
   const batchSize = 12;
 
-  for (let i = 0; i < urls.length; i += batchSize) {
-    const batch = urls.slice(i, i + batchSize);
+  for (let i = 0; i < allJobs.length; i += batchSize) {
+    const batch = allJobs.slice(i, i + batchSize);
     await Promise.all(
-      batch.map(async (url) => {
+      batch.map(async ({ cache, url }) => {
         try {
           const hit = await cache.match(url);
           if (!hit) {
@@ -770,12 +1016,12 @@ async function precacheAllAudio(e) {
         }
       })
     );
-    btn.textContent = `正在缓存离线音频… ${done} / ${urls.length}`;
+    btn.textContent = `正在离线缓存… ${done} / ${allJobs.length}`;
   }
 
   btn.disabled = false;
-  btn.textContent = failed === 0 ? '全量音频已离线就绪（点击校验）' : `已缓存 ${done - failed}/${urls.length} 条（点击补全）`;
-  showToast(failed === 0 ? '全部 960 条音频已离线缓存，地铁无网可刷' : `部分音频未缓存（失败 ${failed} 条）`);
+  btn.textContent = failed === 0 ? '音频与场景图已离线就绪（点击校验）' : `已缓存 ${done - failed}/${allJobs.length} 项（点击补全）`;
+  showToast(failed === 0 ? '全部音频和场景图已离线缓存，地铁无网可刷' : `部分资源未缓存（失败 ${failed} 项）`);
 }
 
 function exportProgressJson() {
@@ -843,6 +1089,7 @@ function bindGlobalEvents() {
 
   elThemeBannerClear.addEventListener('click', () => {
     activeThemeId = null;
+    illustratedOnlyMode = false;
     startStudySession();
   });
 
@@ -880,6 +1127,8 @@ function bindGlobalEvents() {
     if (e.target === elSheetBackdrop) closeWordSheet();
   });
 
+  elLightbox.addEventListener('click', closeLightbox);
+
   elImportInput.addEventListener('change', async (e) => {
     const file = e.target.files?.[0];
     if (!file) return;
@@ -906,8 +1155,11 @@ function bindGlobalEvents() {
     }
   });
 
-  // Keyboard shortcuts for desktop testing
   document.addEventListener('keydown', (e) => {
+    if (!elLightbox.classList.contains('hidden')) {
+      if (e.key === 'Escape') closeLightbox();
+      return;
+    }
     if (activeTab !== 'study' || !elSheetBackdrop.classList.contains('hidden')) return;
     if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
     if (e.code === 'Space' && !isRevealed && sessionQueue[sessionCursor]) {
@@ -932,7 +1184,7 @@ async function registerServiceWorker() {
     try {
       await navigator.serviceWorker.register('./sw.js');
     } catch {
-      // ignore on non-HTTPS dev origins if unsupported
+      // ignore on non-HTTPS dev origins
     }
   }
 }
@@ -948,7 +1200,7 @@ async function init() {
     themeMap = new Map(vocabData.themes.map((t) => [t.id, t]));
     startStudySession();
     registerServiceWorker();
-  } catch (err) {
+  } catch {
     elStudyStage.innerHTML = `<div class="loading-state">词库加载失败，请刷新重试。</div>`;
   }
 }

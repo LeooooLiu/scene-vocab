@@ -60,6 +60,7 @@
           </div>
           <div class="filter-row filter-row-secondary" id="lib-status-filters">
             <button class="filter-pill small active" data-status="all" type="button">全部状态</button>
+            <button class="filter-pill small" data-status="illustrated" type="button">有场景图</button>
             <button class="filter-pill small" data-status="new" type="button">未学</button>
             <button class="filter-pill small" data-status="learning" type="button">生疏</button>
             <button class="filter-pill small" data-status="review" type="button">巩固中</button>
@@ -105,6 +106,12 @@
       </div>
       <div id="sheet-body" class="sheet-body"></div>
     </div>
+  </div>
+
+  <!-- Fullscreen Image Lightbox -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="场景大图">
+    <img id="lightbox-img" class="lightbox-img" src="" alt="场景图放大预览" />
+    <span class="lightbox-hint">轻触任意处关闭</span>
   </div>
 
   <!-- Hidden file input for JSON progress import -->
