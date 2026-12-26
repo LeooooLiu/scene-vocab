@@ -995,7 +995,7 @@ async function precacheAllAudio(e) {
     if (w.image) imageUrls.push(w.image);
   }
   const audioCache = await caches.open('scene-vocab-audio-v1');
-  const imageCache = await caches.open('scene-vocab-images-v2');
+  const imageCache = await caches.open('scene-vocab-images-v3');
   const allJobs = [
     ...imageUrls.map((u) => ({ cache: imageCache, url: u })),
     ...audioUrls.map((u) => ({ cache: audioCache, url: u })),

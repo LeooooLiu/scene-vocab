@@ -5,7 +5,7 @@
     "l1Count": 120,
     "l2Count": 120,
     "themeCount": 10,
-    "imageCount": 10
+    "imageCount": 28
   },
   "themes": [
     {
@@ -151,7 +151,8 @@
         "daily": "audio/clarify__daily.mp3",
         "work": "audio/clarify__work.mp3",
         "cet6": "audio/clarify__cet6.mp3"
-      }
+      },
+      "image": "images/clarify.webp"
     },
     {
       "id": "address",
@@ -276,7 +277,8 @@
         "daily": "audio/bring-up__daily.mp3",
         "work": "audio/bring-up__work.mp3",
         "cet6": "audio/bring-up__cet6.mp3"
-      }
+      },
+      "image": "images/bring-up.webp"
     },
     {
       "id": "get-across",
@@ -569,7 +571,8 @@
         "daily": "audio/straightforward__daily.mp3",
         "work": "audio/straightforward__work.mp3",
         "cet6": "audio/straightforward__cet6.mp3"
-      }
+      },
+      "image": "images/straightforward.webp"
     },
     {
       "id": "ambiguous",
@@ -1102,7 +1105,8 @@
         "daily": "audio/figure-out__daily.mp3",
         "work": "audio/figure-out__work.mp3",
         "cet6": "audio/figure-out__cet6.mp3"
-      }
+      },
+      "image": "images/figure-out.webp"
     },
     {
       "id": "bottleneck",
@@ -1185,7 +1189,8 @@
         "daily": "audio/tackle__daily.mp3",
         "work": "audio/tackle__work.mp3",
         "cet6": "audio/tackle__cet6.mp3"
-      }
+      },
+      "image": "images/tackle.webp"
     },
     {
       "id": "work-around",
@@ -1226,7 +1231,8 @@
         "daily": "audio/work-around__daily.mp3",
         "work": "audio/work-around__work.mp3",
         "cet6": "audio/work-around__cet6.mp3"
-      }
+      },
+      "image": "images/work-around.webp"
     },
     {
       "id": "pinpoint",
@@ -1267,7 +1273,8 @@
         "daily": "audio/pinpoint__daily.mp3",
         "work": "audio/pinpoint__work.mp3",
         "cet6": "audio/pinpoint__cet6.mp3"
-      }
+      },
+      "image": "images/pinpoint.webp"
     },
     {
       "id": "fall-short",
@@ -1308,7 +1315,8 @@
         "daily": "audio/fall-short__daily.mp3",
         "work": "audio/fall-short__work.mp3",
         "cet6": "audio/fall-short__cet6.mp3"
-      }
+      },
+      "image": "images/fall-short.webp"
     },
     {
       "id": "backfire",
@@ -1349,7 +1357,8 @@
         "daily": "audio/backfire__daily.mp3",
         "work": "audio/backfire__work.mp3",
         "cet6": "audio/backfire__cet6.mp3"
-      }
+      },
+      "image": "images/backfire.webp"
     },
     {
       "id": "break-down",
@@ -1390,7 +1399,8 @@
         "daily": "audio/break-down__daily.mp3",
         "work": "audio/break-down__work.mp3",
         "cet6": "audio/break-down__cet6.mp3"
-      }
+      },
+      "image": "images/break-down.webp"
     },
     {
       "id": "rule-out",
@@ -1431,7 +1441,8 @@
         "daily": "audio/rule-out__daily.mp3",
         "work": "audio/rule-out__work.mp3",
         "cet6": "audio/rule-out__cet6.mp3"
-      }
+      },
+      "image": "images/rule-out.webp"
     },
     {
       "id": "iron-out",
@@ -1472,7 +1483,8 @@
         "daily": "audio/iron-out__daily.mp3",
         "work": "audio/iron-out__work.mp3",
         "cet6": "audio/iron-out__cet6.mp3"
-      }
+      },
+      "image": "images/iron-out.webp"
     },
     {
       "id": "root-cause",
@@ -1513,7 +1525,8 @@
         "daily": "audio/root-cause__daily.mp3",
         "work": "audio/root-cause__work.mp3",
         "cet6": "audio/root-cause__cet6.mp3"
-      }
+      },
+      "image": "images/root-cause.webp"
     },
     {
       "id": "sort-out",
@@ -1554,7 +1567,8 @@
         "daily": "audio/sort-out__daily.mp3",
         "work": "audio/sort-out__work.mp3",
         "cet6": "audio/sort-out__cet6.mp3"
-      }
+      },
+      "image": "images/sort-out.webp"
     },
     {
       "id": "mitigate",
@@ -2087,7 +2101,8 @@
         "daily": "audio/trade-off__daily.mp3",
         "work": "audio/trade-off__work.mp3",
         "cet6": "audio/trade-off__cet6.mp3"
-      }
+      },
+      "image": "images/trade-off.webp"
     },
     {
       "id": "prioritize",
@@ -2128,7 +2143,8 @@
         "daily": "audio/prioritize__daily.mp3",
         "work": "audio/prioritize__work.mp3",
         "cet6": "audio/prioritize__cet6.mp3"
-      }
+      },
+      "image": "images/prioritize.webp"
     },
     {
       "id": "weigh",
@@ -2169,7 +2185,8 @@
         "daily": "audio/weigh__daily.mp3",
         "work": "audio/weigh__work.mp3",
         "cet6": "audio/weigh__cet6.mp3"
-      }
+      },
+      "image": "images/weigh.webp"
     },
     {
       "id": "lean-toward",
@@ -2210,7 +2227,8 @@
         "daily": "audio/lean-toward__daily.mp3",
         "work": "audio/lean-toward__work.mp3",
         "cet6": "audio/lean-toward__cet6.mp3"
-      }
+      },
+      "image": "images/lean-toward.webp"
     },
     {
       "id": "compromise",
