@@ -5,7 +5,7 @@
     "l1Count": 120,
     "l2Count": 120,
     "themeCount": 10,
-    "imageCount": 12
+    "imageCount": 10
   },
   "themes": [
     {
@@ -151,8 +151,7 @@
         "daily": "audio/clarify__daily.mp3",
         "work": "audio/clarify__work.mp3",
         "cet6": "audio/clarify__cet6.mp3"
-      },
-      "image": "images/clarify.webp"
+      }
     },
     {
       "id": "address",
@@ -277,8 +276,7 @@
         "daily": "audio/bring-up__daily.mp3",
         "work": "audio/bring-up__work.mp3",
         "cet6": "audio/bring-up__cet6.mp3"
-      },
-      "image": "images/bring-up.webp"
+      }
     },
     {
       "id": "get-across",

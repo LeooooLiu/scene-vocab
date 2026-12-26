@@ -393,32 +393,20 @@ function renderStudy() {
 
   if (!isRevealed) {
     const hasHero = Boolean(word.image);
+    const metaRowHtml = `
+      <div class="card-meta-row">
+        <div class="meta-left">${levelBadge}${kindBadge}<span class="badge badge-theme">${esc(theme?.title || '')}</span></div>
+        ${sceneBadge}
+      </div>
+    `;
     const heroHtml = hasHero
       ? `
-        <div class="scene-hero js-zoom-img" data-img="${esc(word.image)}">
+        ${metaRowHtml}
+        <div class="scene-hero js-zoom-img" data-img="${esc(word.image)}" title="点击放大看全图">
           <img src="${esc(word.image)}" alt="看图回想场景" loading="eager" />
-          <div class="hero-overlay-top">
-            <span class="hero-pill">${esc(word.level)} · ${SCENE_LABELS[sceneKey]}</span>
-            <span class="hero-pill">${kind === 'new' ? '新词' : '复习'}</span>
-          </div>
-          <button
-            class="hero-audio-fab js-play-audio"
-            type="button"
-            data-url="${esc(word.audio[sceneKey])}"
-            data-text="${esc(sceneObj.en)}"
-            aria-label="播放原句音频"
-          >
-            ${SPEAKER_SVG}
-            <span>听原句</span>
-          </button>
         </div>
       `
-      : `
-        <div class="card-meta-row">
-          <div class="meta-left">${levelBadge}${kindBadge}<span class="badge badge-theme">${esc(theme?.title || '')}</span></div>
-          ${sceneBadge}
-        </div>
-      `;
+      : metaRowHtml;
 
     let frontInner = '';
     if (state.settings.recallMode === 'cloze') {
@@ -433,6 +421,15 @@ function renderStudy() {
           <div class="front-helper-row">
             <button id="hint-toggle-btn" class="subtle-btn" type="button">
               ${showLetterHint ? '隐藏首字母' : '首字母提示'}
+            </button>
+            <button
+              class="subtle-btn js-play-audio"
+              type="button"
+              data-url="${esc(word.audio[sceneKey])}"
+              data-text="${esc(sceneObj.en)}"
+            >
+              ${SPEAKER_SVG}
+              <span>听原句</span>
             </button>
           </div>
         `;
@@ -466,10 +463,19 @@ function renderStudy() {
           ${heroHtml}
           ${
             listenBlindLocal
-              ? `<div class="blind-mask">看图盲听 · 点图右下角「听原句」抓重读实词</div>`
+              ? `<div class="blind-mask">看图盲听 · 点下方「听原句」抓重读实词</div>`
               : `<div class="listen-sentence">${highlightSentence(sceneObj.en, sceneObj.highlight, 'hl-neutral')}</div>`
           }
           <div class="front-helper-row" style="margin-top:12px;">
+            <button
+              class="subtle-btn js-play-audio"
+              type="button"
+              data-url="${esc(word.audio[sceneKey])}"
+              data-text="${esc(sceneObj.en)}"
+            >
+              ${SPEAKER_SVG}
+              <span>听原句</span>
+            </button>
             <button id="blind-toggle-btn" class="subtle-btn" type="button">
               ${listenBlindLocal ? '显示英文原句' : '切换纯盲听'}
             </button>
@@ -624,7 +630,7 @@ function renderStudyDone() {
       <div class="done-icon">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
       </div>
-      <h2 class="done-title">${illustratedOnlyMode ? '12 张场景图体验完成' : activeThemeId ? '本组主题已刷完' : '今日刷词任务已完成'}</h2>
+      <h2 class="done-title">${illustratedOnlyMode ? `${vocabData.meta.imageCount || 0} 张高区分度场景图体验完成` : activeThemeId ? '本组主题已刷完' : '今日刷词任务已完成'}</h2>
       <p class="done-desc">
         今天已累计刷词 <strong>${summary.todayReviewed}</strong> 次（新学 ${summary.todayNew} 词），已连续打卡 <strong>${summary.streak}</strong> 天。<br />
         碎片时间见好就收，画面和声音留在脑子里最稳。
@@ -989,7 +995,7 @@ async function precacheAllAudio(e) {
     if (w.image) imageUrls.push(w.image);
   }
   const audioCache = await caches.open('scene-vocab-audio-v1');
-  const imageCache = await caches.open('scene-vocab-images-v1');
+  const imageCache = await caches.open('scene-vocab-images-v2');
   const allJobs = [
     ...imageUrls.map((u) => ({ cache: imageCache, url: u })),
     ...audioUrls.map((u) => ({ cache: audioCache, url: u })),
