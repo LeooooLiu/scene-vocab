@@ -5,7 +5,7 @@
     "l1Count": 120,
     "l2Count": 120,
     "themeCount": 10,
-    "imageCount": 28
+    "imageCount": 52
   },
   "themes": [
     {
@@ -2269,7 +2269,8 @@
         "daily": "audio/compromise__daily.mp3",
         "work": "audio/compromise__work.mp3",
         "cet6": "audio/compromise__cet6.mp3"
-      }
+      },
+      "image": "images/compromise.webp"
     },
     {
       "id": "hold-off",
@@ -2310,7 +2311,8 @@
         "daily": "audio/hold-off__daily.mp3",
         "work": "audio/hold-off__work.mp3",
         "cet6": "audio/hold-off__cet6.mp3"
-      }
+      },
+      "image": "images/hold-off.webp"
     },
     {
       "id": "commit",
@@ -2351,7 +2353,8 @@
         "daily": "audio/commit__daily.mp3",
         "work": "audio/commit__work.mp3",
         "cet6": "audio/commit__cet6.mp3"
-      }
+      },
+      "image": "images/commit.webp"
     },
     {
       "id": "stick-to",
@@ -2392,7 +2395,8 @@
         "daily": "audio/stick-to__daily.mp3",
         "work": "audio/stick-to__work.mp3",
         "cet6": "audio/stick-to__cet6.mp3"
-      }
+      },
+      "image": "images/stick-to.webp"
     },
     {
       "id": "cut-back",
@@ -2433,7 +2437,8 @@
         "daily": "audio/cut-back__daily.mp3",
         "work": "audio/cut-back__work.mp3",
         "cet6": "audio/cut-back__cet6.mp3"
-      }
+      },
+      "image": "images/cut-back.webp"
     },
     {
       "id": "pay-off",
@@ -2474,7 +2479,8 @@
         "daily": "audio/pay-off__daily.mp3",
         "work": "audio/pay-off__work.mp3",
         "cet6": "audio/pay-off__cet6.mp3"
-      }
+      },
+      "image": "images/pay-off.webp"
     },
     {
       "id": "make-sense",
@@ -2515,7 +2521,8 @@
         "daily": "audio/make-sense__daily.mp3",
         "work": "audio/make-sense__work.mp3",
         "cet6": "audio/make-sense__cet6.mp3"
-      }
+      },
+      "image": "images/make-sense.webp"
     },
     {
       "id": "rule-of-thumb",
@@ -2556,7 +2563,8 @@
         "daily": "audio/rule-of-thumb__daily.mp3",
         "work": "audio/rule-of-thumb__work.mp3",
         "cet6": "audio/rule-of-thumb__cet6.mp3"
-      }
+      },
+      "image": "images/rule-of-thumb.webp"
     },
     {
       "id": "feasible",
@@ -3089,7 +3097,8 @@
         "daily": "audio/deliver__daily.mp3",
         "work": "audio/deliver__work.mp3",
         "cet6": "audio/deliver__cet6.mp3"
-      }
+      },
+      "image": "images/deliver.webp"
     },
     {
       "id": "roll-out",
@@ -3130,7 +3139,8 @@
         "daily": "audio/roll-out__daily.mp3",
         "work": "audio/roll-out__work.mp3",
         "cet6": "audio/roll-out__cet6.mp3"
-      }
+      },
+      "image": "images/roll-out.webp"
     },
     {
       "id": "catch-up",
@@ -3171,7 +3181,8 @@
         "daily": "audio/catch-up__daily.mp3",
         "work": "audio/catch-up__work.mp3",
         "cet6": "audio/catch-up__cet6.mp3"
-      }
+      },
+      "image": "images/catch-up.webp"
     },
     {
       "id": "pull-off",
@@ -3212,7 +3223,8 @@
         "daily": "audio/pull-off__daily.mp3",
         "work": "audio/pull-off__work.mp3",
         "cet6": "audio/pull-off__cet6.mp3"
-      }
+      },
+      "image": "images/pull-off.webp"
     },
     {
       "id": "take-over",
@@ -3253,7 +3265,8 @@
         "daily": "audio/take-over__daily.mp3",
         "work": "audio/take-over__work.mp3",
         "cet6": "audio/take-over__cet6.mp3"
-      }
+      },
+      "image": "images/take-over.webp"
     },
     {
       "id": "hand-over",
@@ -3294,7 +3307,8 @@
         "daily": "audio/hand-over__daily.mp3",
         "work": "audio/hand-over__work.mp3",
         "cet6": "audio/hand-over__cet6.mp3"
-      }
+      },
+      "image": "images/hand-over.webp"
     },
     {
       "id": "keep-track-of",
@@ -3335,7 +3349,8 @@
         "daily": "audio/keep-track-of__daily.mp3",
         "work": "audio/keep-track-of__work.mp3",
         "cet6": "audio/keep-track-of__cet6.mp3"
-      }
+      },
+      "image": "images/keep-track-of.webp"
     },
     {
       "id": "fall-behind",
@@ -3376,7 +3391,8 @@
         "daily": "audio/fall-behind__daily.mp3",
         "work": "audio/fall-behind__work.mp3",
         "cet6": "audio/fall-behind__cet6.mp3"
-      }
+      },
+      "image": "images/fall-behind.webp"
     },
     {
       "id": "step-in",
@@ -3417,7 +3433,8 @@
         "daily": "audio/step-in__daily.mp3",
         "work": "audio/step-in__work.mp3",
         "cet6": "audio/step-in__cet6.mp3"
-      }
+      },
+      "image": "images/step-in.webp"
     },
     {
       "id": "scale-up",
@@ -3458,7 +3475,8 @@
         "daily": "audio/scale-up__daily.mp3",
         "work": "audio/scale-up__work.mp3",
         "cet6": "audio/scale-up__cet6.mp3"
-      }
+      },
+      "image": "images/scale-up.webp"
     },
     {
       "id": "streamline",
@@ -3499,7 +3517,8 @@
         "daily": "audio/streamline__daily.mp3",
         "work": "audio/streamline__work.mp3",
         "cet6": "audio/streamline__cet6.mp3"
-      }
+      },
+      "image": "images/streamline.webp"
     },
     {
       "id": "kick-off",
@@ -3540,7 +3559,8 @@
         "daily": "audio/kick-off__daily.mp3",
         "work": "audio/kick-off__work.mp3",
         "cet6": "audio/kick-off__cet6.mp3"
-      }
+      },
+      "image": "images/kick-off.webp"
     },
     {
       "id": "implement",
@@ -4073,7 +4093,8 @@
         "daily": "audio/account-for__daily.mp3",
         "work": "audio/account-for__work.mp3",
         "cet6": "audio/account-for__cet6.mp3"
-      }
+      },
+      "image": "images/account-for.webp"
     },
     {
       "id": "lead-to",
@@ -4114,7 +4135,8 @@
         "daily": "audio/lead-to__daily.mp3",
         "work": "audio/lead-to__work.mp3",
         "cet6": "audio/lead-to__cet6.mp3"
-      }
+      },
+      "image": "images/lead-to.webp"
     },
     {
       "id": "stand-out",
@@ -4155,7 +4177,8 @@
         "daily": "audio/stand-out__daily.mp3",
         "work": "audio/stand-out__work.mp3",
         "cet6": "audio/stand-out__cet6.mp3"
-      }
+      },
+      "image": "images/stand-out.webp"
     },
     {
       "id": "level-off",
@@ -4196,7 +4219,8 @@
         "daily": "audio/level-off__daily.mp3",
         "work": "audio/level-off__work.mp3",
         "cet6": "audio/level-off__cet6.mp3"
-      }
+      },
+      "image": "images/level-off.webp"
     },
     {
       "id": "pick-up",
