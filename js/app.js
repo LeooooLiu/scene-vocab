@@ -171,85 +171,74 @@ function renderBackContentHtml(word, { selectedScene, showAll }) {
     .map((c) => c.trim())
     .filter(Boolean);
 
-  const headerHtml = word.image
+  const hasImage = Boolean(word.image);
+
+  const heroImageHtml = hasImage
     ? `
-      <div class="back-hero-row">
-        <div class="back-thumb js-zoom-img" data-img="${esc(word.image)}" title="点击放大场景图">
-          <img src="${esc(word.image)}" alt="${esc(word.word)} 场景图" loading="eager" />
-          <span class="back-thumb-zoom">大图</span>
-        </div>
-        <div class="back-hero-main">
-          <div class="word-title-wrap">
-            <div
-              class="headword js-play-audio"
-              data-url="${esc(word.audio.word)}"
-              data-text="${esc(word.word)}"
-            >${esc(word.word)}</div>
-            <div class="phonetic-row">
-              <span class="phonetic">${esc(word.phonetic)}</span>
-              <span class="pos-tag">${esc(word.pos)}</span>
-            </div>
-            <div class="short-meaning">${esc(word.shortMeaning)}</div>
-          </div>
-          <button
-            class="audio-icon-btn js-play-audio"
-            type="button"
-            data-url="${esc(word.audio.word)}"
-            data-text="${esc(word.word)}"
-            aria-label="播放单词发音"
-          >${SPEAKER_SVG}</button>
-        </div>
+      <div class="back-scene-hero js-zoom-img" data-img="${esc(word.image)}" title="点击全屏放大">
+        <img src="${esc(word.image)}" alt="${esc(word.word)} 场景图" loading="eager" />
       </div>
     `
-    : `
-      <div class="word-header">
-        <div class="word-title-wrap">
-          <div
+    : '';
+
+  const wordBlockHtml = `
+    <div class="compact-word-block">
+      <div class="compact-word-top">
+        <div class="compact-word-line">
+          <span
             class="headword js-play-audio"
             data-url="${esc(word.audio.word)}"
             data-text="${esc(word.word)}"
-          >${esc(word.word)}</div>
-          <div class="phonetic-row">
-            <span class="phonetic">${esc(word.phonetic)}</span>
-            <span class="pos-tag">${esc(word.pos)}</span>
-          </div>
-          <div class="short-meaning">${esc(word.shortMeaning)}</div>
+          >${esc(word.word)}</span>
+          <span class="phonetic">${esc(word.phonetic)}</span>
+          <span class="pos-tag">${esc(word.pos)}</span>
         </div>
         <button
-          class="audio-icon-btn js-play-audio"
+          class="audio-icon-btn small js-play-audio"
           type="button"
           data-url="${esc(word.audio.word)}"
           data-text="${esc(word.word)}"
           aria-label="播放单词发音"
         >${SPEAKER_SVG}</button>
       </div>
+      <div class="compact-meaning-row">
+        <span class="compact-meaning-text">${esc(word.shortMeaning)}</span>
+        ${chunks.map((c) => `<span class="compact-chunk-pill">${esc(c)}</span>`).join('')}
+      </div>
+    </div>
+  `;
+
+  // Only show text core-image box as fallback for words not yet illustrated
+  const fallbackCoreHtml = hasImage
+    ? ''
+    : `
+      <div class="core-image-box">
+        <div class="core-image-label">核心画面 · 场景图待补齐</div>
+        <div class="core-image-text">${esc(word.coreImage)}</div>
+      </div>
     `;
 
   const visibleScenes = showAll ? ['daily', 'work', 'cet6'] : [selectedScene];
 
   return `
-    ${headerHtml}
-
-    <div class="core-image-box">
-      <div class="core-image-label">核心画面 · 一句话看透</div>
-      <div class="core-image-text">${esc(word.coreImage)}</div>
-      <div class="chunk-strip">
-        ${chunks.map((c) => `<span class="chunk-pill">${esc(c)}</span>`).join('')}
-      </div>
-    </div>
+    ${heroImageHtml}
+    ${wordBlockHtml}
+    ${fallbackCoreHtml}
 
     <div class="scene-tabs-bar">
       <div class="scene-tabs" role="tablist">
         ${['daily', 'work', 'cet6']
-          .map(
-            (sk) => `
+          .map((sk) => {
+            const isActive = !showAll && selectedScene === sk;
+            return `
             <button
-              class="scene-tab-btn ${!showAll && selectedScene === sk ? 'active' : ''}"
+              class="scene-tab-btn ${isActive ? 'active' : ''}"
               data-scene="${sk}"
               type="button"
               role="tab"
-            >${SCENE_LABELS[sk]}</button>`
-          )
+              aria-selected="${isActive ? 'true' : 'false'}"
+            >${SCENE_LABELS[sk]}</button>`;
+          })
           .join('')}
       </div>
       <button class="scene-expand-btn" type="button">${showAll ? '收起为单标签' : '展开全部'}</button>
@@ -259,9 +248,13 @@ function renderBackContentHtml(word, { selectedScene, showAll }) {
       ${visibleScenes.map((sk) => renderSingleSceneItem(word, sk)).join('')}
     </div>
 
-    <div class="tip-box">
-      <strong>六级替换 & 避坑：</strong>${esc(word.cet6Tip)}
-    </div>
+    <details class="tip-details">
+      <summary>
+        <span>六级替换 & 避坑</span>
+        <span class="tip-chevron" aria-hidden="true">▸</span>
+      </summary>
+      <div class="tip-details-body">${esc(word.cet6Tip)}</div>
+    </details>
   `;
 }
 
@@ -533,11 +526,12 @@ function renderStudy() {
     bindZoomImages(elStudyStage);
   } else {
     elStudyStage.innerHTML = `
-      <article class="flashcard">
-        <div class="card-meta-row">
-          <div class="meta-left">${levelBadge}<span class="badge badge-theme">${esc(theme?.title || '')}</span></div>
-          ${kindBadge}
-        </div>
+      <article class="flashcard ${word.image ? 'has-hero' : ''}">
+        ${
+          word.image
+            ? ''
+            : `<div class="card-meta-row"><div class="meta-left">${levelBadge}<span class="badge badge-theme">${esc(theme?.title || '')}</span></div>${kindBadge}</div>`
+        }
         ${renderBackContentHtml(word, { selectedScene: activeBackScene, showAll: expandAllScenes })}
       </article>
     `;

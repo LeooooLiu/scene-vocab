@@ -351,54 +351,124 @@ html, body {
   flex-shrink: 0;
 }
 
-/* Back Card Compact Anchor Thumb */
-.back-hero-row {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  padding-bottom: 14px;
-  border-bottom: 1px solid var(--border);
-}
-
-.back-thumb {
-  width: 86px;
-  height: 86px;
-  border-radius: 12px;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  background: var(--surface-muted);
-  flex-shrink: 0;
-  cursor: zoom-in;
-  position: relative;
-}
-
-.back-thumb img {
+/* Unified Back / Detail Sheet Full-Width Scene Hero */
+.back-scene-hero {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 42%;
+  border-radius: 13px;
+  overflow: hidden;
+  background: var(--surface-soft);
+  border: 1px solid color-mix(in srgb, var(--border) 85%, transparent);
+  margin-bottom: 12px;
+  cursor: zoom-in;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.back-scene-hero img {
+  width: 100%;
+  max-height: 220px;
+  height: auto;
+  object-fit: contain;
   display: block;
 }
 
-.back-thumb-zoom {
-  position: absolute;
-  right: 4px;
-  bottom: 4px;
-  font-size: 10px;
-  font-weight: 700;
-  padding: 1px 5px;
-  border-radius: 4px;
-  background: rgba(24, 22, 19, 0.68);
-  color: #FFFFFF;
+.sheet-body .back-scene-hero img {
+  max-height: 268px;
 }
 
-.back-hero-main {
-  flex: 1;
-  min-width: 0;
+.compact-word-block {
+  padding-bottom: 11px;
+  border-bottom: 1px solid var(--border);
+}
+
+.compact-word-top {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  gap: 10px;
+}
+
+.compact-word-line {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.compact-word-line .headword {
+  font-size: 24px;
+  line-height: 1.15;
+}
+
+.compact-meaning-row {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+}
+
+.compact-meaning-text {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent-text);
+  line-height: 1.35;
+}
+
+.compact-chunk-pill {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  background: var(--surface-muted);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+/* Collapsible CET-6 Tip */
+.tip-details {
+  margin-top: 10px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.tip-details summary {
+  list-style: none;
+  padding: 8px 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  user-select: none;
+}
+
+.tip-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.tip-chevron {
+  font-size: 12px;
+  color: var(--ink-muted);
+  transition: transform 0.16s ease;
+}
+
+.tip-details[open] .tip-chevron {
+  transform: rotate(90deg);
+}
+
+.tip-details-body {
+  padding: 0 12px 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+  border-top: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+  padding-top: 8px;
 }
 
 /* Scene Switcher Tabs (Anti-Text-Wall) */
@@ -407,8 +477,8 @@ html, body {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  margin-top: 14px;
-  margin-bottom: 10px;
+  margin-top: 10px;
+  margin-bottom: 8px;
 }
 
 .scene-tabs {
@@ -886,7 +956,7 @@ html, body {
 
 .scene-item {
   border-radius: var(--radius-md);
-  padding: 12px 13px;
+  padding: 10px 12px;
   border: 1px solid var(--border);
   border-left-width: 3.5px;
   display: flex;
@@ -1546,7 +1616,7 @@ html, body {
 .sheet-panel {
   width: 100%;
   max-width: 520px;
-  max-height: 88dvh;
+  max-height: 92dvh;
   background: var(--surface);
   border-radius: 22px 22px 0 0;
   display: flex;
@@ -1600,7 +1670,7 @@ html, body {
 }
 
 .sheet-body {
-  padding: 16px 18px 24px;
+  padding: 12px 16px 20px;
   overflow-y: auto;
 }
 
