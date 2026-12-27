@@ -5,7 +5,7 @@
     "l1Count": 120,
     "l2Count": 120,
     "themeCount": 10,
-    "imageCount": 52
+    "imageCount": 68
   },
   "themes": [
     {
@@ -4261,7 +4261,8 @@
         "daily": "audio/pick-up__daily.mp3",
         "work": "audio/pick-up__work.mp3",
         "cet6": "audio/pick-up__cet6.mp3"
-      }
+      },
+      "image": "images/pick-up.webp"
     },
     {
       "id": "drop-off",
@@ -4302,7 +4303,8 @@
         "daily": "audio/drop-off__daily.mp3",
         "work": "audio/drop-off__work.mp3",
         "cet6": "audio/drop-off__cet6.mp3"
-      }
+      },
+      "image": "images/drop-off.webp"
     },
     {
       "id": "turn-out",
@@ -4343,7 +4345,8 @@
         "daily": "audio/turn-out__daily.mp3",
         "work": "audio/turn-out__work.mp3",
         "cet6": "audio/turn-out__cet6.mp3"
-      }
+      },
+      "image": "images/turn-out.webp"
     },
     {
       "id": "indicate",
@@ -4384,7 +4387,8 @@
         "daily": "audio/indicate__daily.mp3",
         "work": "audio/indicate__work.mp3",
         "cet6": "audio/indicate__cet6.mp3"
-      }
+      },
+      "image": "images/indicate.webp"
     },
     {
       "id": "reflect",
@@ -4425,7 +4429,8 @@
         "daily": "audio/reflect__daily.mp3",
         "work": "audio/reflect__work.mp3",
         "cet6": "audio/reflect__cet6.mp3"
-      }
+      },
+      "image": "images/reflect.webp"
     },
     {
       "id": "estimate",
@@ -4466,7 +4471,8 @@
         "daily": "audio/estimate__daily.mp3",
         "work": "audio/estimate__work.mp3",
         "cet6": "audio/estimate__cet6.mp3"
-      }
+      },
+      "image": "images/estimate.webp"
     },
     {
       "id": "factor-in",
@@ -4507,7 +4513,8 @@
         "daily": "audio/factor-in__daily.mp3",
         "work": "audio/factor-in__work.mp3",
         "cet6": "audio/factor-in__cet6.mp3"
-      }
+      },
+      "image": "images/factor-in.webp"
     },
     {
       "id": "benchmark",
@@ -4548,7 +4555,8 @@
         "daily": "audio/benchmark__daily.mp3",
         "work": "audio/benchmark__work.mp3",
         "cet6": "audio/benchmark__cet6.mp3"
-      }
+      },
+      "image": "images/benchmark.webp"
     },
     {
       "id": "attribute",
@@ -5081,7 +5089,8 @@
         "daily": "audio/convince__daily.mp3",
         "work": "audio/convince__work.mp3",
         "cet6": "audio/convince__cet6.mp3"
-      }
+      },
+      "image": "images/convince.webp"
     },
     {
       "id": "push-back",
@@ -5122,7 +5131,8 @@
         "daily": "audio/push-back__daily.mp3",
         "work": "audio/push-back__work.mp3",
         "cet6": "audio/push-back__cet6.mp3"
-      }
+      },
+      "image": "images/push-back.webp"
     },
     {
       "id": "dismiss",
@@ -5163,7 +5173,8 @@
         "daily": "audio/dismiss__daily.mp3",
         "work": "audio/dismiss__work.mp3",
         "cet6": "audio/dismiss__cet6.mp3"
-      }
+      },
+      "image": "images/dismiss.webp"
     },
     {
       "id": "insist",
@@ -5204,7 +5215,8 @@
         "daily": "audio/insist__daily.mp3",
         "work": "audio/insist__work.mp3",
         "cet6": "audio/insist__cet6.mp3"
-      }
+      },
+      "image": "images/insist.webp"
     },
     {
       "id": "acknowledge",
@@ -5245,7 +5257,8 @@
         "daily": "audio/acknowledge__daily.mp3",
         "work": "audio/acknowledge__work.mp3",
         "cet6": "audio/acknowledge__cet6.mp3"
-      }
+      },
+      "image": "images/acknowledge.webp"
     },
     {
       "id": "object-to",
@@ -5286,7 +5299,8 @@
         "daily": "audio/object-to__daily.mp3",
         "work": "audio/object-to__work.mp3",
         "cet6": "audio/object-to__cet6.mp3"
-      }
+      },
+      "image": "images/object-to.webp"
     },
     {
       "id": "back-up",
@@ -5327,7 +5341,8 @@
         "daily": "audio/back-up__daily.mp3",
         "work": "audio/back-up__work.mp3",
         "cet6": "audio/back-up__cet6.mp3"
-      }
+      },
+      "image": "images/back-up.webp"
     },
     {
       "id": "take-for-granted",
@@ -5368,7 +5383,8 @@
         "daily": "audio/take-for-granted__daily.mp3",
         "work": "audio/take-for-granted__work.mp3",
         "cet6": "audio/take-for-granted__cet6.mp3"
-      }
+      },
+      "image": "images/take-for-granted.webp"
     },
     {
       "id": "skeptical",
