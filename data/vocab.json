@@ -5,7 +5,7 @@
     "l1Count": 120,
     "l2Count": 120,
     "themeCount": 10,
-    "imageCount": 124
+    "imageCount": 132
   },
   "themes": [
     {
@@ -781,7 +781,8 @@
         "daily": "audio/imply__daily.mp3",
         "work": "audio/imply__work.mp3",
         "cet6": "audio/imply__cet6.mp3"
-      }
+      },
+      "image": "images/imply.webp"
     },
     {
       "id": "convey",
@@ -822,7 +823,8 @@
         "daily": "audio/convey__daily.mp3",
         "work": "audio/convey__work.mp3",
         "cet6": "audio/convey__cet6.mp3"
-      }
+      },
+      "image": "images/convey.webp"
     },
     {
       "id": "misconception",
@@ -863,7 +865,8 @@
         "daily": "audio/misconception__daily.mp3",
         "work": "audio/misconception__work.mp3",
         "cet6": "audio/misconception__cet6.mp3"
-      }
+      },
+      "image": "images/misconception.webp"
     },
     {
       "id": "coherent",
@@ -904,7 +907,8 @@
         "daily": "audio/coherent__daily.mp3",
         "work": "audio/coherent__work.mp3",
         "cet6": "audio/coherent__cet6.mp3"
-      }
+      },
+      "image": "images/coherent.webp"
     },
     {
       "id": "concise",
@@ -945,7 +949,8 @@
         "daily": "audio/concise__daily.mp3",
         "work": "audio/concise__work.mp3",
         "cet6": "audio/concise__cet6.mp3"
-      }
+      },
+      "image": "images/concise.webp"
     },
     {
       "id": "underlying",
@@ -986,7 +991,8 @@
         "daily": "audio/underlying__daily.mp3",
         "work": "audio/underlying__work.mp3",
         "cet6": "audio/underlying__cet6.mp3"
-      }
+      },
+      "image": "images/underlying.webp"
     },
     {
       "id": "persuasive",
@@ -1027,7 +1033,8 @@
         "daily": "audio/persuasive__daily.mp3",
         "work": "audio/persuasive__work.mp3",
         "cet6": "audio/persuasive__cet6.mp3"
-      }
+      },
+      "image": "images/persuasive.webp"
     },
     {
       "id": "nuance",
@@ -1068,7 +1075,8 @@
         "daily": "audio/nuance__daily.mp3",
         "work": "audio/nuance__work.mp3",
         "cet6": "audio/nuance__cet6.mp3"
-      }
+      },
+      "image": "images/nuance.webp"
     },
     {
       "id": "figure-out",
