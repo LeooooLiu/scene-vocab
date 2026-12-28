@@ -5,7 +5,7 @@
     "l1Count": 120,
     "l2Count": 120,
     "themeCount": 10,
-    "imageCount": 100
+    "imageCount": 108
   },
   "themes": [
     {
@@ -8245,7 +8245,8 @@
         "daily": "audio/phase-out__daily.mp3",
         "work": "audio/phase-out__work.mp3",
         "cet6": "audio/phase-out__cet6.mp3"
-      }
+      },
+      "image": "images/phase-out.webp"
     },
     {
       "id": "keep-up-with",
@@ -8286,7 +8287,8 @@
         "daily": "audio/keep-up-with__daily.mp3",
         "work": "audio/keep-up-with__work.mp3",
         "cet6": "audio/keep-up-with__cet6.mp3"
-      }
+      },
+      "image": "images/keep-up-with.webp"
     },
     {
       "id": "wear-off",
@@ -8327,7 +8329,8 @@
         "daily": "audio/wear-off__daily.mp3",
         "work": "audio/wear-off__work.mp3",
         "cet6": "audio/wear-off__cet6.mp3"
-      }
+      },
+      "image": "images/wear-off.webp"
     },
     {
       "id": "bounce-back",
@@ -8368,7 +8371,8 @@
         "daily": "audio/bounce-back__daily.mp3",
         "work": "audio/bounce-back__work.mp3",
         "cet6": "audio/bounce-back__cet6.mp3"
-      }
+      },
+      "image": "images/bounce-back.webp"
     },
     {
       "id": "build-up",
@@ -8409,7 +8413,8 @@
         "daily": "audio/build-up__daily.mp3",
         "work": "audio/build-up__work.mp3",
         "cet6": "audio/build-up__cet6.mp3"
-      }
+      },
+      "image": "images/build-up.webp"
     },
     {
       "id": "take-shape",
@@ -8450,7 +8455,8 @@
         "daily": "audio/take-shape__daily.mp3",
         "work": "audio/take-shape__work.mp3",
         "cet6": "audio/take-shape__cet6.mp3"
-      }
+      },
+      "image": "images/take-shape.webp"
     },
     {
       "id": "switch-over",
@@ -8491,7 +8497,8 @@
         "daily": "audio/switch-over__daily.mp3",
         "work": "audio/switch-over__work.mp3",
         "cet6": "audio/switch-over__cet6.mp3"
-      }
+      },
+      "image": "images/switch-over.webp"
     },
     {
       "id": "burn-out",
@@ -8532,7 +8539,8 @@
         "daily": "audio/burn-out__daily.mp3",
         "work": "audio/burn-out__work.mp3",
         "cet6": "audio/burn-out__cet6.mp3"
-      }
+      },
+      "image": "images/burn-out.webp"
     },
     {
       "id": "transform",
