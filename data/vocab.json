@@ -5,7 +5,7 @@
     "l1Count": 120,
     "l2Count": 120,
     "themeCount": 10,
-    "imageCount": 92
+    "imageCount": 100
   },
   "themes": [
     {
@@ -7417,7 +7417,8 @@
         "daily": "audio/turn-down__daily.mp3",
         "work": "audio/turn-down__work.mp3",
         "cet6": "audio/turn-down__cet6.mp3"
-      }
+      },
+      "image": "images/turn-down.webp"
     },
     {
       "id": "count-on",
@@ -7458,7 +7459,8 @@
         "daily": "audio/count-on__daily.mp3",
         "work": "audio/count-on__work.mp3",
         "cet6": "audio/count-on__cet6.mp3"
-      }
+      },
+      "image": "images/count-on.webp"
     },
     {
       "id": "look-forward-to",
@@ -7499,7 +7501,8 @@
         "daily": "audio/look-forward-to__daily.mp3",
         "work": "audio/look-forward-to__work.mp3",
         "cet6": "audio/look-forward-to__cet6.mp3"
-      }
+      },
+      "image": "images/look-forward-to.webp"
     },
     {
       "id": "chill-out",
@@ -7540,7 +7543,8 @@
         "daily": "audio/chill-out__daily.mp3",
         "work": "audio/chill-out__work.mp3",
         "cet6": "audio/chill-out__cet6.mp3"
-      }
+      },
+      "image": "images/chill-out.webp"
     },
     {
       "id": "accommodate",
@@ -8073,7 +8077,8 @@
         "daily": "audio/adapt-to__daily.mp3",
         "work": "audio/adapt-to__work.mp3",
         "cet6": "audio/adapt-to__cet6.mp3"
-      }
+      },
+      "image": "images/adapt-to.webp"
     },
     {
       "id": "shift",
@@ -8114,7 +8119,8 @@
         "daily": "audio/shift__daily.mp3",
         "work": "audio/shift__work.mp3",
         "cet6": "audio/shift__cet6.mp3"
-      }
+      },
+      "image": "images/shift.webp"
     },
     {
       "id": "fade-away",
@@ -8155,7 +8161,8 @@
         "daily": "audio/fade-away__daily.mp3",
         "work": "audio/fade-away__work.mp3",
         "cet6": "audio/fade-away__cet6.mp3"
-      }
+      },
+      "image": "images/fade-away.webp"
     },
     {
       "id": "catch-on",
@@ -8196,7 +8203,8 @@
         "daily": "audio/catch-on__daily.mp3",
         "work": "audio/catch-on__work.mp3",
         "cet6": "audio/catch-on__cet6.mp3"
-      }
+      },
+      "image": "images/catch-on.webp"
     },
     {
       "id": "phase-out",
