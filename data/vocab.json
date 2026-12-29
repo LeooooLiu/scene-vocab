@@ -5,7 +5,7 @@
     "l1Count": 120,
     "l2Count": 120,
     "themeCount": 10,
-    "imageCount": 136
+    "imageCount": 168
   },
   "themes": [
     {
@@ -1789,7 +1789,8 @@
         "daily": "audio/trigger__daily.mp3",
         "work": "audio/trigger__work.mp3",
         "cet6": "audio/trigger__cet6.mp3"
-      }
+      },
+      "image": "images/trigger.webp"
     },
     {
       "id": "complicate",
@@ -1830,7 +1831,8 @@
         "daily": "audio/complicate__daily.mp3",
         "work": "audio/complicate__work.mp3",
         "cet6": "audio/complicate__cet6.mp3"
-      }
+      },
+      "image": "images/complicate.webp"
     },
     {
       "id": "vulnerable",
@@ -1871,7 +1873,8 @@
         "daily": "audio/vulnerable__daily.mp3",
         "work": "audio/vulnerable__work.mp3",
         "cet6": "audio/vulnerable__cet6.mp3"
-      }
+      },
+      "image": "images/vulnerable.webp"
     },
     {
       "id": "obstacle",
@@ -1912,7 +1915,8 @@
         "daily": "audio/obstacle__daily.mp3",
         "work": "audio/obstacle__work.mp3",
         "cet6": "audio/obstacle__cet6.mp3"
-      }
+      },
+      "image": "images/obstacle.webp"
     },
     {
       "id": "disrupt",
@@ -1953,7 +1957,8 @@
         "daily": "audio/disrupt__daily.mp3",
         "work": "audio/disrupt__work.mp3",
         "cet6": "audio/disrupt__cet6.mp3"
-      }
+      },
+      "image": "images/disrupt.webp"
     },
     {
       "id": "chronic",
@@ -1994,7 +1999,8 @@
         "daily": "audio/chronic__daily.mp3",
         "work": "audio/chronic__work.mp3",
         "cet6": "audio/chronic__cet6.mp3"
-      }
+      },
+      "image": "images/chronic.webp"
     },
     {
       "id": "alleviate",
@@ -2035,7 +2041,8 @@
         "daily": "audio/alleviate__daily.mp3",
         "work": "audio/alleviate__work.mp3",
         "cet6": "audio/alleviate__cet6.mp3"
-      }
+      },
+      "image": "images/alleviate.webp"
     },
     {
       "id": "preventive",
@@ -2076,7 +2083,8 @@
         "daily": "audio/preventive__daily.mp3",
         "work": "audio/preventive__work.mp3",
         "cet6": "audio/preventive__cet6.mp3"
-      }
+      },
+      "image": "images/preventive.webp"
     },
     {
       "id": "trade-off",
@@ -2621,7 +2629,8 @@
         "daily": "audio/feasible__daily.mp3",
         "work": "audio/feasible__work.mp3",
         "cet6": "audio/feasible__cet6.mp3"
-      }
+      },
+      "image": "images/feasible.webp"
     },
     {
       "id": "viable",
@@ -2662,7 +2671,8 @@
         "daily": "audio/viable__daily.mp3",
         "work": "audio/viable__work.mp3",
         "cet6": "audio/viable__cet6.mp3"
-      }
+      },
+      "image": "images/viable.webp"
     },
     {
       "id": "inevitable",
@@ -2703,7 +2713,8 @@
         "daily": "audio/inevitable__daily.mp3",
         "work": "audio/inevitable__work.mp3",
         "cet6": "audio/inevitable__cet6.mp3"
-      }
+      },
+      "image": "images/inevitable.webp"
     },
     {
       "id": "pragmatic",
@@ -2744,7 +2755,8 @@
         "daily": "audio/pragmatic__daily.mp3",
         "work": "audio/pragmatic__work.mp3",
         "cet6": "audio/pragmatic__cet6.mp3"
-      }
+      },
+      "image": "images/pragmatic.webp"
     },
     {
       "id": "arbitrary",
@@ -2785,7 +2797,8 @@
         "daily": "audio/arbitrary__daily.mp3",
         "work": "audio/arbitrary__work.mp3",
         "cet6": "audio/arbitrary__cet6.mp3"
-      }
+      },
+      "image": "images/arbitrary.webp"
     },
     {
       "id": "justify",
@@ -2826,7 +2839,8 @@
         "daily": "audio/justify__daily.mp3",
         "work": "audio/justify__work.mp3",
         "cet6": "audio/justify__cet6.mp3"
-      }
+      },
+      "image": "images/justify.webp"
     },
     {
       "id": "allocate",
@@ -2867,7 +2881,8 @@
         "daily": "audio/allocate__daily.mp3",
         "work": "audio/allocate__work.mp3",
         "cet6": "audio/allocate__cet6.mp3"
-      }
+      },
+      "image": "images/allocate.webp"
     },
     {
       "id": "criteria",
@@ -2908,7 +2923,8 @@
         "daily": "audio/criteria__daily.mp3",
         "work": "audio/criteria__work.mp3",
         "cet6": "audio/criteria__cet6.mp3"
-      }
+      },
+      "image": "images/criteria.webp"
     },
     {
       "id": "substantial",
@@ -2949,7 +2965,8 @@
         "daily": "audio/substantial__daily.mp3",
         "work": "audio/substantial__work.mp3",
         "cet6": "audio/substantial__cet6.mp3"
-      }
+      },
+      "image": "images/substantial.webp"
     },
     {
       "id": "marginal",
@@ -2990,7 +3007,8 @@
         "daily": "audio/marginal__daily.mp3",
         "work": "audio/marginal__work.mp3",
         "cet6": "audio/marginal__cet6.mp3"
-      }
+      },
+      "image": "images/marginal.webp"
     },
     {
       "id": "optimal",
@@ -3031,7 +3049,8 @@
         "daily": "audio/optimal__daily.mp3",
         "work": "audio/optimal__work.mp3",
         "cet6": "audio/optimal__cet6.mp3"
-      }
+      },
+      "image": "images/optimal.webp"
     },
     {
       "id": "dilemma",
@@ -3072,7 +3091,8 @@
         "daily": "audio/dilemma__daily.mp3",
         "work": "audio/dilemma__work.mp3",
         "cet6": "audio/dilemma__cet6.mp3"
-      }
+      },
+      "image": "images/dilemma.webp"
     },
     {
       "id": "deliver",
@@ -3617,7 +3637,8 @@
         "daily": "audio/implement__daily.mp3",
         "work": "audio/implement__work.mp3",
         "cet6": "audio/implement__cet6.mp3"
-      }
+      },
+      "image": "images/implement.webp"
     },
     {
       "id": "coordinate",
@@ -3658,7 +3679,8 @@
         "daily": "audio/coordinate__daily.mp3",
         "work": "audio/coordinate__work.mp3",
         "cet6": "audio/coordinate__cet6.mp3"
-      }
+      },
+      "image": "images/coordinate.webp"
     },
     {
       "id": "delegate",
@@ -3699,7 +3721,8 @@
         "daily": "audio/delegate__daily.mp3",
         "work": "audio/delegate__work.mp3",
         "cet6": "audio/delegate__cet6.mp3"
-      }
+      },
+      "image": "images/delegate.webp"
     },
     {
       "id": "accelerate",
@@ -3740,7 +3763,8 @@
         "daily": "audio/accelerate__daily.mp3",
         "work": "audio/accelerate__work.mp3",
         "cet6": "audio/accelerate__cet6.mp3"
-      }
+      },
+      "image": "images/accelerate.webp"
     },
     {
       "id": "deploy",
@@ -3781,7 +3805,8 @@
         "daily": "audio/deploy__daily.mp3",
         "work": "audio/deploy__work.mp3",
         "cet6": "audio/deploy__cet6.mp3"
-      }
+      },
+      "image": "images/deploy.webp"
     },
     {
       "id": "initiate",
@@ -3822,7 +3847,8 @@
         "daily": "audio/initiate__daily.mp3",
         "work": "audio/initiate__work.mp3",
         "cet6": "audio/initiate__cet6.mp3"
-      }
+      },
+      "image": "images/initiate.webp"
     },
     {
       "id": "sustain",
@@ -3863,7 +3889,8 @@
         "daily": "audio/sustain__daily.mp3",
         "work": "audio/sustain__work.mp3",
         "cet6": "audio/sustain__cet6.mp3"
-      }
+      },
+      "image": "images/sustain.webp"
     },
     {
       "id": "reinforce",
@@ -3904,7 +3931,8 @@
         "daily": "audio/reinforce__daily.mp3",
         "work": "audio/reinforce__work.mp3",
         "cet6": "audio/reinforce__cet6.mp3"
-      }
+      },
+      "image": "images/reinforce.webp"
     },
     {
       "id": "facilitate",
@@ -3945,7 +3973,8 @@
         "daily": "audio/facilitate__daily.mp3",
         "work": "audio/facilitate__work.mp3",
         "cet6": "audio/facilitate__cet6.mp3"
-      }
+      },
+      "image": "images/facilitate.webp"
     },
     {
       "id": "comply",
@@ -3986,7 +4015,8 @@
         "daily": "audio/comply__daily.mp3",
         "work": "audio/comply__work.mp3",
         "cet6": "audio/comply__cet6.mp3"
-      }
+      },
+      "image": "images/comply.webp"
     },
     {
       "id": "incorporate",
@@ -4027,7 +4057,8 @@
         "daily": "audio/incorporate__daily.mp3",
         "work": "audio/incorporate__work.mp3",
         "cet6": "audio/incorporate__cet6.mp3"
-      }
+      },
+      "image": "images/incorporate.webp"
     },
     {
       "id": "milestone",
@@ -4068,7 +4099,8 @@
         "daily": "audio/milestone__daily.mp3",
         "work": "audio/milestone__work.mp3",
         "cet6": "audio/milestone__cet6.mp3"
-      }
+      },
+      "image": "images/milestone.webp"
     },
     {
       "id": "account-for",
