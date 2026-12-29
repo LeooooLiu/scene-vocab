@@ -5,7 +5,7 @@
     "l1Count": 120,
     "l2Count": 120,
     "themeCount": 10,
-    "imageCount": 132
+    "imageCount": 136
   },
   "themes": [
     {
@@ -1621,7 +1621,8 @@
         "daily": "audio/mitigate__daily.mp3",
         "work": "audio/mitigate__work.mp3",
         "cet6": "audio/mitigate__cet6.mp3"
-      }
+      },
+      "image": "images/mitigate.webp"
     },
     {
       "id": "remedy",
@@ -1662,7 +1663,8 @@
         "daily": "audio/remedy__daily.mp3",
         "work": "audio/remedy__work.mp3",
         "cet6": "audio/remedy__cet6.mp3"
-      }
+      },
+      "image": "images/remedy.webp"
     },
     {
       "id": "diagnose",
@@ -1703,7 +1705,8 @@
         "daily": "audio/diagnose__daily.mp3",
         "work": "audio/diagnose__work.mp3",
         "cet6": "audio/diagnose__cet6.mp3"
-      }
+      },
+      "image": "images/diagnose.webp"
     },
     {
       "id": "deteriorate",
@@ -1744,7 +1747,8 @@
         "daily": "audio/deteriorate__daily.mp3",
         "work": "audio/deteriorate__work.mp3",
         "cet6": "audio/deteriorate__cet6.mp3"
-      }
+      },
+      "image": "images/deteriorate.webp"
     },
     {
       "id": "trigger",
