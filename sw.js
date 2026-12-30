@@ -1,6 +1,6 @@
-const SHELL_CACHE = 'scene-vocab-shell-v16';
+const SHELL_CACHE = 'scene-vocab-shell-v17';
 const AUDIO_CACHE = 'scene-vocab-audio-v1';
-const IMAGE_CACHE = 'scene-vocab-images-v14';
+const IMAGE_CACHE = 'scene-vocab-images-v15';
 
 const SHELL_ASSETS = [
   './',
