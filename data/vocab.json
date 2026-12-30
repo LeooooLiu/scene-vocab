@@ -5,7 +5,7 @@
     "l1Count": 120,
     "l2Count": 120,
     "themeCount": 10,
-    "imageCount": 192
+    "imageCount": 216
   },
   "themes": [
     {
@@ -6661,7 +6661,8 @@
         "daily": "audio/subject__daily.mp3",
         "work": "audio/subject__work.mp3",
         "cet6": "audio/subject__cet6.mp3"
-      }
+      },
+      "image": "images/subject.webp"
     },
     {
       "id": "practice",
@@ -6702,7 +6703,8 @@
         "daily": "audio/practice__daily.mp3",
         "work": "audio/practice__work.mp3",
         "cet6": "audio/practice__cet6.mp3"
-      }
+      },
+      "image": "images/practice.webp"
     },
     {
       "id": "signal",
@@ -6743,7 +6745,8 @@
         "daily": "audio/signal__daily.mp3",
         "work": "audio/signal__work.mp3",
         "cet6": "audio/signal__cet6.mp3"
-      }
+      },
+      "image": "images/signal.webp"
     },
     {
       "id": "introduce",
@@ -6784,7 +6787,8 @@
         "daily": "audio/introduce__daily.mp3",
         "work": "audio/introduce__work.mp3",
         "cet6": "audio/introduce__cet6.mp3"
-      }
+      },
+      "image": "images/introduce.webp"
     },
     {
       "id": "rest",
@@ -6825,7 +6829,8 @@
         "daily": "audio/rest__daily.mp3",
         "work": "audio/rest__work.mp3",
         "cet6": "audio/rest__cet6.mp3"
-      }
+      },
+      "image": "images/rest.webp"
     },
     {
       "id": "reserve",
@@ -6866,7 +6871,8 @@
         "daily": "audio/reserve__daily.mp3",
         "work": "audio/reserve__work.mp3",
         "cet6": "audio/reserve__cet6.mp3"
-      }
+      },
+      "image": "images/reserve.webp"
     },
     {
       "id": "yield",
@@ -6907,7 +6913,8 @@
         "daily": "audio/yield__daily.mp3",
         "work": "audio/yield__work.mp3",
         "cet6": "audio/yield__cet6.mp3"
-      }
+      },
+      "image": "images/yield.webp"
     },
     {
       "id": "absorb",
@@ -6948,7 +6955,8 @@
         "daily": "audio/absorb__daily.mp3",
         "work": "audio/absorb__work.mp3",
         "cet6": "audio/absorb__cet6.mp3"
-      }
+      },
+      "image": "images/absorb.webp"
     },
     {
       "id": "engage",
@@ -6989,7 +6997,8 @@
         "daily": "audio/engage__daily.mp3",
         "work": "audio/engage__work.mp3",
         "cet6": "audio/engage__cet6.mp3"
-      }
+      },
+      "image": "images/engage.webp"
     },
     {
       "id": "project",
@@ -7030,7 +7039,8 @@
         "daily": "audio/project__daily.mp3",
         "work": "audio/project__work.mp3",
         "cet6": "audio/project__cet6.mp3"
-      }
+      },
+      "image": "images/project.webp"
     },
     {
       "id": "drive",
@@ -7071,7 +7081,8 @@
         "daily": "audio/drive__daily.mp3",
         "work": "audio/drive__work.mp3",
         "cet6": "audio/drive__cet6.mp3"
-      }
+      },
+      "image": "images/drive.webp"
     },
     {
       "id": "register",
@@ -7112,7 +7123,8 @@
         "daily": "audio/register__daily.mp3",
         "work": "audio/register__work.mp3",
         "cet6": "audio/register__cet6.mp3"
-      }
+      },
+      "image": "images/register.webp"
     },
     {
       "id": "run-into",
@@ -7657,7 +7669,8 @@
         "daily": "audio/accommodate__daily.mp3",
         "work": "audio/accommodate__work.mp3",
         "cet6": "audio/accommodate__cet6.mp3"
-      }
+      },
+      "image": "images/accommodate.webp"
     },
     {
       "id": "spontaneous",
@@ -7698,7 +7711,8 @@
         "daily": "audio/spontaneous__daily.mp3",
         "work": "audio/spontaneous__work.mp3",
         "cet6": "audio/spontaneous__cet6.mp3"
-      }
+      },
+      "image": "images/spontaneous.webp"
     },
     {
       "id": "hassle",
@@ -7739,7 +7753,8 @@
         "daily": "audio/hassle__daily.mp3",
         "work": "audio/hassle__work.mp3",
         "cet6": "audio/hassle__cet6.mp3"
-      }
+      },
+      "image": "images/hassle.webp"
     },
     {
       "id": "hectic",
@@ -7780,7 +7795,8 @@
         "daily": "audio/hectic__daily.mp3",
         "work": "audio/hectic__work.mp3",
         "cet6": "audio/hectic__cet6.mp3"
-      }
+      },
+      "image": "images/hectic.webp"
     },
     {
       "id": "overwhelming",
@@ -7821,7 +7837,8 @@
         "daily": "audio/overwhelming__daily.mp3",
         "work": "audio/overwhelming__work.mp3",
         "cet6": "audio/overwhelming__cet6.mp3"
-      }
+      },
+      "image": "images/overwhelming.webp"
     },
     {
       "id": "versatile",
@@ -7862,7 +7879,8 @@
         "daily": "audio/versatile__daily.mp3",
         "work": "audio/versatile__work.mp3",
         "cet6": "audio/versatile__cet6.mp3"
-      }
+      },
+      "image": "images/versatile.webp"
     },
     {
       "id": "affordable",
@@ -7903,7 +7921,8 @@
         "daily": "audio/affordable__daily.mp3",
         "work": "audio/affordable__work.mp3",
         "cet6": "audio/affordable__cet6.mp3"
-      }
+      },
+      "image": "images/affordable.webp"
     },
     {
       "id": "convenient",
@@ -7944,7 +7963,8 @@
         "daily": "audio/convenient__daily.mp3",
         "work": "audio/convenient__work.mp3",
         "cet6": "audio/convenient__cet6.mp3"
-      }
+      },
+      "image": "images/convenient.webp"
     },
     {
       "id": "genuine",
@@ -7985,7 +8005,8 @@
         "daily": "audio/genuine__daily.mp3",
         "work": "audio/genuine__work.mp3",
         "cet6": "audio/genuine__cet6.mp3"
-      }
+      },
+      "image": "images/genuine.webp"
     },
     {
       "id": "considerate",
@@ -8026,7 +8047,8 @@
         "daily": "audio/considerate__daily.mp3",
         "work": "audio/considerate__work.mp3",
         "cet6": "audio/considerate__cet6.mp3"
-      }
+      },
+      "image": "images/considerate.webp"
     },
     {
       "id": "awkward",
@@ -8067,7 +8089,8 @@
         "daily": "audio/awkward__daily.mp3",
         "work": "audio/awkward__work.mp3",
         "cet6": "audio/awkward__cet6.mp3"
-      }
+      },
+      "image": "images/awkward.webp"
     },
     {
       "id": "refreshing",
@@ -8108,7 +8131,8 @@
         "daily": "audio/refreshing__daily.mp3",
         "work": "audio/refreshing__work.mp3",
         "cet6": "audio/refreshing__cet6.mp3"
-      }
+      },
+      "image": "images/refreshing.webp"
     },
     {
       "id": "adapt-to",
